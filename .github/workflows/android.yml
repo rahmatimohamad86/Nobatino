@@ -6,9 +6,13 @@ on:
     branches:
       - main
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-24.04
+    timeout-minutes: 60
 
     steps:
       - name: Checkout
@@ -40,22 +44,5 @@ jobs:
       - name: List available Android SDK packages
         shell: bash
         run: |
-          "$SDKMANAGER" --list | grep -E 'platforms;android-|build-tools;' | tail -n 40build-tools;37.0.0" "platform-tools"
+          "$SDKMANAGER" --list | grep -E 'platforms;android-|build-tools;' | tail -n 40
 
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Sync Capacitor
-        run: npx cap sync android
-
-      - name: Build APK
-        run: |
-          chmod +x android/gradlew
-          cd android
-          ./gradlew --no-daemon assembleDebug
-
-      - name: Upload APK
-        uses: actions/upload-artifact@v4
-        with:
-          name: Nobatino-Android-APK
-          path: android/app/build/outputs/apk/debug/app-debug.apk
