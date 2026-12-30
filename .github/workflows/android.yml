@@ -37,10 +37,10 @@ jobs:
         shell: bash
         run: yes | "$SDKMANAGER" --licenses || true
 
-      - name: Install Android SDK
+      - name: List available Android SDK packages
         shell: bash
         run: |
-          "$SDKMANAGER" --install "platforms;android-37" "build-tools;37.0.0" "platform-tools"
+          "$SDKMANAGER" --list | grep -E 'platforms;android-|build-tools;' | tail -n 40build-tools;37.0.0" "platform-tools"
 
       - name: Install dependencies
         run: npm ci
