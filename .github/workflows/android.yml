@@ -44,5 +44,5 @@ jobs:
       - name: List available Android SDK packages
         shell: bash
         run: |
-          "$SDKMANAGER" --list | grep -E 'platforms;android-|build-tools;' | tail -n 40
+          "$SDKMANAGER" --list | grep 'build-tools;'
 
