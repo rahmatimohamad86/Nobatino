@@ -1,0 +1,268 @@
+/* Nobatino 2.27 — Carbon Blue × Jade Green immersive glass system.
+   Added after dashboard-experience.css so this is the single visual source of truth. */
+:root {
+  --nb-carbon-0:#04111d;
+  --nb-carbon-1:#071b2b;
+  --nb-carbon-2:#0b2940;
+  --nb-blue:#176bd1;
+  --nb-blue-bright:#31a8f4;
+  --nb-jade:#08a77d;
+  --nb-jade-bright:#28d5a5;
+  --nb-ice:#e9fbff;
+  --nb-muted:#a8c2d0;
+  --nb-glass:rgba(9,35,54,.72);
+  --nb-glass-strong:rgba(8,29,47,.88);
+  --nb-stroke:rgba(104,207,222,.28);
+  --nb-shadow:0 24px 70px rgba(0,8,19,.32),0 4px 18px rgba(12,104,143,.12),inset 0 1px 0 rgba(220,252,255,.16);
+}
+
+body.manager-page,body.barber-page,body.owner-page,body.customer-page {
+  color:var(--nb-ice)!important;
+  background-color:var(--nb-carbon-0)!important;
+  background-image:
+    radial-gradient(ellipse at 4% 4%,rgba(21,111,206,.34),transparent 30%),
+    radial-gradient(ellipse at 94% 7%,rgba(8,177,132,.29),transparent 30%),
+    radial-gradient(ellipse at 58% 100%,rgba(10,80,124,.28),transparent 42%),
+    linear-gradient(132deg,#04111d 0%,#082238 48%,#061a28 100%)!important;
+  background-attachment:fixed;
+}
+body.manager-page::before,body.barber-page::before,body.owner-page::before,body.customer-page::before {
+  position:fixed;inset:0;z-index:-1;content:"";pointer-events:none;opacity:.22;
+  background-image:linear-gradient(rgba(107,207,222,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(107,207,222,.08) 1px,transparent 1px);
+  background-size:54px 54px;
+  mask-image:radial-gradient(ellipse at center,#000 0%,transparent 82%);
+}
+.ambient{filter:blur(2px);opacity:.55}
+.ambient-one{background:radial-gradient(circle,rgba(35,128,222,.48),transparent 68%)!important}
+.ambient-two{background:radial-gradient(circle,rgba(10,187,140,.42),transparent 68%)!important}
+.ambient-three{background:radial-gradient(circle,rgba(51,178,219,.28),transparent 70%)!important}
+
+.manager-page .topbar,.barber-page .topbar,.owner-page .topbar,.customer-page .topbar {
+  width:min(2400px,calc(100% - clamp(24px,3vw,76px)))!important;max-width:none!important;
+  min-height:76px;margin:18px auto 0;padding:10px 18px!important;
+  border:1px solid rgba(89,190,213,.27)!important;border-radius:22px!important;
+  background:linear-gradient(125deg,rgba(8,35,55,.86),rgba(7,48,57,.72))!important;
+  box-shadow:0 18px 48px rgba(0,8,19,.25),inset 0 1px 0 rgba(230,255,255,.12)!important;
+  -webkit-backdrop-filter:blur(22px) saturate(155%);backdrop-filter:blur(22px) saturate(155%);
+}
+.brand-copy strong{color:#f2fdff!important;text-shadow:0 2px 18px rgba(49,168,244,.22)}
+.brand-copy small{color:#92b8c8!important}
+.brand-mark{border:1px solid rgba(97,211,219,.4)!important;background:linear-gradient(145deg,rgba(26,112,186,.85),rgba(8,158,124,.78))!important;box-shadow:0 8px 26px rgba(11,147,162,.24),inset 0 1px 0 rgba(255,255,255,.36)!important}
+.trust-chip{border:1px solid rgba(67,205,169,.3)!important;color:#b9ffe8!important;background:linear-gradient(135deg,rgba(7,139,112,.25),rgba(20,103,158,.22))!important}
+.manager-shell,.owner-shell,.customer-shell {width:min(2400px,calc(100% - clamp(24px,3vw,76px)))!important;max-width:none!important;margin:28px auto 64px!important;padding:0!important}
+.manager-welcome,.customer-intro{margin-bottom:22px}
+.manager-welcome h1,.barber-page .manager-welcome h1,.owner-head h1,.customer-intro h1{color:#f0fbff!important;text-shadow:0 4px 30px rgba(32,147,193,.18);letter-spacing:-.4px}
+.manager-welcome p,.customer-intro p,.owner-head p{color:#a7c3d1!important}
+.step-kicker,.overview-eyebrow{color:#63e2c1!important;letter-spacing:1.2px}
+.gradient-text{background:linear-gradient(110deg,#56c7ff 4%,#42e4bb 58%,#b0f4dc 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;text-shadow:none!important}
+
+/* The glass surfaces have a carbon-blue base with a jade light seam. */
+.manager-toolbar,.manager-panel,.customer-panel,.owner-head,.owner-panel,
+.metric,.owner-metric,.manager-item,.service-admin-summary>div,.service-editor-card,
+.service-admin-item,.access-card,.access-option,.plan-card,.subscription-current,
+.trial-box,.barber-day,.barber-appointment,.barber-next-panel,.barber-tools-panel,
+.appointment-card,.receipt-panel,.receipt-grid,.owner-insight-card,.owner-plan,
+.owner-subscription-card,.team-register-card,.team-roster-panel,.team-member-card {
+  color:#e7f8ff!important;
+  border:1px solid rgba(94,199,216,.25)!important;
+  background:linear-gradient(145deg,rgba(13,54,78,.82),rgba(7,39,57,.76) 58%,rgba(8,75,68,.54))!important;
+  box-shadow:var(--nb-shadow),inset 0 1px 0 rgba(224,255,255,.13)!important;
+  -webkit-backdrop-filter:blur(26px) saturate(155%);backdrop-filter:blur(26px) saturate(155%);
+}
+.manager-toolbar,.manager-panel,.customer-panel,.owner-head,.owner-panel{border-radius:26px!important}
+.manager-panel,.owner-panel,.customer-panel{position:relative;overflow:hidden}
+.manager-panel::before,.owner-panel::before,.customer-panel::before,.team-register-card::before,.team-roster-panel::before {
+  position:absolute;inset:0 0 auto;height:1px;content:"";pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(93,220,218,.75),rgba(74,159,236,.68),transparent);
+}
+.manager-panel h2,.manager-panel h3,.manager-panel strong,.owner-panel h2,.owner-panel h3,.customer-panel h2,.customer-panel h3{color:#effcff!important}
+.manager-panel p,.manager-panel .muted,.owner-panel p,.owner-panel .muted,.customer-panel p,.customer-panel .muted{color:#a9c5d2!important}
+.manager-item,.service-admin-item,.barber-day,.barber-appointment,.appointment-card,.plan-card,.owner-plan,.owner-metric,.metric,.quick-action,.customer-summary-card,.owner-insight-card,.team-member-card {
+  position:relative;overflow:hidden;border-radius:20px!important;
+  transition:transform .24s cubic-bezier(.2,.8,.2,1),box-shadow .24s ease,border-color .24s ease,filter .24s ease!important;
+}
+.manager-item::after,.service-admin-item::after,.barber-appointment::after,.appointment-card::after,.plan-card::after,.owner-metric::after,.metric::after,.customer-summary-card::after,.owner-insight-card::after,.team-member-card::after {
+  position:absolute;inset:0 auto auto 0;width:54%;height:100%;content:"";pointer-events:none;
+  background:linear-gradient(112deg,rgba(255,255,255,.10),transparent 68%);
+}
+.manager-item:hover,.service-admin-item:hover,.barber-appointment:hover,.appointment-card:hover,.plan-card:hover,.owner-metric:hover,.metric:hover,.quick-action:hover,.customer-summary-card:hover,.owner-insight-card:hover,.team-member-card:hover {
+  transform:translateY(-5px) scale(1.008)!important;border-color:rgba(85,226,199,.58)!important;
+  box-shadow:0 30px 60px rgba(0,8,18,.36),0 0 0 1px rgba(61,205,190,.12),inset 0 1px 0 rgba(255,255,255,.23)!important;
+  filter:saturate(1.12);
+}
+
+/* Color choreography: blue, jade, cyan and deep teal accents across data cards. */
+.manager-metrics .metric:nth-child(4n+1),.barber-metrics .metric:nth-child(4n+1){background:linear-gradient(135deg,rgba(16,91,157,.9),rgba(8,54,88,.78))!important;border-color:rgba(74,177,255,.35)!important}
+.manager-metrics .metric:nth-child(4n+2),.barber-metrics .metric:nth-child(4n+2){background:linear-gradient(135deg,rgba(7,129,105,.88),rgba(7,67,67,.8))!important;border-color:rgba(55,219,174,.34)!important}
+.manager-metrics .metric:nth-child(4n+3),.barber-metrics .metric:nth-child(4n+3){background:linear-gradient(135deg,rgba(15,107,139,.9),rgba(8,58,79,.82))!important;border-color:rgba(79,210,226,.34)!important}
+.manager-metrics .metric:nth-child(4n+4),.barber-metrics .metric:nth-child(4n+4){background:linear-gradient(135deg,rgba(28,85,136,.9),rgba(10,58,83,.8))!important;border-color:rgba(101,188,244,.31)!important}
+.metric strong,.metric-label,.metric-symbol,.metric small,.owner-metric small,.owner-metric strong,.owner-metric em{color:#f1fcff!important}
+.metric-symbol,.owner-metric-icon{border:1px solid rgba(218,255,255,.24)!important;background:linear-gradient(145deg,rgba(65,180,224,.31),rgba(13,170,133,.25))!important;color:#a8ffe5!important;box-shadow:0 8px 20px rgba(0,13,28,.2),inset 0 1px 0 rgba(255,255,255,.18)}
+.quick-action{border:1px solid rgba(103,206,222,.3)!important;color:#effdff!important;background:linear-gradient(135deg,rgba(17,77,111,.88),rgba(8,79,75,.72))!important;box-shadow:0 16px 34px rgba(0,10,24,.24),inset 0 1px 0 rgba(255,255,255,.17)!important}
+.quick-action>b,.quick-action>i{color:#effdff!important}.quick-action>small{color:#9fc3d0!important}
+.quick-action>span{border:1px solid rgba(117,235,215,.3)!important;color:#baffea!important;background:linear-gradient(145deg,rgba(39,155,185,.48),rgba(8,158,119,.44))!important;box-shadow:0 7px 20px rgba(5,18,33,.25),inset 0 1px 0 rgba(255,255,255,.25)}
+.quick-aqua,.quick-violet,.quick-coral,.quick-gold{--qa-color:#8ff4de!important;--qa-bg:rgba(23,153,137,.3)!important}
+.manager-quick-section,.manager-quick-heading{color:#effcff!important}
+
+/* Hero surfaces: unique visual identity within one product palette. */
+.manager-overview-hero,.barber-overview-hero,.owner-overview-hero,.customer-intro {
+  color:#f2fdff!important;border:1px solid rgba(110,220,226,.34)!important;
+  background:radial-gradient(circle at 88% 18%,rgba(53,208,183,.22),transparent 28%),linear-gradient(112deg,#0b3152 0%,#0d5272 52%,#08765f 100%)!important;
+  box-shadow:0 28px 65px rgba(0,10,27,.36),inset 0 1px 0 rgba(255,255,255,.22)!important;
+}
+.manager-overview-hero h3,.barber-overview-hero h3,.owner-overview-hero h3,.customer-intro h1{color:#f3fdff!important}
+.manager-overview-hero p,.barber-overview-hero p,.owner-overview-hero p,.customer-intro p{color:rgba(227,251,255,.82)!important}
+.manager-overview-mark,.barber-hero-emblem,.owner-hero-orbit,.customer-intro-orb{border:1px solid rgba(218,255,255,.34)!important;background:linear-gradient(145deg,rgba(59,177,233,.52),rgba(10,177,127,.56))!important;box-shadow:0 20px 44px rgba(0,11,30,.3),inset 0 1px 0 rgba(255,255,255,.35)!important}
+.customer-intro .step-kicker,.customer-intro-badge{color:#a9ffdf!important}
+.customer-intro-badge{border:1px solid rgba(180,255,238,.32)!important;background:rgba(5,44,57,.38)!important}
+
+/* Navigation and buttons: tactile, illuminated, with clear priority. */
+.manager-tabs,.owner-tabs{gap:10px;padding:9px 0 18px}
+.manager-tabs button,.owner-tabs button,.auth-tabs button {
+  min-height:48px;padding:12px 20px;border:1px solid rgba(89,188,211,.26)!important;border-radius:15px!important;
+  color:#c2dce7!important;background:linear-gradient(145deg,rgba(12,53,78,.78),rgba(7,38,57,.8))!important;
+  box-shadow:0 10px 24px rgba(0,9,23,.22),inset 0 1px 0 rgba(255,255,255,.12)!important;
+  font-weight:850;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.manager-tabs button:hover,.owner-tabs button:hover,.auth-tabs button:hover{transform:translateY(-2px);color:#fff!important;border-color:rgba(66,220,184,.52)!important}
+.manager-tabs button.active,.owner-tabs button.active,.auth-tabs button.active {
+  color:#041c2b!important;border-color:rgba(158,255,230,.68)!important;
+  background:linear-gradient(115deg,#49c7fa 0%,#21caa6 58%,#67e5c4 100%)!important;
+  box-shadow:0 13px 28px rgba(13,173,164,.3),0 0 25px rgba(36,195,181,.18),inset 0 1px 0 rgba(255,255,255,.75)!important;
+}
+.primary-button,.manager-item button,.service-admin-actions button,.barber-actions button,.barber-inline,
+.owner-actions button,.owner-save,.customer-payment-actions button,.customer-book-link,.team-submit-button {
+  min-height:44px;border:1px solid rgba(174,255,239,.28)!important;border-radius:14px!important;
+  color:#f4ffff!important;background:linear-gradient(115deg,#176fd2 0%,#128fba 48%,#08a67c 100%)!important;
+  box-shadow:0 12px 25px rgba(0,76,122,.3),0 4px 12px rgba(4,160,127,.16),inset 0 1px 0 rgba(255,255,255,.34),inset 0 -3px 0 rgba(0,31,54,.2)!important;
+  font-weight:900;transition:transform .18s ease,filter .18s ease,box-shadow .18s ease!important;
+}
+.primary-button:hover:not(:disabled),.manager-item button:hover,.service-admin-actions button:hover,.barber-actions button:hover,.barber-inline:hover,.owner-actions button:hover,.owner-save:hover,.customer-payment-actions button:hover,.customer-book-link:hover,.team-submit-button:hover:not(:disabled){transform:translateY(-3px)!important;filter:saturate(1.2) brightness(1.08);box-shadow:0 18px 34px rgba(0,91,139,.36),0 0 24px rgba(17,203,163,.16),inset 0 1px 0 rgba(255,255,255,.42)!important}
+.secondary-button,.service-cancel-edit,.customer-payment-actions button:not(.pay-button){min-height:42px;border:1px solid rgba(99,197,213,.34)!important;border-radius:14px!important;color:#c7e9f1!important;background:linear-gradient(145deg,rgba(21,72,98,.72),rgba(8,48,65,.8))!important;box-shadow:0 9px 19px rgba(0,9,23,.2),inset 0 1px 0 rgba(255,255,255,.13)!important}
+.service-action-edit{background:linear-gradient(115deg,#176fd2,#1da7d2)!important}.service-action-delete,.barber-actions .reject{background:linear-gradient(115deg,#c74465,#8d3556)!important}.service-action-restore,.barber-actions .approve{background:linear-gradient(115deg,#0aa77f,#22c59a)!important}.customer-payment-actions .pay-button{background:linear-gradient(115deg,#176fd2,#0ba884)!important}
+button:disabled{filter:grayscale(.25);opacity:.5;box-shadow:none!important}
+
+/* Forms and input fields stay readable on the dark glass. */
+.manager-toolbar label,.manager-form label,.barber-form label,.customer-form label,.service-editor-field>span,.owner-actions label,.plan-card label{color:#d8f1f5!important;font-weight:800}
+.manager-toolbar select,.manager-form input,.manager-form select,.manager-form textarea,.barber-form input,.barber-form textarea,
+.customer-form input,.customer-form select,.customer-form textarea,.owner-actions input,.owner-actions select,.owner-price,
+.service-editor-field input,.service-editor-field select,.service-editor-field textarea,.plan-card select,.barber-day input {
+  border:1px solid rgba(101,193,213,.28)!important;border-radius:14px!important;color:#edfbff!important;
+  background:linear-gradient(145deg,rgba(5,30,48,.85),rgba(9,55,67,.72))!important;
+  box-shadow:inset 0 2px 7px rgba(0,7,18,.28),0 1px 0 rgba(255,255,255,.06)!important;
+  outline:none!important;
+}
+.manager-toolbar select:focus,.manager-form input:focus,.manager-form select:focus,.manager-form textarea:focus,.barber-form input:focus,.barber-form textarea:focus,.customer-form input:focus,.customer-form select:focus,.customer-form textarea:focus,.owner-actions input:focus,.owner-actions select:focus,.service-editor-field input:focus,.service-editor-field select:focus,.service-editor-field textarea:focus{border-color:rgba(45,221,183,.72)!important;box-shadow:0 0 0 3px rgba(20,197,157,.14),inset 0 2px 7px rgba(0,7,18,.24)!important}
+input::placeholder,textarea::placeholder{color:#789cac!important;opacity:1}
+select option{color:#eafaff;background:#09253a}
+.manager-form input,.manager-form select,.manager-form textarea,.barber-form input,.barber-form textarea,.customer-form input,.customer-form select,.customer-form textarea{min-height:50px}
+
+/* Tables, notices, profiles and booking cards. */
+.owner-page .owner-table-wrap{border:1px solid rgba(87,193,211,.27)!important;border-radius:18px!important;background:rgba(5,29,47,.65)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important}
+.owner-page .owner-table th{color:#d8f6f7!important;background:linear-gradient(90deg,rgba(18,92,128,.78),rgba(9,111,91,.68))!important}
+.owner-page .owner-table td{color:#b4d2df!important;border-color:rgba(101,188,205,.14)!important}
+.owner-page .owner-table tr:hover td{background:rgba(34,171,150,.08)!important}
+.owner-page .owner-plan h3,.owner-page .owner-price,.owner-page .owner-price-grid{color:#ecfbff!important}
+.owner-page .owner-save{background:linear-gradient(115deg,#176fd2,#0aa77f)!important}
+.status-pill{border:1px solid rgba(107,231,190,.24)!important;color:#a8ffe0!important;background:rgba(7,140,104,.2)!important}
+.status-pill.off{border-color:rgba(244,145,156,.22)!important;color:#ffbdc7!important;background:rgba(165,53,81,.22)!important}
+.empty-state,.barber-empty,.team-empty-state{color:#9ebdca!important}
+.text-action{color:#76e5cb!important}
+.barber-next-panel h3,.barber-tools-panel h3,.barber-section-title h3,.appointments-heading h2{color:#eafaff!important}
+.next-appointment{border-color:rgba(95,197,211,.18)!important;background:linear-gradient(120deg,rgba(19,80,109,.62),rgba(8,59,61,.56))!important}
+.next-appointment strong,.next-appointment small,.next-appointment-time{color:#e2f8fc!important}
+.barber-tool-link{border-color:rgba(92,197,207,.2)!important;color:#d9f4f6!important;background:rgba(12,70,83,.55)!important}
+.customer-page .account-heading h2,.customer-page .appointment-card-head strong,.customer-page .appointment-meta,.customer-page .appointment-services,.customer-page .customer-profile-ident small{color:#dcf4fa!important}
+.customer-summary-card{background:linear-gradient(135deg,rgba(15,87,123,.86),rgba(7,101,83,.72))!important;border-color:rgba(90,209,204,.3)!important}
+.customer-summary-card small,.customer-summary-card strong{color:#f0fdff!important}
+.customer-summary-card>span{color:#b7ffe8!important;background:rgba(4,31,50,.44)!important;border:1px solid rgba(143,240,221,.24)!important}
+.customer-page .appointment-card{background:linear-gradient(145deg,rgba(11,54,82,.89),rgba(7,62,60,.75))!important;border-color:rgba(91,195,211,.28)!important}
+.customer-page .appointment-card-head{border-color:rgba(117,215,220,.18)!important}
+.customer-page .appointment-status{border-color:rgba(104,219,192,.24)!important;color:#b4ffe8!important;background:rgba(10,146,110,.25)!important}
+.customer-avatar{border:1px solid rgba(130,234,225,.35)!important;background:linear-gradient(140deg,#1978c4,#08a67e)!important;color:#fff!important;box-shadow:0 10px 24px rgba(0,95,119,.24)!important}
+.receipt-panel,.receipt-grid{color:#e7f8ff!important}
+
+/* Owner visual identity: executive carbon/jade, not plum/gold. */
+body.owner-page .owner-head{color:#f2fdff!important;background:radial-gradient(circle at 90% 15%,rgba(52,220,181,.2),transparent 26%),linear-gradient(112deg,#082b4a 0%,#0e5a77 58%,#08765f 100%)!important;border-color:rgba(103,226,208,.3)!important}
+body.owner-page .owner-head h1,body.owner-page .owner-head p{color:#f2fdff!important}
+.owner-overview-hero .overview-eyebrow{color:#8cf0d7!important}
+.owner-insight-total,.owner-payments-card,.owner-subscription-list{color:#e8faff!important}
+
+/* Team registration — polished two-column workspace, responsive on phones. */
+.team-management-layout{display:grid;grid-template-columns:minmax(360px,.88fr) minmax(0,1.12fr);gap:18px;align-items:start;margin-top:20px}
+.team-register-card,.team-roster-panel{position:relative;min-width:0;padding:clamp(18px,2vw,28px);border-radius:24px!important;overflow:hidden}
+.team-register-heading{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.team-register-icon{display:grid;place-items:center;flex:0 0 54px;width:54px;height:54px;border:1px solid rgba(104,228,207,.4);border-radius:18px;color:#b7ffea;background:linear-gradient(145deg,rgba(31,130,190,.58),rgba(7,155,117,.55));box-shadow:0 12px 25px rgba(0,10,25,.25),inset 0 1px 0 rgba(255,255,255,.28);font-size:26px}
+.team-register-heading h3,.team-roster-heading h3{margin:3px 0 4px;color:#f0fcff;font-size:21px}
+.team-register-heading p{margin:0;color:#9ebdcb;font-size:13px;line-height:1.9}
+.employee-register-form{display:grid;gap:13px;grid-template-columns:1fr}
+.employee-register-form label{position:relative;display:grid;gap:7px;min-width:0;color:#d8eff3;font-size:13px;font-weight:850}
+.employee-register-form label input,.employee-register-form label select,.employee-register-form label textarea{width:100%;min-width:0;min-height:48px;border:1px solid rgba(102,194,214,.28);border-radius:13px;padding:12px 14px;color:#effcff;background:linear-gradient(145deg,rgba(4,29,48,.88),rgba(9,58,67,.76));font:inherit;outline:none;box-shadow:inset 0 2px 7px rgba(0,7,18,.26)}
+.employee-register-form label textarea{resize:vertical;min-height:90px}
+.employee-register-form label input:focus,.employee-register-form label select:focus,.employee-register-form label textarea:focus{border-color:#39d8b5;box-shadow:0 0 0 3px rgba(35,211,171,.13),inset 0 2px 7px rgba(0,7,18,.22)}
+.employee-register-form label small{color:#83aaba;font-size:11px;font-weight:500;line-height:1.7}
+.employee-form-two-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.employee-form-section-title{display:flex;align-items:center;gap:9px;margin:8px 0 0;padding-bottom:9px;border-bottom:1px solid rgba(107,207,212,.18);color:#e9fbff;font-size:14px}
+.employee-form-section-title span{display:grid;place-items:center;width:25px;height:25px;border:1px solid rgba(103,226,200,.3);border-radius:9px;color:#9affdf;background:rgba(7,145,112,.24);font-size:12px}
+.password-reveal{justify-self:start;min-height:29px;padding:3px 10px;border:1px solid rgba(99,201,213,.24);border-radius:8px;color:#a9ebdf;background:rgba(10,80,86,.45);font:inherit;font-size:11px;cursor:pointer}
+.employee-register-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:4px;padding-top:14px;border-top:1px solid rgba(104,206,212,.18)}
+.employee-register-footer>span{color:#87aebc;font-size:11px;line-height:1.8}
+.team-submit-button{padding:12px 17px!important;white-space:nowrap}
+.team-submit-button span{display:inline-block;margin-right:8px;font-size:19px;vertical-align:-1px}
+.team-roster-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.team-roster-heading>strong{padding:7px 12px;border:1px solid rgba(90,213,183,.3);border-radius:999px;color:#baffdf;background:rgba(6,140,106,.2);font-size:12px}
+.team-roster-list{display:grid;gap:11px}
+.team-member-card{display:flex;align-items:center;gap:13px;padding:14px;border-radius:18px!important}
+.team-member-card:nth-child(3n+1){background:linear-gradient(120deg,rgba(15,82,132,.8),rgba(8,54,75,.72))!important}
+.team-member-card:nth-child(3n+2){background:linear-gradient(120deg,rgba(7,113,91,.78),rgba(8,58,67,.74))!important}
+.team-member-card:nth-child(3n+3){background:linear-gradient(120deg,rgba(13,91,111,.82),rgba(8,55,70,.74))!important}
+.team-member-avatar{display:grid;place-items:center;flex:0 0 46px;width:46px;height:46px;border:1px solid rgba(161,247,224,.34);border-radius:15px;color:#fff;background:linear-gradient(145deg,#197bc4,#08a87d);box-shadow:0 8px 18px rgba(0,11,24,.24);font-size:20px;font-weight:950}
+.team-member-info{display:grid;gap:3px;min-width:0;flex:1}
+.team-member-info strong{color:#effcff;font-size:14px}
+.team-member-info span,.team-member-info small{color:#a9c9d4;font-size:11px;line-height:1.7;overflow-wrap:anywhere}
+.team-member-info small bdi{color:#82f0d0;font-weight:850}
+.team-member-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.team-status-button{min-height:36px;padding:7px 11px;border:1px solid rgba(111,211,218,.25);border-radius:11px;color:#c7f5ef;background:rgba(8,43,61,.6);font:inherit;font-size:11px;font-weight:800;cursor:pointer}
+.team-empty-state{display:grid;place-items:center;gap:7px;min-height:230px;padding:25px;border:1px dashed rgba(102,207,212,.28);border-radius:18px;text-align:center;background:rgba(4,29,45,.28)}
+.team-empty-state>span{display:grid;place-items:center;width:58px;height:58px;border-radius:19px;color:#aaffdf;background:linear-gradient(140deg,rgba(23,118,190,.36),rgba(7,156,114,.34));font-size:27px}
+.team-empty-state b{color:#e8fbff;font-size:14px}.team-empty-state small{color:#8eafbe;font-size:11px}
+
+@media(max-width:1050px){.team-management-layout{grid-template-columns:1fr}.team-register-card,.team-roster-panel{padding:20px}}
+@media(max-width:700px){
+ .manager-page .topbar,.barber-page .topbar,.owner-page .topbar,.customer-page .topbar{width:calc(100% - 20px)!important;min-height:65px;margin-top:10px;padding:8px 10px!important;border-radius:17px!important}
+ .manager-shell,.owner-shell,.customer-shell{width:calc(100% - 20px)!important;margin:18px auto 38px!important}
+ .manager-panel,.customer-panel,.owner-panel{padding:16px!important;border-radius:20px!important}
+ .manager-tabs,.owner-tabs{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;padding-bottom:12px}.manager-tabs::-webkit-scrollbar,.owner-tabs::-webkit-scrollbar{display:none}
+ .manager-tabs button,.owner-tabs button{flex:0 0 auto;min-height:42px;padding:9px 13px;font-size:12px}
+ .employee-form-two-cols{grid-template-columns:1fr}.employee-register-footer{align-items:stretch;flex-direction:column}.team-submit-button{width:100%}
+ .team-member-card{align-items:flex-start;flex-wrap:wrap}.team-member-info{flex-basis:calc(100% - 62px)}.team-member-actions{width:100%;justify-content:space-between;padding-right:58px}
+ .team-register-heading h3,.team-roster-heading h3{font-size:18px}.team-register-heading p{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.manager-item,.service-admin-item,.barber-appointment,.appointment-card,.plan-card,.owner-metric,.metric,.quick-action,.customer-summary-card,.owner-insight-card,.team-member-card{transition:none!important}}
+
+/* Last-pass contrast fixes for inherited role-specific rails and pastel remnants. */
+.manager-page .manager-tabs,.barber-page .manager-tabs,.owner-page .owner-tabs {
+  border:1px solid rgba(89,194,213,.29)!important;border-radius:24px!important;
+  background:linear-gradient(155deg,rgba(8,39,61,.9),rgba(6,54,57,.78))!important;
+  box-shadow:0 24px 52px rgba(0,8,20,.32),inset 0 1px 0 rgba(222,255,255,.13)!important;
+  -webkit-backdrop-filter:blur(28px) saturate(155%);backdrop-filter:blur(28px) saturate(155%);
+}
+.manager-tabs::before,.owner-tabs::before{color:#68ddc4!important}
+.manager-tabs button,.owner-tabs button{background:linear-gradient(145deg,rgba(14,62,88,.78),rgba(8,50,62,.76))!important;color:#c9e8ef!important}
+.manager-tabs button.active,.owner-tabs button.active{background:linear-gradient(115deg,#49c7fa,#21caa6 58%,#67e5c4)!important;color:#041c2b!important}
+.barber-page .manager-welcome{background:radial-gradient(circle at 88% 18%,rgba(53,208,183,.22),transparent 28%),linear-gradient(112deg,#0b3152 0%,#0d5272 52%,#08765f 100%)!important;border-color:rgba(110,220,226,.34)!important}
+.barber-page .manager-welcome::after{border-color:rgba(158,255,238,.18)!important;box-shadow:0 0 0 30px rgba(255,255,255,.035),0 0 0 66px rgba(58,225,192,.035)!important}
+.customer-page .appointment-card::before{background:linear-gradient(112deg,rgba(58,171,210,.16),transparent 58%)!important;opacity:1!important}
+.customer-page .appointment-card::after{background:linear-gradient(112deg,rgba(255,255,255,.09),transparent 68%)!important}
+.customer-page .customer-book-link{color:#f4ffff!important;background:linear-gradient(115deg,#176fd2 0%,#128fba 48%,#08a67c 100%)!important;box-shadow:0 12px 25px rgba(0,76,122,.3),0 4px 12px rgba(4,160,127,.16),inset 0 1px 0 rgba(255,255,255,.34),inset 0 -3px 0 rgba(0,31,54,.2)!important}
+.owner-page .owner-subscription-list>div,.owner-page .owner-payment-legend>span{border:1px solid rgba(93,201,203,.18)!important;border-radius:12px!important;color:#c2e7ed!important;background:linear-gradient(120deg,rgba(17,77,102,.6),rgba(7,70,62,.54))!important}
+.owner-page .owner-subscription-list>div strong,.owner-page .owner-subscription-list>div span{color:#edfcff!important}
+.owner-page .owner-payment-legend b{color:#ecfdff!important}
+.owner-page .owner-payment-track{background:rgba(1,21,34,.56)!important;border:1px solid rgba(95,203,202,.18)!important}
+.customer-page .appointment-card .appointment-customer-note{color:#c8e7ed!important;background:rgba(7,40,58,.58)!important;border:1px solid rgba(95,195,207,.2)!important}
+.customer-page .appointment-services{color:#c8f3eb!important;background:linear-gradient(115deg,rgba(16,111,113,.42),rgba(12,75,105,.48))!important;border:1px solid rgba(88,208,184,.2)!important}
+.customer-page .appointment-status.confirmed{color:#b4ffe5!important;background:rgba(7,150,108,.25)!important;border:1px solid rgba(77,222,174,.22)!important}
+.customer-page .appointment-status.pending{color:#d8eaff!important;background:rgba(31,111,179,.27)!important;border:1px solid rgba(89,177,242,.23)!important}
+.customer-page .appointment-status.cancelled,.customer-page .appointment-status.rejected{color:#ffc7d0!important;background:rgba(157,50,78,.28)!important;border:1px solid rgba(236,120,143,.2)!important}
+.barber-page .next-appointment-time{color:#f3ffff!important;background:linear-gradient(140deg,#176fd2,#08a67c)!important;box-shadow:0 10px 22px rgba(0,81,123,.25),inset 0 1px 0 rgba(255,255,255,.32)!important}
+.barber-page .barber-tool-link>span{color:#aaffdf!important;background:linear-gradient(140deg,rgba(31,125,190,.35),rgba(5,150,111,.32))!important;border:1px solid rgba(106,226,199,.22)!important}

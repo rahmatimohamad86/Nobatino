@@ -1,0 +1,437 @@
+/* Nobatino 2.28 — Carbon Blue × Jade Green, luminous glass, readable dashboards.
+   Loaded last on the booking page and all account dashboards. */
+:root {
+  --nb28-carbon:#061624;
+  --nb28-deep:#08243a;
+  --nb28-blue:#1672c9;
+  --nb28-blue-light:#42b5f4;
+  --nb28-jade:#079b78;
+  --nb28-jade-light:#35ddb1;
+  --nb28-ice:#effcff;
+  --nb28-muted:#a8c6d3;
+  --nb28-line:rgba(119,218,224,.25);
+  --nb28-glass:linear-gradient(145deg,rgba(13,57,82,.84),rgba(7,39,58,.78) 58%,rgba(7,83,68,.58));
+  --nb28-shadow:0 24px 64px rgba(0,8,21,.34),0 0 30px rgba(19,136,172,.09),inset 0 1px 0 rgba(231,255,255,.16);
+}
+
+/* Shared dashboard typography: one comfortable step larger across every role. */
+body.manager-page,body.barber-page,body.owner-page,body.customer-page {
+  font-size:16px!important;
+  color:var(--nb28-ice)!important;
+  text-rendering:optimizeLegibility;
+}
+.manager-page .manager-tabs button,.barber-page .manager-tabs button,.owner-page .owner-tabs button,
+.manager-page .secondary-button,.barber-page .secondary-button,.owner-page .secondary-button,
+.manager-page .primary-button,.barber-page .primary-button,.owner-page .primary-button {font-size:15px!important;min-height:48px!important}
+.manager-page .manager-panel,.barber-page .manager-panel,.owner-page .owner-panel {font-size:16px!important;line-height:1.9}
+.manager-page .manager-panel p,.barber-page .manager-panel p,.owner-page .owner-panel p {font-size:15px!important;line-height:2}
+.manager-page .metric-label,.barber-page .metric-label,.owner-page .owner-metric small {font-size:14px!important;line-height:1.8}
+.manager-page .metric small,.barber-page .metric small,.owner-page .owner-metric em {font-size:13px!important;line-height:1.8}
+.manager-page .quick-action>b,.barber-page .quick-action>b {font-size:15px!important}
+.manager-page .quick-action>small,.barber-page .quick-action>small {font-size:13px!important;line-height:1.7}
+.manager-page .manager-item,.manager-page .service-admin-item,.manager-page .team-member-info strong,
+.barber-page .barber-appointment>div:first-child>strong,.barber-page .barber-tool-link>b,
+.owner-page .owner-table th,.owner-page .owner-table td {font-size:15px!important;line-height:1.9}
+.manager-page .manager-item small,.manager-page .service-admin-item small,.barber-page .barber-appointment small,
+.barber-page .barber-tool-link small,.owner-page .owner-subscription-list span {font-size:13px!important;line-height:1.8}
+.manager-page .manager-welcome h1,.barber-page .manager-welcome h1,.owner-page .owner-head h1 {font-size:clamp(31px,3vw,46px)!important}
+.manager-page .manager-welcome p,.barber-page .manager-welcome p,.owner-page .owner-head p {font-size:16px!important}
+.manager-page .manager-panel h2,.barber-page .manager-panel h2,.owner-page .owner-panel h2 {font-size:clamp(22px,1.8vw,29px)!important}
+.manager-page .manager-panel h3,.barber-page .manager-panel h3,.owner-page .owner-panel h3 {font-size:20px!important}
+.manager-page input,.manager-page select,.manager-page textarea,.barber-page input,.barber-page select,.barber-page textarea,
+.owner-page input,.owner-page select,.owner-page textarea {font-size:15px!important}
+
+/* Consistent luminous glass on management cards, with distinct blue/jade color rhythm. */
+.manager-page .manager-panel,.barber-page .manager-panel,.owner-page .owner-panel,
+.manager-page .manager-toolbar,.barber-page .barber-next-panel,.barber-page .barber-tools-panel,
+.owner-page .owner-tabs,.manager-page .manager-tabs,.barber-page .manager-tabs {
+  border:1px solid var(--nb28-line)!important;
+  background:var(--nb28-glass)!important;
+  box-shadow:var(--nb28-shadow)!important;
+  -webkit-backdrop-filter:blur(28px) saturate(165%)!important;
+  backdrop-filter:blur(28px) saturate(165%)!important;
+}
+.manager-page .metric:nth-child(4n+1),.barber-page .metric:nth-child(4n+1),.owner-page .owner-metric:nth-child(4n+1) {
+  background:linear-gradient(140deg,rgba(18,103,170,.95),rgba(8,51,88,.84))!important;border-color:rgba(85,184,246,.39)!important
+}
+.manager-page .metric:nth-child(4n+2),.barber-page .metric:nth-child(4n+2),.owner-page .owner-metric:nth-child(4n+2) {
+  background:linear-gradient(140deg,rgba(5,139,105,.91),rgba(5,68,64,.85))!important;border-color:rgba(67,224,177,.38)!important
+}
+.manager-page .metric:nth-child(4n+3),.barber-page .metric:nth-child(4n+3),.owner-page .owner-metric:nth-child(4n+3) {
+  background:linear-gradient(140deg,rgba(15,117,145,.94),rgba(7,58,77,.86))!important;border-color:rgba(76,208,222,.38)!important
+}
+.manager-page .metric:nth-child(4n+4),.barber-page .metric:nth-child(4n+4),.owner-page .owner-metric:nth-child(4n+4) {
+  background:linear-gradient(140deg,rgba(28,92,150,.92),rgba(7,58,77,.84))!important;border-color:rgba(101,193,245,.34)!important
+}
+.manager-page .manager-item,.manager-page .service-admin-item,.barber-page .barber-appointment,
+.barber-page .barber-day,.owner-page .owner-insight-card,.owner-page .owner-plan,
+.owner-page .owner-subscription-card,.manager-page .team-member-card {
+  border:1px solid rgba(111,207,218,.27)!important;
+  background:linear-gradient(145deg,rgba(15,67,95,.82),rgba(7,49,66,.82) 62%,rgba(6,94,75,.48))!important;
+  box-shadow:0 16px 38px rgba(0,10,26,.28),inset 0 1px 0 rgba(237,255,255,.14)!important;
+}
+.manager-page .quick-action,.barber-page .barber-tool-link {
+  border:1px solid rgba(105,208,218,.3)!important;
+  background:linear-gradient(135deg,rgba(18,93,135,.86),rgba(7,84,76,.82))!important;
+  box-shadow:0 13px 28px rgba(0,10,27,.25),inset 0 1px 0 rgba(239,255,255,.16)!important;
+  color:#edfcff!important;
+}
+.manager-page .quick-action:hover,.barber-page .barber-tool-link:hover,.manager-page .manager-item:hover,
+.manager-page .service-admin-item:hover,.barber-page .barber-appointment:hover,.owner-page .owner-plan:hover {
+  transform:translateY(-4px)!important;border-color:rgba(74,236,190,.58)!important;
+  box-shadow:0 24px 48px rgba(0,8,22,.36),0 0 22px rgba(15,193,160,.12),inset 0 1px 0 rgba(255,255,255,.2)!important;
+}
+.manager-page .manager-tabs button,.barber-page .manager-tabs button,.owner-page .owner-tabs button {
+  font-size:15px!important;min-height:49px!important;border-radius:15px!important;
+}
+.manager-page .manager-tabs button.active,.barber-page .manager-tabs button.active,.owner-page .owner-tabs button.active {
+  background:linear-gradient(112deg,#43b9f4 0%,#138cc4 42%,#20c99d 100%)!important;
+  box-shadow:0 13px 29px rgba(5,131,171,.32),0 0 22px rgba(39,218,175,.22),inset 0 1px 0 rgba(255,255,255,.6)!important;
+}
+.manager-page .primary-button,.manager-page .manager-item button,.manager-page .service-admin-actions button,
+.barber-page .primary-button,.barber-page .barber-actions button,.owner-page .primary-button,.owner-page .owner-actions button,.owner-page .owner-save {
+  min-height:46px!important;padding:11px 17px!important;border-radius:14px!important;
+  color:#f4ffff!important;background:linear-gradient(115deg,#1674d0 0%,#128fb9 48%,#08a67c 100%)!important;
+  border:1px solid rgba(177,255,238,.35)!important;
+  box-shadow:0 12px 25px rgba(0,76,122,.3),0 0 17px rgba(4,160,127,.13),inset 0 1px 0 rgba(255,255,255,.35),inset 0 -3px 0 rgba(0,31,54,.2)!important;
+  font-size:15px!important;font-weight:900!important;
+}
+.manager-page .secondary-button,.barber-page .secondary-button,.owner-page .secondary-button {
+  min-height:45px!important;padding:10px 15px!important;border-radius:14px!important;
+  color:#d5f4f2!important;background:linear-gradient(145deg,rgba(22,79,107,.82),rgba(8,57,68,.84))!important;
+  border:1px solid rgba(113,211,217,.32)!important;font-size:14px!important;
+  box-shadow:0 9px 20px rgba(0,10,24,.2),inset 0 1px 0 rgba(255,255,255,.14)!important;
+}
+
+/* Customer dashboard: intentionally redesigned, not a reskin of the old pastel account. */
+.customer-page .customer-shell {width:min(2240px,calc(100% - clamp(24px,3vw,76px)))!important;max-width:none!important;margin:28px auto 70px!important}
+.customer-page .customer-intro {
+  display:grid!important;grid-template-columns:124px minmax(0,1fr) auto;align-items:center;gap:26px;
+  min-height:190px;margin:0 0 24px!important;padding:clamp(24px,3vw,42px)!important;
+  border:1px solid rgba(113,228,222,.36)!important;border-radius:31px!important;overflow:hidden;
+  background:radial-gradient(circle at 8% 15%,rgba(55,179,255,.22),transparent 25%),radial-gradient(circle at 92% 85%,rgba(36,226,169,.2),transparent 30%),linear-gradient(112deg,#082c4b 0%,#0b5471 54%,#08765f 100%)!important;
+  box-shadow:0 28px 70px rgba(0,8,22,.34),0 0 35px rgba(23,151,179,.12),inset 0 1px 0 rgba(255,255,255,.26)!important;
+  -webkit-backdrop-filter:blur(24px) saturate(155%)!important;backdrop-filter:blur(24px) saturate(155%)!important;
+}
+.customer-page .customer-intro::after {content:"";position:absolute;inset:auto auto -160px 17%;width:310px;height:310px;border:1px solid rgba(216,255,249,.15);border-radius:50%;box-shadow:0 0 0 28px rgba(255,255,255,.025),0 0 0 62px rgba(255,255,255,.02);pointer-events:none}
+.customer-page .customer-intro-copy {position:relative;z-index:2;max-width:980px}
+.customer-page .customer-intro .step-kicker {color:#81f1d4!important;font-size:13px!important;letter-spacing:1.6px}
+.customer-page .customer-intro h1 {color:#f5feff!important;font-size:clamp(30px,3.2vw,48px)!important;line-height:1.5!important;font-weight:950!important}
+.customer-page .customer-intro p {color:rgba(228,250,255,.84)!important;font-size:17px!important;line-height:2!important}
+.customer-page .customer-intro-orb {width:118px!important;height:118px!important;flex-basis:118px!important;margin:0!important;border-radius:34px!important;transform:rotate(-7deg)!important;background:linear-gradient(145deg,rgba(70,181,245,.56),rgba(13,184,137,.64))!important;box-shadow:0 20px 46px rgba(0,12,30,.32),0 0 28px rgba(54,211,190,.18),inset 0 1px 0 rgba(255,255,255,.45)!important}
+.customer-page .customer-intro-orb span {color:#fff!important;font-size:48px!important}
+.customer-page .customer-intro-badge {position:relative;z-index:2;min-width:105px;min-height:72px;justify-content:center;border:1px solid rgba(180,255,239,.36)!important;border-radius:18px!important;color:#c7ffeb!important;background:linear-gradient(145deg,rgba(22,120,139,.42),rgba(5,94,79,.36))!important;box-shadow:0 14px 28px rgba(0,12,28,.2),inset 0 1px 0 rgba(255,255,255,.22)!important}
+.customer-page .customer-panel {border:1px solid rgba(117,215,225,.3)!important;border-radius:28px!important;background:linear-gradient(145deg,rgba(9,43,66,.88),rgba(7,34,53,.86) 55%,rgba(6,77,65,.66))!important;box-shadow:0 28px 68px rgba(0,8,21,.34),inset 0 1px 0 rgba(235,255,255,.17)!important;-webkit-backdrop-filter:blur(30px) saturate(165%)!important;backdrop-filter:blur(30px) saturate(165%)!important;color:#effcff!important}
+.customer-page #authPanel.customer-panel {max-width:900px!important;margin:24px auto!important;padding:clamp(24px,3vw,42px)!important}
+.customer-page .auth-tabs {padding:6px;border:1px solid rgba(102,207,214,.22);border-radius:17px;background:rgba(3,25,42,.48)!important}
+.customer-page .auth-tabs button {min-height:52px!important;border:1px solid transparent!important;border-radius:13px!important;color:#b9dbe5!important;background:transparent!important;font-size:16px!important;font-weight:900!important}
+.customer-page .auth-tabs button.active {color:#061e30!important;background:linear-gradient(115deg,#50c5f6,#27d4a9)!important;box-shadow:0 10px 24px rgba(10,166,165,.23),inset 0 1px 0 rgba(255,255,255,.65)!important}
+.customer-page .customer-form {gap:18px!important}
+.customer-page .customer-form label {gap:9px!important;color:#d9f2f4!important;font-size:16px!important;font-weight:850!important}
+.customer-page .customer-form input {min-height:56px!important;padding:13px 15px!important;border:1px solid rgba(107,201,218,.28)!important;border-radius:15px!important;color:#f0fcff!important;background:linear-gradient(145deg,rgba(4,27,45,.84),rgba(8,57,68,.72))!important;box-shadow:inset 0 2px 8px rgba(0,7,18,.25),0 1px 0 rgba(255,255,255,.06)!important;font-size:16px!important}
+.customer-page .customer-form input::placeholder {color:#83aaba!important}
+.customer-page .customer-form .primary-button {min-height:54px!important;border-radius:15px!important;font-size:16px!important;background:linear-gradient(115deg,#176fd2,#1599bd 48%,#08a77d)!important;box-shadow:0 15px 28px rgba(0,84,126,.3),0 0 20px rgba(18,190,152,.15),inset 0 1px 0 rgba(255,255,255,.4)!important}
+.customer-page .auth-note {color:#9fc4d0!important;font-size:13px!important;line-height:2!important}
+.customer-page .customer-message {font-size:15px!important}
+.customer-page #appointmentsPanel.customer-panel {width:100%!important;max-width:none!important;padding:clamp(22px,2.4vw,40px)!important}
+.customer-page .account-heading {padding-bottom:22px;border-bottom:1px solid rgba(110,207,215,.18)}
+.customer-page .customer-profile-ident {gap:18px!important}
+.customer-page .customer-avatar {width:72px!important;height:72px!important;flex-basis:72px!important;border:1px solid rgba(180,255,242,.5)!important;border-radius:23px!important;background:linear-gradient(145deg,#1979d0,#10a984 76%)!important;box-shadow:0 14px 32px rgba(0,103,145,.32),0 0 24px rgba(24,206,160,.18),inset 0 1px 0 rgba(255,255,255,.44)!important;font-size:30px!important}
+.customer-page .account-heading h2 {color:#f2fdff!important;font-size:26px!important;font-weight:950!important}
+.customer-page .account-heading small {color:#9fc4d2!important;font-size:15px!important}
+.customer-page .account-heading .step-kicker {font-size:13px!important}
+.customer-page .appointments-heading {margin-top:30px!important;padding-top:23px!important;border-top:1px solid rgba(110,207,215,.2)!important}
+.customer-page .appointments-heading h2 {color:#effcff!important;font-size:25px!important;font-weight:950!important}
+.customer-page .appointments-heading .secondary-button,.customer-page #logoutButton {min-height:47px!important;padding:10px 16px!important;font-size:15px!important;border-radius:14px!important}
+.customer-page .customer-summary-grid {gap:16px!important;margin:26px 0 32px!important}
+.customer-page .customer-summary-card {min-height:122px!important;padding:20px 22px!important;border-radius:22px!important;border:1px solid rgba(150,236,232,.28)!important;box-shadow:0 19px 42px rgba(0,8,20,.26),inset 0 1px 0 rgba(255,255,255,.2)!important}
+.customer-page .customer-summary-card:nth-child(1) {background:linear-gradient(135deg,rgba(17,111,178,.93),rgba(7,57,95,.88))!important}
+.customer-page .customer-summary-card:nth-child(2) {background:linear-gradient(135deg,rgba(7,143,111,.92),rgba(5,73,71,.88))!important}
+.customer-page .customer-summary-card:nth-child(3) {background:linear-gradient(135deg,rgba(18,117,146,.92),rgba(6,64,80,.88))!important}
+.customer-page .customer-summary-card:nth-child(4) {background:linear-gradient(135deg,rgba(21,101,135,.92),rgba(6,73,71,.88))!important}
+.customer-page .customer-summary-card small {color:#b4dce6!important;font-size:14px!important}
+.customer-page .customer-summary-card strong {color:#f4ffff!important;font-size:31px!important;font-weight:950!important}
+.customer-page .customer-summary-card>span {width:48px!important;height:48px!important;border-radius:16px!important;color:#d7fff1!important;background:linear-gradient(145deg,rgba(61,166,224,.34),rgba(12,188,135,.3))!important;border:1px solid rgba(185,255,241,.27)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.2)!important;font-size:24px!important}
+.customer-page .appointment-list {grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr))!important;gap:18px!important;margin:20px 0 27px!important}
+.customer-page .appointment-card {min-width:0;padding:23px!important;border:1px solid rgba(124,211,222,.28)!important;border-radius:23px!important;background:linear-gradient(145deg,rgba(15,67,99,.9),rgba(7,45,65,.86) 58%,rgba(6,94,73,.64))!important;box-shadow:0 18px 42px rgba(0,9,24,.3),inset 0 1px 0 rgba(238,255,255,.17)!important}
+.customer-page .appointment-card:nth-child(3n+2) {background:linear-gradient(145deg,rgba(7,112,96,.86),rgba(7,53,66,.9))!important}
+.customer-page .appointment-card:nth-child(3n+3) {background:linear-gradient(145deg,rgba(14,79,126,.88),rgba(7,58,75,.9))!important}
+.customer-page .appointment-card:hover {transform:translateY(-5px)!important;border-color:rgba(75,231,191,.56)!important;box-shadow:0 26px 52px rgba(0,8,22,.38),0 0 23px rgba(22,197,158,.12),inset 0 1px 0 rgba(255,255,255,.2)!important}
+.customer-page .appointment-card-head {padding-bottom:14px!important;border-color:rgba(119,221,220,.2)!important}
+.customer-page .appointment-card-head strong {color:#f2fdff!important;font-size:18px!important;font-weight:950!important}
+.customer-page .appointment-status {font-size:13px!important;padding:7px 12px!important;border:1px solid rgba(122,238,211,.25)!important;border-radius:99px!important;color:#c0ffec!important;background:rgba(6,140,105,.28)!important}
+.customer-page .appointment-status.pending {color:#d5edff!important;background:rgba(23,113,179,.32)!important;border-color:rgba(106,195,245,.28)!important}
+.customer-page .appointment-status.cancelled,.customer-page .appointment-status.rejected {color:#ffd1d8!important;background:rgba(161,49,76,.31)!important;border-color:rgba(245,130,153,.28)!important}
+.customer-page .appointment-status.completed {color:#c8fff0!important;background:rgba(8,150,106,.3)!important}
+.customer-page .appointment-meta {grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px 16px!important;margin-top:16px!important;color:#b6d4df!important;font-size:15px!important;line-height:1.9!important}
+.customer-page .appointment-services {margin-top:14px!important;padding:13px 15px!important;border:1px solid rgba(104,217,190,.2)!important;border-radius:14px!important;color:#d0fff0!important;background:linear-gradient(115deg,rgba(9,121,103,.42),rgba(10,75,111,.44))!important;font-size:15px!important;line-height:1.9!important}
+.customer-page .appointment-customer-note {margin-top:10px;padding:12px 14px;border:1px solid rgba(101,193,218,.2)!important;border-radius:13px;color:#cceaf1!important;background:rgba(8,40,59,.55)!important;font-size:14px!important}
+.customer-page .customer-payment-actions {gap:10px!important;margin-top:17px!important}
+.customer-page .customer-payment-actions button {min-height:44px!important;padding:10px 15px!important;border-radius:13px!important;font-size:14px!important}
+.customer-page .customer-payment-actions .pay-button {color:#fff!important;background:linear-gradient(115deg,#176fd2,#08a67c)!important;box-shadow:0 11px 24px rgba(0,92,128,.27),inset 0 1px 0 rgba(255,255,255,.35)!important}
+.customer-page .customer-book-link {min-height:55px!important;margin:10px 0 0!important;padding:14px 25px!important;border-radius:17px!important;font-size:16px!important;background:linear-gradient(115deg,#176fd2 0%,#128fba 48%,#08a67c 100%)!important;box-shadow:0 16px 30px rgba(0,76,122,.32),0 0 22px rgba(17,203,163,.16),inset 0 1px 0 rgba(255,255,255,.43),inset 0 -3px 0 rgba(0,31,54,.2)!important}
+.customer-page .receipt-panel,.customer-page .receipt-grid {border:1px solid rgba(113,213,218,.24)!important;border-radius:18px!important;color:#eafaff!important;background:linear-gradient(145deg,rgba(10,53,77,.85),rgba(7,39,59,.82))!important}
+.customer-page .receipt-grid span,.customer-page .receipt-payments span,.customer-page .receipt-payments small {color:#a7c7d3!important}
+.customer-page .receipt-grid strong,.customer-page .receipt-panel h3,.customer-page .receipt-panel h4 {color:#effcff!important}
+.customer-page .empty-state {padding:40px 18px!important;border:1px dashed rgba(102,207,211,.34);border-radius:20px;color:#b1d1dc!important;background:rgba(6,42,60,.42)!important;font-size:16px!important}
+
+/* Booking storefront: make the first impression feel like the product, not a plain form. */
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) {
+  color:#ecfbff!important;background-color:#04131f!important;
+  background-image:radial-gradient(ellipse at 7% 7%,rgba(29,125,216,.27),transparent 30%),radial-gradient(ellipse at 94% 12%,rgba(8,177,132,.25),transparent 30%),radial-gradient(ellipse at 57% 100%,rgba(10,88,131,.2),transparent 43%),linear-gradient(132deg,#04111d 0%,#082238 49%,#061a28 100%)!important;
+  background-attachment:fixed!important;
+}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .topbar {
+  width:min(1440px,calc(100% - 48px));min-height:76px;margin:0 auto 8px;padding:8px 18px;
+  border:1px solid rgba(105,205,216,.24);border-radius:0 0 22px 22px;
+  background:linear-gradient(125deg,rgba(8,35,55,.88),rgba(7,48,57,.76));
+  box-shadow:0 15px 39px rgba(0,8,19,.22),inset 0 1px 0 rgba(230,255,255,.13);
+  -webkit-backdrop-filter:blur(23px) saturate(155%);backdrop-filter:blur(23px) saturate(155%);
+}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .brand-copy strong {color:#f1fcff}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .brand-copy small {color:#91b8c8}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .app-shell {width:min(1440px,calc(100% - 48px));margin-inline:auto}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .intro {
+  position:relative;margin:26px auto 30px;padding:36px 24px 40px;overflow:hidden;border:1px solid rgba(104,207,222,.24);border-radius:31px;
+  background:radial-gradient(circle at 13% 25%,rgba(45,170,237,.18),transparent 27%),radial-gradient(circle at 89% 78%,rgba(27,205,157,.17),transparent 28%),linear-gradient(125deg,rgba(9,46,74,.86),rgba(8,59,75,.78) 56%,rgba(7,81,66,.68));
+  box-shadow:0 25px 65px rgba(0,8,22,.32),inset 0 1px 0 rgba(241,255,255,.17);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px)
+}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .intro::after {content:"";position:absolute;left:8%;top:-180px;width:340px;height:340px;border:1px solid rgba(221,255,250,.13);border-radius:50%;box-shadow:0 0 0 30px rgba(255,255,255,.025),0 0 0 68px rgba(255,255,255,.018);pointer-events:none}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .eyebrow {color:#a7e8e6!important;border:1px solid rgba(112,218,218,.24)!important;background:rgba(4,36,55,.48)!important}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .intro h1 {color:#f3fdff!important;font-size:clamp(32px,4vw,49px)!important;text-shadow:0 5px 25px rgba(0,10,26,.24)}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .intro p {color:#b7d5e0!important;font-size:17px!important;max-width:760px}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gradient-text {background:linear-gradient(100deg,#59c9ff 6%,#44e3bb 88%)!important;-webkit-background-clip:text!important;background-clip:text!important}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gender-section {max-width:none;padding:26px 28px 24px;border:1px solid rgba(103,201,217,.22);border-radius:28px;background:linear-gradient(145deg,rgba(8,42,64,.78),rgba(7,51,59,.62));box-shadow:0 20px 55px rgba(0,8,21,.24),inset 0 1px 0 rgba(255,255,255,.12);-webkit-backdrop-filter:blur(25px);backdrop-filter:blur(25px)}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .step-kicker {color:#65dfc5!important;font-size:14px!important}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .section-heading h2 {color:#effcff!important;font-size:25px!important}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .section-note {color:#9fc2d0!important;font-size:14px!important}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gender-grid {gap:22px}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gender-card {min-height:245px;padding:28px;border:1px solid rgba(106,208,220,.31)!important;border-radius:25px!important;color:#f1fcff!important;background:linear-gradient(135deg,rgba(16,87,135,.91),rgba(7,45,75,.88) 65%,rgba(6,80,74,.72))!important;box-shadow:0 21px 45px rgba(0,9,24,.34),inset 0 1px 0 rgba(234,255,255,.22)!important;-webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%)}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gender-card.female-card {background:linear-gradient(135deg,rgba(9,102,105,.91),rgba(7,53,69,.9) 62%,rgba(7,99,75,.76))!important;border-color:rgba(83,225,182,.34)!important}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gender-card::before {background:radial-gradient(circle at 19% 23%,rgba(72,201,250,.22),transparent 46%),linear-gradient(115deg,rgba(255,255,255,.08),transparent 60%);opacity:1}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gender-card:hover {transform:translateY(-7px) scale(1.008);border-color:rgba(91,241,199,.65)!important;box-shadow:0 30px 60px rgba(0,8,22,.42),0 0 27px rgba(32,196,171,.13),inset 0 1px 0 rgba(255,255,255,.3)!important}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gender-tag {color:#8debd9!important;font-size:12px!important}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gender-content strong {color:#f4fdff!important;font-size:24px!important}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gender-content small {color:#bad8e4!important;font-size:15px!important}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .card-arrow {width:38px;height:38px;border:1px solid rgba(166,246,234,.3);color:#c8fff0;background:linear-gradient(145deg,rgba(32,131,184,.62),rgba(7,153,115,.6));box-shadow:0 9px 20px rgba(0,8,20,.22),inset 0 1px 0 rgba(255,255,255,.27)}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .home-footnote {color:#a6c8d3!important;font-size:14px!important}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .shield-icon {color:#b1ffe5;border-color:rgba(88,230,187,.42);background:rgba(10,145,111,.23)}
+
+/* Booking flow panel, stepper, branch/service/employee choices and schedule. */
+.booking-section {padding-top:30px!important}
+.booking-head {padding:18px 22px;border:1px solid rgba(103,205,218,.25);border-radius:22px;background:linear-gradient(125deg,rgba(8,43,68,.83),rgba(7,68,68,.66));box-shadow:0 17px 38px rgba(0,8,22,.23),inset 0 1px 0 rgba(255,255,255,.14)}
+.booking-title-wrap h2 {color:#f1fcff!important;font-size:28px!important}
+.booking-kicker {color:#74e9cf!important;font-size:14px!important}
+.back-link {color:#b2d8e2!important;font-size:15px!important;font-weight:800}
+.back-link:hover {color:#6be8ca!important}
+.stepper {padding:16px 21px!important;border:1px solid rgba(103,206,218,.25)!important;border-radius:19px!important;background:linear-gradient(145deg,rgba(8,39,61,.9),rgba(7,62,64,.76))!important;box-shadow:0 14px 33px rgba(0,8,22,.23),inset 0 1px 0 rgba(255,255,255,.13)!important}
+.step-item {color:#9dbdc9!important}
+.step-item span {width:35px!important;height:35px!important;flex-basis:35px!important;color:#b6d8e2!important;border:1px solid rgba(115,207,219,.28)!important;background:rgba(4,31,49,.8)!important;font-size:14px!important}
+.step-item small {font-size:14px!important;font-weight:800}
+.step-item.active {color:#85f1d4!important}
+.step-item.active span,.step-item.done span {color:#042638!important;background:linear-gradient(135deg,#57c8f7,#20d3a9)!important;box-shadow:0 7px 18px rgba(16,185,173,.28),0 0 16px rgba(35,204,174,.15)!important}
+.step-item.done {color:#67dcbf!important}
+.stepper>i {height:2px!important;background:linear-gradient(90deg,rgba(65,186,225,.18),rgba(50,208,167,.5))!important}
+.booking-layout {grid-template-columns:minmax(0,1fr) 370px!important;gap:22px!important}
+.booking-main,.summary-card {border:1px solid rgba(104,204,220,.27)!important;border-radius:25px!important;color:#eafaff!important;background:linear-gradient(145deg,rgba(9,45,68,.91),rgba(7,37,56,.88) 58%,rgba(6,79,66,.67))!important;box-shadow:0 24px 57px rgba(0,8,21,.34),inset 0 1px 0 rgba(234,255,255,.16)!important;-webkit-backdrop-filter:blur(28px) saturate(160%)!important;backdrop-filter:blur(28px) saturate(160%)!important}
+.booking-main {padding:clamp(22px,2.4vw,34px)!important}
+.panel-topline {color:#b2d2df!important;border-color:rgba(107,205,214,.2)!important;font-size:15px!important}
+.panel-dot {width:9px;height:9px;background:linear-gradient(135deg,#49c5f6,#20d4a7)!important;box-shadow:0 0 0 5px rgba(33,201,169,.12),0 0 18px rgba(31,201,169,.28)!important}
+.content-heading {color:#f0fcff!important;font-size:23px!important}
+.content-subheading {color:#aac9d5!important;font-size:16px!important;line-height:2!important}
+.search-field input,.branch-row,.date-box,.slot-panel,.service-toolbar,.service-price-note,.service-selection-bar,
+.booking-review-card-premium,.customer-form-card-premium,.confirmation-intro-premium,.booking-review-card,.review-card {
+  border:1px solid rgba(104,202,218,.24)!important;border-radius:18px!important;color:#effcff!important;
+  background:linear-gradient(145deg,rgba(7,39,60,.84),rgba(8,68,67,.64))!important;
+  box-shadow:0 13px 30px rgba(0,8,22,.23),inset 0 1px 0 rgba(235,255,255,.13)!important;
+  -webkit-backdrop-filter:blur(24px) saturate(150%)!important;backdrop-filter:blur(24px) saturate(150%)!important;
+}
+.search-field input {min-height:54px!important;padding:12px 46px 12px 15px!important;color:#effcff!important;font-size:16px!important}
+.search-field input::placeholder {color:#8eafbe!important}
+.option-card,.service-card,.employee-card {border:1px solid rgba(101,197,215,.25)!important;border-radius:17px!important;color:#eafaff!important;background:linear-gradient(145deg,rgba(14,65,96,.82),rgba(7,47,65,.84) 62%,rgba(7,93,75,.55))!important;box-shadow:0 12px 28px rgba(0,8,22,.2),inset 0 1px 0 rgba(244,255,255,.13)!important}
+.option-card:nth-child(3n+2),.employee-card:nth-child(3n+2),.service-card:nth-child(3n+2) {background:linear-gradient(145deg,rgba(8,109,91,.83),rgba(7,54,67,.86))!important}
+.option-card:hover,.service-card:hover,.employee-card:hover {transform:translateY(-4px)!important;border-color:rgba(73,228,192,.58)!important;box-shadow:0 20px 40px rgba(0,8,22,.32),0 0 19px rgba(33,204,169,.1)!important}
+.option-card.selected,.service-card.selected,.employee-card.selected {border-color:rgba(86,245,196,.82)!important;background:linear-gradient(125deg,rgba(22,120,159,.94),rgba(6,142,107,.88))!important;box-shadow:0 0 0 3px rgba(37,218,171,.14),0 17px 35px rgba(0,8,22,.28),inset 0 1px 0 rgba(255,255,255,.28)!important}
+.option-avatar,.service-icon,.employee-avatar {color:#c5ffef!important;border:1px solid rgba(152,245,224,.3)!important;background:linear-gradient(145deg,rgba(50,160,219,.4),rgba(8,168,124,.4))!important;box-shadow:0 8px 19px rgba(0,10,23,.19),inset 0 1px 0 rgba(255,255,255,.18)!important}
+.option-meta strong,.service-info strong,.employee-meta strong {color:#f1fcff!important;font-size:17px!important}
+.option-meta small,.service-info>small,.employee-meta small {color:#add0db!important;font-size:14px!important}
+.option-meta em {color:#80ead0!important;font-size:13px!important}
+.check-mark,.service-check {border:1px solid rgba(132,222,215,.35)!important;color:transparent;background:rgba(3,27,44,.68)!important}
+.selected .check-mark,.service-card.selected .service-check {color:#052638!important;background:linear-gradient(135deg,#5acafa,#28d8a6)!important;border-color:transparent!important;box-shadow:0 0 16px rgba(39,213,171,.25)!important}
+.branch-row label,.calendar-head,.slot-title {color:#d7f0f3!important;font-size:15px!important}
+.branch-row select {max-width:68%;min-height:44px;padding:9px 12px!important;border:1px solid rgba(105,205,219,.3)!important;border-radius:12px!important;color:#effcff!important;background:rgba(4,32,49,.8)!important;font-size:15px!important}
+.service-filter-heading strong {color:#eafaff!important;font-size:16px!important}
+.service-filter {min-height:42px!important;padding:8px 16px!important;border:1px solid rgba(103,204,217,.28)!important;border-radius:999px!important;color:#b6d8e1!important;background:rgba(4,38,57,.7)!important;font-size:14px!important}
+.service-filter.active {color:#03283a!important;background:linear-gradient(115deg,#54c9f5,#23d5a8)!important;box-shadow:0 9px 20px rgba(21,171,168,.23)!important}
+.service-category-title {color:#eafaff!important;font-size:19px!important}
+.service-screen .service-card {min-height:123px!important;padding:20px!important}
+.service-screen .service-info strong {color:#f5ffff!important;font-size:19px!important}
+.service-screen .service-meta b {color:#72f0cb!important;font-size:17px!important}
+.service-screen .service-meta small {color:#b4d2df!important;font-size:15px!important}
+.service-screen .service-check {border-color:rgba(142,233,220,.38)!important;background:rgba(3,33,50,.72)!important}
+.service-screen .service-card.selected .service-check {background:linear-gradient(135deg,#55c7f7,#24d6a5)!important;color:#042a3b!important}
+.service-price-note {color:#e8fbff!important}
+.service-price-note strong {color:#ecffff!important;font-size:17px!important}
+.service-price-note small {color:#b0d1dc!important;font-size:14px!important}
+.service-selection-bar {color:#eaffff!important}
+.selection-count-wrap strong {color:#f3ffff!important;font-size:17px!important}
+.selection-count-wrap small {color:#aed0dc!important;font-size:14px!important}
+.clear-services-button {color:#80f0d0!important;font-size:14px!important}
+.date-box,.slot-panel {padding:19px!important}
+.calendar-head strong,.slot-title {color:#effcff!important;font-size:17px!important}
+.calendar-weekdays span {color:#91c1ce!important;font-size:13px!important}
+.calendar-day {border:1px solid rgba(105,197,214,.17)!important;border-radius:11px!important;color:#cce9ef!important;background:rgba(4,39,58,.74)!important;font-size:14px!important}
+.calendar-day:hover:not(:disabled) {border-color:rgba(69,229,191,.52)!important;color:#fff!important;background:rgba(15,120,112,.52)!important}
+.calendar-day.selected {color:#04293b!important;background:linear-gradient(130deg,#51c9f4,#25d4a7)!important;box-shadow:0 8px 19px rgba(12,158,153,.28)!important}
+.calendar-day:disabled {color:#617e8b!important;background:rgba(3,24,39,.48)!important}
+.calendar-nav {color:#c9f5f0!important;border-color:rgba(105,205,219,.28)!important;background:rgba(7,57,75,.8)!important}
+.jalali-preview {border-color:rgba(104,202,218,.18)!important;color:#a8cfda!important;font-size:13px!important}
+.slot-title small {color:#9dc4d0!important}
+.slot-button {min-height:43px!important;border:1px solid rgba(105,197,215,.24)!important;border-radius:12px!important;color:#d0edf0!important;background:rgba(5,42,62,.78)!important;font-size:14px!important;font-weight:800!important}
+.slot-button:hover,.slot-button.selected {color:#042a3b!important;background:linear-gradient(125deg,#53c7f4,#24d7a8)!important;box-shadow:0 8px 19px rgba(9,164,154,.25)!important}
+.slot-empty {color:#a4c7d3!important;font-size:14px!important}
+.summary-heading strong {color:#f3fdff!important;font-size:17px!important}
+.summary-heading small,.summary-line,.summary-service,.summary-assurance {color:#a9cbd6!important;font-size:14px!important}
+.summary-icon,.empty-orb {color:#c4ffed!important;border:1px solid rgba(124,226,218,.27)!important;background:linear-gradient(145deg,rgba(42,151,204,.42),rgba(7,159,118,.38))!important}
+.summary-empty p,.summary-line strong,.summary-service strong {color:#eafaff!important;font-size:14px!important}
+.summary-empty small {color:#9ec3cf!important;font-size:13px!important}
+.summary-total,.review-total-premium {border:1px solid rgba(88,226,190,.28)!important;border-radius:15px!important;color:#cff7ec!important;background:linear-gradient(115deg,rgba(12,111,107,.55),rgba(13,75,111,.6))!important;box-shadow:0 11px 24px rgba(0,8,20,.2),inset 0 1px 0 rgba(255,255,255,.12)!important}
+.summary-total strong,.review-total strong {color:#85f4d0!important;font-size:21px!important}
+.summary-time,.summary-assurance {color:#acd1dc!important;background:rgba(5,49,65,.52)!important}
+.step-actions {border-color:rgba(106,206,216,.2)!important}
+.primary-button,.step-actions .primary-button {min-height:50px!important;padding:12px 23px!important;border:1px solid rgba(169,255,235,.42)!important;border-radius:15px!important;color:#03283b!important;background:linear-gradient(115deg,#55cafa 0%,#21d3a8 100%)!important;box-shadow:0 14px 29px rgba(6,132,157,.32),0 0 21px rgba(29,202,164,.18),inset 0 1px 0 rgba(255,255,255,.62),inset 0 -3px 0 rgba(0,53,58,.16)!important;font-size:16px!important;font-weight:950!important}
+.secondary-button {min-height:48px!important;padding:11px 19px!important;border:1px solid rgba(105,202,218,.32)!important;border-radius:14px!important;color:#c7eaf0!important;background:linear-gradient(145deg,rgba(16,72,98,.86),rgba(7,52,66,.86))!important;box-shadow:0 9px 20px rgba(0,9,23,.2),inset 0 1px 0 rgba(255,255,255,.14)!important;font-size:15px!important}
+.action-hint {color:#a4c8d4!important;font-size:14px!important}
+.confirmation-intro-premium {background:radial-gradient(circle at 10% 15%,rgba(44,158,225,.14),transparent 30%),linear-gradient(115deg,rgba(8,48,75,.88),rgba(7,86,72,.72))!important}
+.confirmation-intro-premium .content-heading {color:#f2fdff!important;font-size:27px!important}
+.confirmation-intro-premium .content-subheading {color:#afd1dc!important;font-size:15px!important}
+.confirmation-step-icon,.form-card-icon,.review-card-icon {color:#d7fff1!important;border:1px solid rgba(135,233,218,.34)!important;background:linear-gradient(145deg,rgba(49,153,215,.5),rgba(8,166,121,.52))!important}
+.customer-form-card-premium,.booking-review-card-premium {background:linear-gradient(145deg,rgba(8,44,66,.88),rgba(7,41,57,.88) 58%,rgba(7,82,69,.62))!important}
+.form-card-heading-premium h4,.review-card-heading-premium h4 {color:#f0fcff!important;font-size:19px!important}
+.form-card-heading-premium small,.review-card-heading-premium small,.required-fields-note {color:#a9cbd7!important;font-size:13px!important}
+.form-field-premium label {color:#d9eff3!important;font-size:15px!important}
+.form-input-wrap {border:1px solid rgba(111,201,217,.28)!important;background:linear-gradient(145deg,rgba(4,31,49,.86),rgba(8,61,68,.78))!important}
+.form-input-wrap:focus-within {border-color:rgba(55,227,185,.72)!important;background:rgba(6,44,59,.92)!important;box-shadow:0 0 0 4px rgba(23,196,157,.13)!important}
+.form-input-wrap>span {color:#72e9cf!important}
+.form-input-wrap input {color:#f2fdff!important;font-size:16px!important}
+.form-input-wrap input::placeholder,.form-field-premium textarea::placeholder {color:#7ea8b8!important}
+.form-field-premium textarea {border:1px solid rgba(111,201,217,.28)!important;color:#effcff!important;background:linear-gradient(145deg,rgba(4,31,49,.86),rgba(8,61,68,.78))!important;font-size:16px!important}
+.customer-form-welcome,.form-privacy-note-premium,.form-submit-hint,.review-overview-cell,.review-time-card,.review-final-note-premium {border:1px solid rgba(105,206,214,.2)!important;color:#d5f2f2!important;background:linear-gradient(135deg,rgba(12,89,101,.44),rgba(13,63,100,.42))!important}
+.customer-form-welcome strong,.review-overview-cell strong,.review-time-card strong,.form-submit-hint strong {color:#f0fcff!important;font-size:14px!important}
+.customer-form-welcome small,.review-overview-cell small,.review-time-card small,.form-submit-hint small {color:#a9c9d4!important;font-size:12px!important}
+.form-privacy-note-premium small,.review-final-note-premium {color:#a9ccd5!important;font-size:12px!important;line-height:2!important}
+.review-overview-cell button,.review-time-card button,.review-section-heading button {color:#9af4d9!important;background:rgba(4,132,110,.3)!important;border:1px solid rgba(89,225,181,.24)!important;border-radius:10px!important;font-size:12px!important}
+.review-section-heading {border-color:rgba(106,205,214,.2)!important}
+.review-section-heading>strong {color:#eafaff!important;font-size:15px!important}
+.review-service-premium {border-color:rgba(108,198,211,.15)!important}
+.review-service-index {color:#c4ffee!important;background:linear-gradient(145deg,rgba(36,142,195,.38),rgba(7,153,111,.36))!important}
+.review-service-name,.review-service-premium>strong {color:#e3f7f8!important;font-size:13px!important}
+.review-service-name small {color:#a3c2cf!important;font-size:12px!important}
+.review-ready-chip,.confirmation-secure-chip {color:#b9ffe4!important;border:1px solid rgba(95,222,179,.24)!important;background:rgba(7,140,103,.24)!important;font-size:12px!important}
+.final-price-control {border:1px solid rgba(89,226,187,.36)!important;background:linear-gradient(145deg,rgba(4,31,49,.9),rgba(7,86,72,.68))!important}
+.final-price-control input {color:#90f4d2!important;font-size:19px!important}
+.final-price-control input::placeholder {color:#7fa8b5!important}
+.final-price-control em {color:#b1d4dd!important;font-size:13px!important}
+.success-screen {border:1px solid rgba(100,211,216,.28)!important;color:#effcff!important;background:linear-gradient(145deg,rgba(9,47,71,.91),rgba(7,69,67,.82))!important;box-shadow:0 25px 60px rgba(0,8,20,.32),inset 0 1px 0 rgba(255,255,255,.17)!important}
+.success-screen h2 {color:#f4ffff!important}.success-screen>p,.success-ticket {color:#b7d4df!important}
+.success-ticket {border-color:rgba(103,209,211,.25)!important;background:rgba(3,32,50,.52)!important}
+.site-footer {color:#92b8c6!important;border-color:rgba(105,203,213,.2)!important}
+.footer-brand {color:#d4edf1!important}
+.toast {color:#effcff!important;background:linear-gradient(135deg,rgba(9,51,73,.96),rgba(7,90,73,.94))!important;border:1px solid rgba(111,222,206,.3)!important;box-shadow:0 17px 42px rgba(0,7,20,.36)!important}
+
+@media(max-width:1100px){
+ .booking-layout {grid-template-columns:minmax(0,1fr) 320px!important}
+ .customer-page .customer-summary-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:760px){
+ .manager-page .manager-tabs button,.barber-page .manager-tabs button,.owner-page .owner-tabs button {font-size:14px!important;min-height:44px!important}
+ .customer-page .customer-shell {width:calc(100% - 24px)!important;margin:16px auto 42px!important}
+ .customer-page .customer-intro {display:block!important;position:relative!important;min-height:0!important;padding:20px 19px 22px!important;border-radius:22px!important}
+ .customer-page .customer-intro-copy {width:auto!important;max-width:none!important;padding-left:76px!important}
+ .customer-page .customer-intro-orb {position:absolute!important;top:18px!important;left:18px!important;right:auto!important;width:62px!important;height:62px!important;flex-basis:62px!important;margin:0!important;border-radius:18px!important}
+ .customer-page .customer-intro-orb span {font-size:29px!important}
+ .customer-page .customer-intro h1 {font-size:clamp(22px,5vw,29px)!important;line-height:1.55!important}
+ .customer-page .customer-intro p {font-size:14px!important;line-height:1.9!important}
+ .customer-page .customer-intro-badge {display:none!important}
+ .customer-page #appointmentsPanel.customer-panel {padding:18px!important;border-radius:22px!important}
+ .customer-page .account-heading {align-items:flex-start!important;flex-wrap:wrap!important}
+ .customer-page .customer-profile-ident {gap:12px!important}
+ .customer-page .customer-avatar {width:58px!important;height:58px!important;flex-basis:58px!important;border-radius:18px!important}
+ .customer-page .account-heading h2 {font-size:21px!important}
+ .customer-page .appointments-heading h2 {font-size:21px!important}
+ .customer-page .customer-summary-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;margin:17px 0 23px!important}
+ .customer-page .customer-summary-card {min-height:100px!important;padding:13px!important;border-radius:17px!important}
+ .customer-page .customer-summary-card strong {font-size:25px!important}
+ .customer-page .customer-summary-card small {font-size:12px!important}
+ .customer-page .appointment-list {grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+ .customer-page .appointment-card {padding:16px!important;border-radius:18px!important}
+ .customer-page .appointment-card-head strong {font-size:16px!important}
+ .customer-page .appointment-meta {grid-template-columns:1fr!important;font-size:14px!important;gap:7px!important}
+ .customer-page .appointment-services {font-size:14px!important}
+ .customer-page .customer-book-link {width:100%!important;justify-content:center!important}
+ .customer-page #authPanel.customer-panel {padding:20px!important;border-radius:22px!important}
+ .customer-page .customer-form label {font-size:15px!important}
+ .customer-page .customer-form input {min-height:52px!important;font-size:16px!important}
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .app-shell {width:calc(100% - 24px)!important}
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .topbar {width:calc(100% - 20px)!important;min-height:66px;padding:7px 10px;border-radius:0 0 17px 17px}
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .intro {margin:17px auto 18px;padding:25px 15px 28px;border-radius:22px}
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .intro h1 {font-size:clamp(25px,6vw,34px)!important}
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .intro p {font-size:14px!important}
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gender-section {padding:18px 14px;border-radius:21px}
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .section-heading {align-items:flex-start;flex-direction:column;gap:4px}
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .section-heading h2 {font-size:20px!important}
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gender-grid {grid-template-columns:1fr;gap:12px}
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gender-card {min-height:172px;padding:17px;border-radius:19px}
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gender-content strong {font-size:19px!important}
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .gender-content small {font-size:13px!important}
+ .booking-head {padding:13px 14px;border-radius:17px;align-items:flex-start}
+ .booking-title-wrap h2 {font-size:21px!important}
+ .stepper {gap:4px!important;padding:11px 7px!important;border-radius:15px!important}
+ .step-item {flex-direction:column;gap:4px!important}
+ .step-item span {width:29px!important;height:29px!important;flex-basis:29px!important}
+ .step-item small {font-size:11px!important}
+ .stepper>i {max-width:22px!important;margin-top:-14px}
+ .booking-layout {grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+ .booking-main {min-height:0;padding:17px!important;border-radius:20px!important}
+ .summary-card {position:static!important;padding:16px!important;border-radius:19px!important}
+ .content-heading {font-size:20px!important}
+ .content-subheading {font-size:14px!important}
+ .option-grid,.employee-grid {grid-template-columns:1fr!important}
+ .service-screen .service-card {min-height:104px!important;padding:15px!important}
+ .service-screen .service-info strong {font-size:17px!important}
+ .service-screen .service-meta b {font-size:15px!important}
+ .service-screen .service-meta small {font-size:14px!important}
+ .date-time-grid {grid-template-columns:1fr!important;gap:11px!important}
+ .calendar-day {min-height:36px!important}
+ .slot-grid {grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ .confirmation-grid-premium {grid-template-columns:1fr!important}
+ .customer-form-card-premium,.booking-review-card-premium {padding:17px!important}
+ .form-field-premium label {font-size:14px!important}
+ .form-input-wrap {min-height:53px!important}
+ .form-input-wrap input {font-size:16px!important}
+ .review-overview-cell strong {font-size:13px!important}
+ .review-total-premium {align-items:stretch!important;flex-direction:column!important}
+ .final-price-control {width:100%!important;min-width:0!important;min-height:49px!important}
+}
+@media(max-width:420px){
+ .customer-page .customer-summary-card {min-height:92px!important}
+ .customer-page .customer-summary-card>span {width:38px!important;height:38px!important}
+ .customer-page .appointment-card-head {align-items:flex-start!important;flex-direction:column!important}
+ .step-item small {font-size:10px!important}
+ .stepper>i {max-width:14px!important}
+ .slot-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Search field polish — keep the service search inside the same dark glass language. */
+.service-search {
+  min-height:56px!important;padding:0 15px!important;border:1px solid rgba(106,202,218,.3)!important;border-radius:15px!important;
+  color:#8cebd7!important;background:linear-gradient(145deg,rgba(4,31,49,.92),rgba(7,70,69,.78))!important;
+  box-shadow:inset 0 2px 8px rgba(0,7,18,.25),0 7px 17px rgba(0,8,22,.16)!important;
+}
+.service-search:focus-within {border-color:rgba(57,226,186,.72)!important;box-shadow:0 0 0 4px rgba(24,194,157,.12),inset 0 2px 8px rgba(0,7,18,.25)!important}
+.service-search>span {color:#6be8ca!important}
+.service-search input {min-height:44px!important;color:#effcff!important;background:transparent!important;font-size:16px!important}
+.service-search input::placeholder {color:#81aab9!important;opacity:1!important}
+.service-search kbd {color:#b4eee0!important;border:1px solid rgba(110,215,203,.2)!important;background:rgba(5,94,83,.4)!important;font-size:12px!important}
+@media(max-width:760px){.service-search{min-height:51px!important;padding-inline:12px!important}.service-search input{font-size:15px!important}.service-search kbd{display:none!important}}

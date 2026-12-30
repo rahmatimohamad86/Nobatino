@@ -1,0 +1,25 @@
+.barber-day{display:grid;grid-template-columns:110px 1fr 1fr 110px;gap:10px;align-items:center;padding:12px;border:1px solid #e1e8ef;border-radius:14px;background:#ffffffa8}.barber-day input[type=time],.barber-form input,.barber-form textarea{width:100%;border:1px solid #d5dee7;border-radius:12px;background:#ffffffc9;padding:11px;color:#243447;font:inherit}.barber-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:16px}.barber-appointment{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:16px;border:1px solid #e1e8ef;border-radius:14px;background:#ffffffa8}.barber-appointment small{display:block;color:#718096;margin-top:6px}.barber-actions{display:flex;gap:8px;flex-wrap:wrap}.barber-actions button,.barber-inline{border:0;border-radius:10px;padding:9px 12px;cursor:pointer;background:#e8eef4;color:#34465a;font:inherit}.barber-actions .approve{background:#e5f5ee;color:#267b59}.barber-actions .reject{background:#fcebe8;color:#a64b40}.barber-empty{padding:24px;text-align:center;color:#718096}@media(max-width:620px){.barber-day{grid-template-columns:1fr 1fr}.barber-day strong,.barber-day label{grid-column:span 2}.barber-appointment{grid-template-columns:1fr}.barber-actions button{flex:1}}
+
+
+/* Barber customer history and performance workspace */
+.barber-panel{backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);background:linear-gradient(145deg,rgba(255,255,255,.78),rgba(239,246,250,.54));border:1px solid rgba(255,255,255,.82);box-shadow:0 18px 48px rgba(40,75,105,.08)}
+.barber-metric-grid .metric,.barber-report-grid .metric{background:rgba(255,255,255,.67);border-color:rgba(137,166,190,.24);backdrop-filter:blur(14px)}
+.barber-shortcuts{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.barber-customer-list,.barber-report-services{display:grid;gap:10px;margin-top:16px}
+.barber-customer-card,.barber-history-card,.barber-report-service{border:1px solid rgba(137,166,190,.26);border-radius:16px;background:rgba(255,255,255,.62);padding:15px;backdrop-filter:blur(12px)}
+.barber-customer-card{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.barber-customer-card>div:first-child{display:grid;gap:5px}.barber-customer-card small,.barber-history-card small,.barber-report-service small{color:#718096}
+.barber-customer-meta{display:grid;justify-items:end;gap:5px;min-width:170px}.barber-customer-meta>strong{color:#226c88}
+.barber-customer-meta button{margin-top:5px}
+.barber-search{display:flex;align-items:end;gap:10px;flex-wrap:wrap;margin:16px 0}
+.barber-search input,.barber-search select{min-width:220px;max-width:100%;border:1px solid rgba(137,166,190,.35);border-radius:12px;background:rgba(255,255,255,.76);padding:11px 13px;font:inherit;color:#26394c}
+.barber-search label{display:grid;gap:6px;font-weight:700}
+.barber-link-button{border:0;background:transparent;color:#147c9c;padding:7px 0;cursor:pointer;font:inherit;font-weight:700}
+.barber-history-card{display:grid;gap:10px}.barber-history-heading,.barber-history-values,.barber-report-service{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.barber-history-card p{margin:0;color:#4b6074}.barber-history-values{font-size:13px;color:#687b8d}
+.barber-status{display:inline-flex;padding:5px 10px;border-radius:999px;background:#edf2f7;color:#536579;font-size:12px}
+.barber-status.status-completed{background:#e6f5ee;color:#24784f}.barber-status.status-confirmed{background:#e7f2fb;color:#286d9d}.barber-status.status-rejected,.barber-status.status-cancelled{background:#fcecea;color:#a54d43}
+.barber-report-grid{margin-top:16px}.barber-report-grid .metric strong{font-size:clamp(18px,2.4vw,25px);overflow-wrap:anywhere}.barber-report-grid .metric strong small{font-size:12px;color:#708095;font-weight:500}
+.barber-report-note{padding:12px 14px;border-radius:12px;background:rgba(225,239,247,.64);color:#63788b;font-size:13px;line-height:1.9}
+.barber-section-heading{margin:22px 0 10px;font-size:17px}.barber-report-service b{color:#226c88;white-space:nowrap}
+@media(max-width:650px){.barber-customer-card{align-items:stretch;flex-direction:column}.barber-customer-meta{justify-items:start;min-width:0}.barber-customer-meta button{width:100%}.barber-search{align-items:stretch;flex-direction:column}.barber-search input,.barber-search select{width:100%;min-width:0}.barber-search button{width:100%}.barber-shortcuts>*{flex:1 1 145px}.barber-history-values{align-items:flex-start;flex-direction:column}}

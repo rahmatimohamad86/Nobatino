@@ -1,0 +1,62 @@
+.customer-shell{width:min(900px,calc(100% - 36px));margin:0 auto 60px}.customer-intro{text-align:center;padding:42px 0 24px}.customer-intro h1{margin:8px 0;color:#293d52;font-size:clamp(25px,4vw,36px);font-weight:900}.customer-intro p{color:var(--muted);margin:0}.customer-panel{max-width:760px;margin:0 auto;padding:clamp(18px,4vw,30px);border-radius:24px}.auth-tabs{display:flex;gap:8px;padding:5px;border-radius:14px;background:rgba(95,119,145,.08);margin-bottom:20px}.auth-tabs button{flex:1;border:0;border-radius:10px;padding:10px;background:transparent;color:var(--muted);font-weight:800}.auth-tabs button.active{background:#fff;color:#278fa9;box-shadow:0 5px 16px #324b6412}.customer-form{display:grid;gap:14px}.customer-form label{display:grid;gap:6px;color:#526579;font-size:13px;font-weight:700}.customer-form input{width:100%;min-height:46px;padding:10px 13px;border:1px solid rgba(133,155,177,.28);border-radius:12px;background:rgba(255,255,255,.72);color:var(--ink)}.customer-form .primary-button{margin-top:5px}.customer-message{min-height:24px;margin:12px 0 0;color:#b04d55;font-size:13px}.customer-message.success{color:#168b76}.auth-note{display:block;color:var(--muted);font-size:11px;line-height:1.9}.account-heading,.appointments-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.account-heading h2,.appointments-heading h2{margin:4px 0;color:#2d4155;font-size:20px}.account-heading small{color:var(--muted)}.appointments-heading{border-top:1px solid #8799aa24;margin-top:22px;padding-top:18px}.appointment-list{display:grid;gap:12px;margin:16px 0}.appointment-card{padding:16px;border:1px solid rgba(255,255,255,.9);border-radius:16px;background:rgba(255,255,255,.48);box-shadow:var(--shadow-soft)}.appointment-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.appointment-card strong{color:#34495e}.appointment-status{padding:4px 10px;border-radius:99px;background:#e8eef5;color:#60758a;font-size:11px;font-weight:800}.appointment-status.confirmed{background:#e2f5ed;color:#168467}.appointment-status.pending{background:#fff3dc;color:#a87521}.appointment-status.cancelled,.appointment-status.rejected{background:#fbe9e9;color:#b44c55}.appointment-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 14px;margin-top:10px;color:#6b7d90;font-size:12px}.appointment-services{margin-top:9px;color:#53687d;font-size:12px}.appointment-actions{display:flex;justify-content:flex-end;margin-top:12px}.appointment-actions button{border:1px solid #d9aeb1;background:#fff7f7;color:#ad4f58;border-radius:10px;padding:7px 12px;font-size:12px;font-weight:800}.customer-book-link{display:flex;width:max-content;margin:18px auto 0;text-decoration:none;align-items:center;justify-content:center}.customer-home-link{text-decoration:none;padding:8px 13px;font-size:12px}.empty-state{text-align:center;padding:28px 12px;color:var(--muted)}@media(max-width:560px){.topbar{width:calc(100% - 28px)}.appointment-meta{grid-template-columns:1fr}.customer-intro{padding-top:28px}.account-heading{align-items:flex-start}}
+
+.customer-payment-actions{flex-wrap:wrap}.customer-payment-actions button{border:1px solid #c9d7e2;background:#f7fbff;color:#486176;border-radius:10px;padding:8px 12px;font-size:12px;font-weight:800}.customer-payment-actions .pay-button{background:linear-gradient(135deg,#237f9b,#39a8b5);border-color:transparent;color:#fff}.receipt-panel{margin-top:20px;padding:18px;border:1px solid #dce6ee;border-radius:18px;background:rgba(255,255,255,.82);box-shadow:var(--shadow-soft)}.receipt-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.receipt-head h3{margin:4px 0 14px;color:#30485e}.receipt-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px;background:#f3f7fa;border-radius:12px;font-size:13px}.receipt-grid span{color:#718397}.receipt-grid strong{color:#30485e}.receipt-panel h4{margin:18px 0 8px}.receipt-payments{display:grid;gap:8px}.receipt-payments>div{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:10px;border-bottom:1px solid #e6edf2;font-size:12px}.receipt-payments span,.receipt-payments small{color:#6e8092}.receipt-payments small{grid-column:1/-1}@media print{body *{visibility:hidden!important}.receipt-panel,.receipt-panel *{visibility:visible!important}.receipt-panel{position:absolute;inset:0;width:100%;border:0;box-shadow:none;background:#fff}.receipt-head button{display:none!important}}
+
+/* Customer account dashboard and registration gender choices */
+[hidden]{display:none!important}
+.gender-fieldset{border:0;padding:0;margin:2px 0 4px;min-width:0}
+.gender-fieldset legend{padding:0 0 8px;color:#526579;font-size:13px;font-weight:800}
+.customer-gender-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.customer-gender-option{position:relative;display:flex!important;align-items:center;gap:10px;padding:13px;border:1px solid rgba(133,155,177,.3);border-radius:14px;background:rgba(255,255,255,.64);cursor:pointer}
+.customer-gender-option input{width:17px;min-height:17px;accent-color:#238da7}
+.customer-gender-option span{display:grid;gap:3px;color:#344b60}
+.customer-gender-option b{font-size:14px}
+.customer-gender-option small{font-size:11px;color:#77899a;font-weight:500}
+.customer-dashboard{display:grid;gap:16px}
+.customer-welcome{padding:22px;border-radius:22px}
+.customer-welcome .account-heading{align-items:center}
+.welcome-actions{display:flex;align-items:center;gap:10px}
+.gender-chip{padding:7px 11px;border:1px solid rgba(44,143,169,.22);border-radius:99px;background:rgba(225,244,249,.7);color:#287f99;font-size:12px;font-weight:800}
+.customer-book-link{margin:16px 0 0;gap:8px}
+.customer-dashboard-layout{display:grid;grid-template-columns:225px minmax(0,1fr);align-items:start;gap:16px}
+.customer-menu{display:grid;gap:6px;padding:12px;border-radius:20px;position:sticky;top:14px}
+.customer-menu button{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:9px 12px;border:1px solid transparent;border-radius:12px;background:transparent;color:#5a7186;text-align:right;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+.customer-menu button>span{display:grid;place-items:center;width:27px;height:27px;border-radius:9px;background:rgba(89,150,175,.11);color:#328ba5;font-size:16px}
+.customer-menu button.active{border-color:rgba(47,151,178,.2);background:rgba(222,244,249,.72);color:#247d97;box-shadow:0 7px 20px rgba(43,113,137,.08)}
+.menu-count{margin-right:auto;padding:2px 7px;border-radius:99px;background:#d65e70;color:#fff;font-size:10px;font-style:normal}
+.customer-view-wrap{min-width:0;padding:clamp(16px,3vw,26px);border-radius:20px;min-height:440px}
+.view-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.view-heading h2{margin:4px 0 0;color:#2d4155;font-size:21px}
+.customer-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 22px}
+.customer-stats article{display:grid;gap:8px;padding:16px;border:1px solid rgba(255,255,255,.88);border-radius:15px;background:rgba(255,255,255,.58);box-shadow:var(--shadow-soft)}
+.customer-stats small{color:#718397;font-size:12px}
+.customer-stats strong{color:#287f99;font-size:clamp(17px,2.5vw,24px);font-weight:900;overflow-wrap:anywhere}
+.overview-subhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}
+.overview-subhead h3,.finance-subtitle{margin:0;color:#3a5268;font-size:15px}
+.text-button{border:0;background:transparent;color:#2587a2;font:inherit;font-size:12px;font-weight:800;cursor:pointer}
+.profile-form{max-width:560px}
+.profile-form select{width:100%;min-height:46px;padding:10px 13px;border:1px solid rgba(133,155,177,.28);border-radius:12px;background:rgba(255,255,255,.72);color:var(--ink);font:inherit}
+.invoice-list,.payment-list,.notification-list{display:grid;gap:10px}
+.invoice-card,.payment-row,.notification-card{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;border:1px solid rgba(255,255,255,.9);border-radius:14px;background:rgba(255,255,255,.56)}
+.invoice-card>div,.payment-row>div,.notification-card>div{display:grid;gap:5px;min-width:0}
+.invoice-card strong,.payment-row strong,.notification-card strong{color:#334b60;font-size:13px}
+.invoice-card small,.payment-row small,.notification-card small{color:#7b8d9e;font-size:11px}
+.invoice-card b,.payment-row b{white-space:nowrap;color:#287f99;font-size:13px}
+.invoice-card button,.notification-card button{border:1px solid #c9d9e2;border-radius:10px;background:#f7fbfd;color:#3c7187;padding:7px 10px;font:inherit;font-size:11px;font-weight:800;cursor:pointer}
+.payment-row{flex-wrap:wrap}
+.payment-row>small{flex-basis:100%}
+.finance-subtitle{margin:24px 0 12px}
+.notification-card{align-items:flex-start}
+.notification-card p{margin:2px 0 0;color:#586f83;font-size:13px;line-height:1.8}
+.notification-card.unread{border-color:rgba(45,146,174,.27);background:rgba(231,248,251,.66)}
+.notification-card.read{opacity:.8}
+.read-label{white-space:nowrap;color:#8595a4;font-size:11px}
+.account-booking-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.account-booking-details>div{display:grid;gap:5px;padding:12px;border:1px solid rgba(133,155,177,.25);border-radius:12px;background:rgba(239,247,250,.76)}
+.account-booking-details span{color:#718397;font-size:11px}
+.account-booking-details strong{color:#354c60;font-size:14px}
+.success-actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:18px}
+.success-actions .primary-button{margin:0}
+.success-actions .secondary-button{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;padding:12px 18px}
+@media(max-width:760px){.customer-dashboard-layout{grid-template-columns:1fr}.customer-menu{position:static;display:flex;overflow-x:auto;gap:5px}.customer-menu button{flex:0 0 auto;width:auto;white-space:nowrap}.customer-view-wrap{min-height:360px}.customer-stats{grid-template-columns:1fr}.customer-stats article{grid-template-columns:1fr auto;align-items:center}.customer-stats strong{grid-column:2;grid-row:1}.customer-welcome .account-heading{align-items:flex-start}.welcome-actions{flex-wrap:wrap;justify-content:flex-end}}
+@media(max-width:520px){.customer-gender-options{grid-template-columns:1fr}.account-booking-details{grid-template-columns:1fr}.invoice-card{align-items:flex-start;flex-wrap:wrap}.welcome-actions{display:grid;justify-items:end}}

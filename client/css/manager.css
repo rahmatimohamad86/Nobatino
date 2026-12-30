@@ -1,0 +1,82 @@
+.manager-shell{width:min(1120px,calc(100% - 32px));margin:42px auto 80px}.manager-welcome{margin:0 0 24px}.manager-welcome h1{font-size:clamp(28px,5vw,44px);margin:10px 0}.manager-welcome p{color:#667586}.manager-toolbar{padding:18px 22px;display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:18px}.manager-toolbar label{display:grid;gap:8px;flex:1;font-weight:700;color:#35465a}.manager-toolbar select,.manager-form input,.manager-form select,.manager-form textarea{width:100%;border:1px solid #d5dee7;border-radius:13px;background:#ffffffb8;padding:12px 14px;color:#243447;font:inherit;outline:none}.manager-tabs{display:flex;gap:8px;overflow:auto;padding:5px 0 14px}.manager-tabs button{white-space:nowrap;border:1px solid #dbe3eb;background:#ffffffa8;color:#405166;padding:12px 18px;border-radius:14px;font:inherit;cursor:pointer}.manager-tabs button.active{background:#243b53;color:white;border-color:#243b53}.manager-content{display:grid;gap:16px}.manager-panel{padding:22px}.manager-panel h2{margin:0 0 8px;font-size:21px}.muted{color:#718096}.manager-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.metric{padding:18px;border:1px solid #e1e8ef;border-radius:16px;background:#ffffff9c}.metric strong{display:block;font-size:25px;margin-top:8px}.manager-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:18px}.manager-form textarea{min-height:44px}.manager-form button{align-self:end}.manager-list{display:grid;gap:10px;margin-top:16px}.manager-item{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px;border:1px solid #e1e8ef;border-radius:14px;background:#ffffff9c}.manager-item strong{display:block}.manager-item small{color:#748397}.manager-item button{border:0;border-radius:10px;padding:8px 12px;cursor:pointer;background:#e8eef4;color:#34465a}.manager-item button.danger{background:#fff0ed;color:#b24c3d}.empty-state{padding:26px;text-align:center;color:#718096}.status-pill{font-size:12px;border-radius:30px;padding:5px 9px;background:#e5f5ee;color:#267b59}.status-pill.off{background:#fcebe8;color:#a64b40}@media(max-width:600px){.manager-toolbar{align-items:stretch;flex-direction:column}.manager-panel{padding:16px}.manager-item{align-items:flex-start;flex-direction:column}.manager-item button{width:100%}}
+.plan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:16px 0 26px}.plan-card{border:1px solid #dce5ed;border-radius:18px;padding:18px;background:linear-gradient(145deg,#ffffffd9,#eef3f8b8);display:flex;flex-direction:column;gap:12px}.plan-card h3{margin:0;font-size:20px}.plan-card ul{margin:0;padding-right:20px;color:#526477;min-height:40px}.plan-card label{display:grid;gap:7px;font-weight:700}.plan-card select{width:100%;padding:11px;border:1px solid #d5dee7;border-radius:12px;background:white;font:inherit}.plan-card .primary-button{margin-top:auto;text-align:center}.subscription-current{padding:16px;border:1px solid #dfe7ef;border-radius:16px;background:#ffffff9c;margin:18px 0}.trial-box{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px;border:1px solid #dce5ed;border-radius:16px;background:#f7fafc;margin:16px 0 24px}.trial-box p{margin:6px 0 0}@media(max-width:600px){.trial-box{align-items:stretch;flex-direction:column}}
+.access-card{margin:14px 0;padding:16px;border:1px solid rgba(120,145,165,.22);border-radius:16px}.access-grid{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin:14px 0}.access-option{display:flex;align-items:center;gap:8px;padding:9px 11px;border:1px solid rgba(120,145,165,.22);border-radius:10px;font-size:.9rem}.access-option input{width:18px;height:18px;accent-color:#657f9a}.access-card .primary-button{margin-top:14px}
+
+/* Service catalogue editor: create, edit and safely archive/restore. */
+.service-admin-shell{display:grid;gap:18px;margin-top:18px}.service-admin-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.service-admin-summary>div{display:grid;gap:5px;padding:15px 17px;border:1px solid #e1e9ef;border-radius:16px;background:linear-gradient(145deg,#fff,#f4f8fb)}.service-admin-summary span{font-size:12px;color:#7a8a99}.service-admin-summary strong{font-size:24px;color:#263f55}.service-editor-card{padding:20px;border:1px solid #dfe8ef;border-radius:20px;background:linear-gradient(145deg,#fff,#f4f8fb);box-shadow:0 12px 30px rgba(37,61,83,.055)}.service-editor-card.is-editing{border-color:#9bd9dc;box-shadow:0 0 0 3px rgba(34,183,195,.08),0 12px 30px rgba(37,61,83,.055)}.service-editor-heading{display:flex;align-items:center;gap:12px;margin-bottom:17px}.service-editor-mark{display:grid;place-items:center;width:43px;height:43px;flex:0 0 43px;border-radius:14px;color:#168d98;background:#e4f7f5;font-size:23px;font-weight:800}.service-editor-heading h3,.service-admin-list-heading h3{margin:0;color:#2c4358;font-size:17px}.service-editor-heading p,.service-admin-list-heading p{margin:4px 0 0;color:#8291a0;font-size:12px;line-height:1.8}.service-editing-label{margin-right:auto;padding:6px 10px;border-radius:99px;color:#187f88;background:#e5f7f5;font-size:11px;font-weight:800}.service-editor-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.service-editor-field{display:grid;gap:7px;min-width:0}.service-editor-field>span{font-size:12px;font-weight:800;color:#52677b}.service-editor-field b{color:#d36d70}.service-editor-field input,.service-editor-field select,.service-editor-field textarea{width:100%;min-width:0;border:1px solid #dbe4eb;border-radius:12px;background:#fff;padding:12px 13px;color:#2e4357;font:inherit;font-size:13px;outline:none;transition:border-color .16s,box-shadow .16s}.service-editor-field input:focus,.service-editor-field select:focus,.service-editor-field textarea:focus{border-color:#7dcbd0;box-shadow:0 0 0 3px rgba(34,183,195,.1)}.service-description-field{grid-column:1/-1}.service-editor-field textarea{resize:vertical;min-height:76px}.service-editor-footer{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:16px;padding-top:14px;border-top:1px solid #e6edf2}.service-editor-footer p{margin:0;color:#8998a5;font-size:11px;line-height:1.8}.service-editor-footer>div{display:flex;align-items:center;gap:8px;flex:0 0 auto}.service-cancel-edit{border:1px solid #dce5eb;border-radius:11px;padding:10px 14px;background:#fff;color:#5a6d7f;font:inherit;font-size:12px;font-weight:800;cursor:pointer}.service-admin-list-heading{display:flex;align-items:end;justify-content:space-between;gap:15px}.service-admin-search{display:flex;align-items:center;gap:8px;min-width:230px;padding:0 11px;border:1px solid #dce5eb;border-radius:12px;background:#fff;color:#7e91a1}.service-admin-search span{font-size:21px}.service-admin-search input{width:100%;min-width:0;padding:10px 0;border:0;outline:0;background:transparent;color:#30465a;font:inherit;font-size:12px}.service-admin-list{display:grid;gap:10px}.service-admin-item{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px;border:1px solid #e1e8ef;border-radius:16px;background:#ffffffc9}.service-admin-item.is-archived{background:#f3f5f7;opacity:.82}.service-admin-item[hidden]{display:none}.service-admin-item-main{display:flex;align-items:center;gap:12px;min-width:0}.service-admin-item-icon{display:grid;place-items:center;width:42px;height:42px;flex:0 0 42px;border-radius:14px;background:#edf6f7;color:#238f98;font-size:18px}.service-admin-item-copy{min-width:0}.service-admin-item-title{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.service-admin-item-title strong{color:#30465b;font-size:14px}.service-admin-item-copy p{margin:4px 0;color:#718293;font-size:11px;line-height:1.7}.service-admin-item-copy>small{color:#93a0ac;font-size:10px}.service-admin-actions{display:flex;align-items:center;gap:7px;flex:0 0 auto}.service-admin-actions button{border:0;border-radius:10px;padding:9px 12px;font:inherit;font-size:11px;font-weight:800;cursor:pointer}.service-action-edit{color:#286b7a;background:#e5f3f5}.service-action-delete{color:#a24d4b;background:#fff0ee}.service-action-restore{color:#247a58;background:#e8f6ee}@media(max-width:680px){.service-admin-summary{gap:7px}.service-admin-summary>div{padding:12px}.service-admin-summary strong{font-size:20px}.service-editor-card{padding:14px}.service-editor-grid{grid-template-columns:1fr}.service-description-field{grid-column:auto}.service-editor-footer,.service-admin-list-heading{align-items:stretch;flex-direction:column}.service-editor-footer>div{width:100%}.service-editor-footer>div button{flex:1}.service-admin-search{min-width:0;width:100%}.service-admin-item{align-items:stretch;flex-direction:column}.service-admin-actions{width:100%}.service-admin-actions button{flex:1}}
+
+
+/* Stage 2.23 — full-width management workspaces and clearer dashboard typography. */
+.manager-shell{width:min(2200px,calc(100% - 56px));max-width:none;margin:34px auto 76px}
+.manager-page .topbar,.barber-page .topbar{width:min(2200px,calc(100% - 56px));max-width:none}
+.manager-welcome{margin-bottom:26px}
+.manager-welcome h1{font-size:clamp(32px,3vw,48px);line-height:1.45}
+.manager-welcome p{font-size:16px;line-height:1.9}
+.manager-toolbar{padding:20px 24px}
+.manager-toolbar label{font-size:15px}
+.manager-toolbar select,.manager-form input,.manager-form select,.manager-form textarea{min-height:50px;padding:13px 15px;font-size:15px}
+.manager-tabs{gap:10px;padding:7px 0 16px}
+.manager-tabs button{padding:13px 20px;font-size:15px;font-weight:800}
+.manager-content{gap:20px;min-width:0}
+.manager-panel{padding:clamp(22px,2vw,34px);border-radius:22px}
+.manager-panel h2{font-size:24px;line-height:1.55}
+.manager-panel p{font-size:15px;line-height:1.9}
+.manager-grid{grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:16px}
+.metric{min-height:112px;padding:22px;border-radius:18px;font-size:15px;line-height:1.8}
+.metric strong{font-size:clamp(27px,2vw,34px);line-height:1.45}
+.manager-form{grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
+.manager-list{gap:12px;margin-top:20px}
+.manager-item{padding:17px 19px;border-radius:16px;font-size:15px}
+.manager-item strong{font-size:16px;line-height:1.7}
+.manager-item small{font-size:13px;line-height:1.8}
+.manager-item button{padding:10px 15px;font-size:14px}
+.status-pill{font-size:13px;padding:6px 11px}
+.plan-grid{grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.plan-card{padding:22px;border-radius:20px}
+.plan-card h3{font-size:22px}
+.plan-card ul,.plan-card label{font-size:15px;line-height:1.9}
+.plan-card select{min-height:48px;font-size:15px}
+.trial-box{padding:20px}
+.trial-box p{font-size:14px}
+.access-card{padding:20px}
+.access-option{padding:11px 13px;font-size:14px}
+.service-admin-summary>div{padding:18px 20px}
+.service-admin-summary span{font-size:13px}
+.service-admin-summary strong{font-size:28px}
+.service-editor-card{padding:24px}
+.service-editor-heading h3,.service-admin-list-heading h3{font-size:20px}
+.service-editor-heading p,.service-admin-list-heading p{font-size:14px}
+.service-editor-field>span{font-size:14px}
+.service-editor-field input,.service-editor-field select,.service-editor-field textarea{min-height:50px;padding:14px 15px;font-size:15px}
+.service-editor-field textarea{min-height:100px}
+.service-editor-footer p{font-size:13px}
+.service-cancel-edit{padding:11px 16px;font-size:14px}
+.service-admin-search{min-height:48px}
+.service-admin-search input{font-size:14px}
+.service-admin-item{padding:18px}
+.service-admin-item-title strong{font-size:16px}
+.service-admin-item-copy p{font-size:13px}
+.service-admin-item-copy>small{font-size:12px}
+.service-admin-actions button{padding:10px 14px;font-size:13px}
+@media(max-width:900px){
+ .manager-shell{width:calc(100% - 32px);margin-top:24px}
+ .manager-page .topbar,.barber-page .topbar{width:calc(100% - 32px)}
+ .manager-grid{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+}
+@media(max-width:600px){
+ .manager-shell{width:calc(100% - 24px);margin-top:18px}
+ .manager-page .topbar,.barber-page .topbar{width:calc(100% - 24px)}
+ .manager-panel{padding:16px}
+ .manager-tabs button{font-size:13px;padding:10px 14px}
+ .manager-grid{grid-template-columns:1fr 1fr;gap:9px}
+ .metric{padding:14px;min-height:94px;font-size:13px}
+ .metric strong{font-size:24px}
+ .manager-form{grid-template-columns:1fr}
+ .service-editor-grid{grid-template-columns:1fr}
+ .service-admin-summary{grid-template-columns:1fr}
+ .service-admin-list-heading{align-items:stretch;flex-direction:column}
+ .service-admin-search{min-width:0}
+ .service-admin-item{align-items:stretch;flex-direction:column}
+ .service-admin-actions{flex-wrap:wrap}
+ .service-admin-actions button{flex:1}
+}

@@ -1,0 +1,168 @@
+/* Nobatino 2.30 — Full-width beauty booking workspace and premium live recap. */
+:root{
+  --nb30-carbon:#061a2b;--nb30-blue:#247fc4;--nb30-jade:#0cb58b;--nb30-cyan:#69d8ff;--nb30-mint:#72f0cb;
+}
+
+/* Give the booking storefront the available screen, not a narrow centered column. */
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .topbar{
+  width:min(1900px,calc(100% - 40px))!important;
+}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .app-shell{
+  width:min(1900px,calc(100% - 40px))!important;max-width:none!important;margin-inline:auto!important;
+}
+body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .booking-section{
+  width:100%;max-width:none;margin-inline:auto;padding-top:24px!important;
+}
+
+/* The services stage gets a broad workspace and a dedicated recap rail. */
+.booking-section.is-services-step .booking-layout{
+  grid-template-columns:minmax(0,1fr) minmax(360px,430px)!important;
+  align-items:stretch!important;gap:clamp(16px,1.5vw,26px)!important;
+}
+.booking-section.is-services-step .booking-main{
+  min-width:0;min-height:0!important;padding:clamp(23px,2.1vw,38px)!important;
+  border-radius:30px!important;
+}
+.booking-section.is-services-step .summary-card{
+  position:sticky!important;top:18px!important;align-self:start;min-width:0;
+  min-height:420px;padding:24px!important;border-radius:28px!important;
+}
+.booking-section.is-services-step .booking-main .step-content{padding-top:27px!important}
+.booking-section.is-services-step .panel-topline{font-size:15px!important}
+
+/* Search and categories share one clean toolbar row on desktop. */
+.service-screen{gap:21px!important}
+.service-screen .service-intro{min-height:86px!important;padding-bottom:18px!important}
+.service-screen .service-intro .content-heading{font-size:clamp(27px,2vw,34px)!important;letter-spacing:-.3px}
+.service-screen .service-toolbar{
+  display:grid!important;grid-template-columns:minmax(320px,.95fr) minmax(0,1.25fr);
+  grid-template-rows:auto auto;align-items:center;gap:10px 24px!important;
+  padding:19px 21px!important;border-radius:23px!important;
+}
+.service-screen .service-search{grid-column:1;grid-row:1 / span 2;min-height:66px!important}
+.service-screen .service-search input{font-size:17px!important}
+.service-screen .service-filter-heading{grid-column:2;grid-row:1;margin:0!important}
+.service-screen .service-filter-row{grid-column:2;grid-row:2;display:flex;flex-wrap:wrap;gap:9px!important;margin:0!important}
+.service-screen .service-filter{min-height:45px!important;padding:9px 18px!important;font-size:14px!important}
+.service-screen .service-selection-bar{min-height:74px!important;padding:14px 18px!important;border-radius:20px!important}
+.service-screen .selection-count-wrap{gap:12px!important}
+.service-screen .selection-count-wrap strong{font-size:17px!important}
+.service-screen .selection-count-wrap small{font-size:14px!important}
+.service-screen .clear-services-button{min-height:40px!important;padding:8px 14px!important;font-size:13px!important}
+.service-screen .service-list{gap:27px!important}
+.service-screen .service-category{min-width:0}
+.service-screen .service-category-head{margin-bottom:14px!important}
+.service-screen .service-category-title{font-size:22px!important}
+.service-screen .service-category-grid{
+  display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:15px!important;
+}
+.service-screen .service-card{
+  display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;
+  min-width:0;min-height:116px!important;padding:18px 19px!important;border-radius:21px!important;
+}
+.service-screen .service-info{display:flex!important;flex:1;min-width:0;gap:13px!important}
+.service-screen .service-info strong{display:block;overflow-wrap:anywhere;font-size:20px!important;line-height:1.55!important}
+.service-screen .service-meta{display:flex!important;align-items:center!important;justify-content:flex-start!important;flex-wrap:wrap;gap:8px!important;margin-top:1px!important}
+.service-screen .service-meta b,.service-screen .service-meta small{
+  display:inline-flex;align-items:center;min-height:32px;padding:5px 11px;border:1px solid rgba(135,238,216,.2);border-radius:11px;
+  background:rgba(3,31,49,.38);font-size:14px!important;white-space:nowrap;
+}
+.service-screen .service-meta b{font-size:15px!important}
+.service-screen .service-check{width:28px!important;height:28px!important;flex:0 0 28px!important;border-radius:10px!important;font-size:14px!important}
+.service-screen .service-card:nth-child(4n+1){background:linear-gradient(145deg,rgba(13,91,139,.95),rgba(7,46,74,.95) 65%,rgba(7,82,83,.84))!important}
+.service-screen .service-card:nth-child(4n+2){background:linear-gradient(145deg,rgba(7,119,94,.95),rgba(6,54,66,.96) 68%,rgba(4,86,74,.86))!important}
+.service-screen .service-card:nth-child(4n+3){background:linear-gradient(145deg,rgba(18,103,145,.95),rgba(7,49,72,.95) 67%,rgba(7,100,81,.83))!important}
+.service-screen .service-card:nth-child(4n+4){background:linear-gradient(145deg,rgba(8,101,103,.95),rgba(6,48,67,.96) 70%,rgba(8,92,76,.88))!important}
+.service-screen .service-card.selected{background:linear-gradient(125deg,rgba(31,139,189,.98),rgba(7,155,113,.96))!important}
+.service-screen .step-actions{margin-top:27px!important;padding-top:23px!important}
+
+/* Professional recap: context, stats, itemized list, total and time are visually distinct. */
+.booking-section.is-services-step .summary-heading{display:flex;align-items:center;gap:13px;padding-bottom:18px!important}
+.summary-heading-copy{display:grid;gap:4px;min-width:0}
+.booking-section.is-services-step .summary-heading strong{font-size:20px!important;letter-spacing:-.2px}
+.booking-section.is-services-step .summary-heading small{font-size:13px!important}
+.summary-live-chip{margin-right:auto;max-width:145px;padding:7px 10px;border:1px solid rgba(102,213,204,.24);border-radius:999px;color:#b8dce2;background:rgba(4,39,58,.68);font-size:11px;font-weight:900;white-space:nowrap}
+.summary-live-chip.has-selection{color:#052e3e;border-color:rgba(143,255,220,.6);background:linear-gradient(120deg,#65d8ff,#52e4b7);box-shadow:0 7px 18px rgba(26,193,166,.2)}
+.booking-section.is-services-step .summary-empty{display:grid;justify-items:center;gap:9px;padding:45px 14px 37px!important}
+.booking-section.is-services-step .summary-empty .empty-orb{width:58px;height:58px;border-radius:19px;display:grid;place-items:center;font-size:26px;box-shadow:0 12px 25px rgba(0,10,25,.22),0 0 24px rgba(34,211,174,.13)}
+.booking-section.is-services-step .summary-empty p{margin:0;color:#e9fbff;font-size:17px!important}
+.booking-section.is-services-step .summary-empty small{max-width:250px;color:#9fc8d3;font-size:13px!important;line-height:2}
+.summary-context-grid,.summary-stats-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:17px 0}
+.summary-context-cell,.summary-stat-cell{display:flex;flex-direction:column;justify-content:center;gap:7px;min-width:0;min-height:76px;padding:13px 14px;border:1px solid rgba(115,209,218,.19);border-radius:16px;background:linear-gradient(145deg,rgba(16,83,115,.48),rgba(5,57,66,.48));box-shadow:inset 0 1px 0 rgba(255,255,255,.09)}
+.summary-context-cell small,.summary-stat-cell small{color:#9fc8d3;font-size:12px!important;font-weight:750}
+.summary-context-cell strong,.summary-stat-cell strong{display:block;overflow-wrap:anywhere;color:#f1fcff;font-size:15px!important;font-weight:950;line-height:1.7}
+.summary-stat-cell{min-height:68px;background:linear-gradient(135deg,rgba(13,108,149,.4),rgba(6,105,82,.4))}
+.summary-stat-cell strong{color:#80f0d0;font-size:17px!important}
+.summary-services-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:20px;padding:0 2px 10px;border-bottom:1px solid rgba(123,218,216,.17)}
+.summary-services-head strong{color:#eafaff;font-size:14px;font-weight:950}
+.summary-services-head span{color:#89b5c3;font-size:11px}
+.booking-section.is-services-step .summary-services{display:grid;gap:0;margin:0;padding:5px 0 8px;border:0}
+.booking-section.is-services-step .summary-service{display:grid;grid-template-columns:27px minmax(0,1fr) auto;align-items:center;gap:9px;min-height:48px;padding:8px 0!important;border-bottom:1px solid rgba(127,210,215,.12);color:#e8faff;font-size:13px!important}
+.summary-service-index{width:25px;height:25px;display:grid;place-items:center;border:1px solid rgba(121,222,215,.2);border-radius:8px;color:#baffea;background:linear-gradient(135deg,rgba(35,145,192,.4),rgba(8,142,107,.36));font-size:11px;font-weight:900}
+.summary-service-name{min-width:0;color:#e6f8fb;font-size:13px;font-weight:850;overflow-wrap:anywhere}
+.booking-section.is-services-step .summary-service strong{color:#80ebce;font-size:12px!important;font-weight:900;white-space:nowrap}
+.summary-service strong small{display:block;margin-top:2px;color:#8fb7c3;font-size:9px;font-weight:650;text-align:left}
+.booking-section.is-services-step .summary-total{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:82px;margin-top:15px!important;padding:15px 17px!important;border:1px solid rgba(112,245,204,.31)!important;border-radius:19px!important;background:radial-gradient(circle at 8% 10%,rgba(71,196,255,.15),transparent 42%),linear-gradient(120deg,rgba(7,126,113,.73),rgba(9,75,116,.76))!important}
+.booking-section.is-services-step .summary-total>span{display:flex;flex-direction:column;gap:4px}
+.booking-section.is-services-step .summary-total>span small{color:#b4dce0;font-size:11px;font-weight:750}
+.booking-section.is-services-step .summary-total>span strong{color:#edffff;font-size:15px;font-weight:950}
+.booking-section.is-services-step .summary-total>#summaryTotal{color:#85f3d0;font-size:clamp(18px,1.35vw,25px)!important;font-weight:1000;white-space:normal;text-align:left;overflow-wrap:anywhere}
+.booking-section.is-services-step .summary-total>#summaryTotal small{color:#b4e6d9;font-size:11px}
+.booking-section.is-services-step .summary-time{margin-top:12px;padding:12px 14px;border:1px solid rgba(93,220,187,.23);border-radius:14px;color:#d4fff0;background:rgba(8,114,89,.25);font-size:13px!important}
+.summary-price-note{margin:11px 1px 0;color:#9ec5d0;font-size:11px;line-height:1.9}
+.booking-section.is-services-step .summary-assurance{margin-top:14px;padding-top:13px;border-top:1px solid rgba(125,215,218,.15);color:#9fc7d1;font-size:12px!important;line-height:1.85}
+
+@media(min-width:1650px){
+ .booking-section.is-services-step .booking-layout{grid-template-columns:minmax(0,1fr) minmax(390px,450px)!important}
+ .service-screen .service-category-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}
+ .service-screen .service-card{min-height:124px!important;padding:19px 20px!important}
+}
+@media(max-width:1250px){
+ .booking-section.is-services-step .booking-layout{grid-template-columns:minmax(0,1fr) 340px!important}
+ .service-screen .service-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .service-screen .service-card{min-height:112px!important;padding:15px!important}
+ .service-screen .service-info strong{font-size:18px!important}
+}
+@media(max-width:980px){
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .app-shell{width:calc(100% - 30px)!important}
+ .booking-section.is-services-step .booking-layout{grid-template-columns:minmax(0,1fr)!important;gap:15px!important}
+ .booking-section.is-services-step .summary-card{position:relative!important;top:auto!important;min-height:0;order:2}
+ .booking-section.is-services-step .booking-main{order:1}
+ .service-screen .service-toolbar{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto auto;gap:10px!important}
+ .service-screen .service-search{grid-column:1;grid-row:1}
+ .service-screen .service-filter-heading{grid-column:1;grid-row:2}
+ .service-screen .service-filter-row{grid-column:1;grid-row:3}
+}
+@media(max-width:760px){
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .topbar{width:calc(100% - 20px)!important}
+ body:not(.manager-page):not(.barber-page):not(.owner-page):not(.customer-page) .app-shell{width:calc(100% - 24px)!important}
+ .booking-section.is-services-step .booking-main{padding:17px!important;border-radius:21px!important}
+ .booking-section.is-services-step .summary-card{padding:17px!important;border-radius:21px!important}
+ .service-screen{gap:14px!important}
+ .service-screen .service-intro{min-height:66px!important;padding-bottom:12px!important}
+ .service-screen .service-intro .content-heading{font-size:24px!important}
+ .service-screen .service-toolbar{padding:13px!important;border-radius:17px!important}
+ .service-screen .service-search{min-height:54px!important}
+ .service-screen .service-search input{font-size:15px!important}
+ .service-screen .service-filter-row{overflow-x:auto;flex-wrap:nowrap!important;padding:2px 1px 7px;scrollbar-width:thin}
+ .service-screen .service-filter{flex:0 0 auto;min-height:40px!important;padding:7px 13px!important;font-size:12px!important}
+ .service-screen .service-category-grid{grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
+ .service-screen .service-card{min-height:100px!important;padding:14px!important;border-radius:17px!important}
+ .service-screen .service-info strong{font-size:17px!important}
+ .service-screen .service-meta b,.service-screen .service-meta small{min-height:29px;padding:4px 8px;font-size:12px!important}
+ .service-screen .service-check{width:25px!important;height:25px!important;flex-basis:25px!important}
+ .summary-context-grid,.summary-stats-grid{gap:8px;margin:12px 0}
+ .summary-context-cell,.summary-stat-cell{min-height:66px;padding:11px;border-radius:13px}
+ .summary-context-cell strong{font-size:13px!important}
+ .summary-stat-cell strong{font-size:15px!important}
+ .summary-services-head{margin-top:14px}
+ .booking-section.is-services-step .summary-total{min-height:70px;padding:12px!important}
+ .booking-section.is-services-step .summary-total>#summaryTotal{font-size:19px!important}
+ .summary-price-note{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){.service-screen .service-card,.service-screen .service-filter{transition:none!important}}
+
+/* Search filters must win over the card's explicit flex layout. */
+.service-screen .service-card.filtered-out,
+.service-screen .service-category.filtered-out{display:none!important}
+#toastRegion{display:none!important}

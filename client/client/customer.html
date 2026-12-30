@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#eaf0f5"><title>داشبورد مشتری | نوبتینو</title>
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css?v=2.34.0"><link rel="stylesheet" href="/css/customer.css"><link rel="stylesheet" href="/css/dashboard-pro.css">
+<link rel="stylesheet" href="/css/dashboard-luxe.css?v=2.32.0"><link rel="stylesheet" href="/css/dashboard-ultimate.css?v=2.32.0"></head>
+<body class="dashboard-page customer-page">
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><div class="ambient ambient-three"></div>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark"><img src="/assets/logo.svg" alt=""></span><span class="brand-copy"><strong>نوبتینو</strong><small>داشبورد مشتری</small></span></a>
+    <a class="primary-button customer-home-link" href="/">صفحه رزرو</a>
+  </header>
+  <main class="customer-shell">
+    <section class="customer-intro"><span class="step-kicker">حساب مشتری</span><h1>همه نوبت‌ها و اطلاعاتت، یک‌جا</h1><p>حساب شخصی بساز، اطلاعاتت را مدیریت کن و درخواست‌های نوبت را پیگیری کن.</p></section>
+
+    <section id="authPanel" class="customer-panel glass-panel">
+      <div class="auth-tabs"><button type="button" class="active" data-auth-tab="login">ورود</button><button type="button" data-auth-tab="register">ثبت‌نام مشتری</button></div>
+      <form id="loginForm" class="customer-form">
+        <label>شماره تماس یا ایمیل<input name="identifier" required autocomplete="username"></label>
+        <label>رمز عبور<input name="password" type="password" required autocomplete="current-password"></label>
+        <button class="primary-button" type="submit">ورود به حساب کاربری</button>
+      </form>
+      <form id="registerForm" class="customer-form hidden">
+        <label>نام و نام خانوادگی<input name="fullName" required minlength="2" maxlength="120" autocomplete="name" placeholder="نام کامل"></label>
+        <label>شماره تماس<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="09xxxxxxxxx"></label>
+        <label>ایمیل (اختیاری)<input name="email" type="email" autocomplete="email" placeholder="name@example.com"></label>
+        <fieldset class="gender-fieldset"><legend>جنسیت *</legend>
+          <div class="customer-gender-options">
+            <label class="customer-gender-option"><input type="radio" name="gender" value="male" required><span><b>مرد</b><small>نمایش آرایشگاه‌های مردانه</small></span></label>
+            <label class="customer-gender-option"><input type="radio" name="gender" value="female" required><span><b>زن</b><small>نمایش سالن‌های زیبایی زنانه</small></span></label>
+          </div>
+        </fieldset>
+        <label>رمز عبور (حداقل ۱۰ نویسه)<input name="password" type="password" required minlength="10" autocomplete="new-password"></label>
+        <button class="primary-button" type="submit">ایجاد حساب و ورود</button>
+      </form>
+      <p class="customer-message" id="authMessage" aria-live="polite"></p>
+      <small class="auth-note">ورود با توجه به نقش حساب، شما را به داشبورد مشتری، آرایشگر، مدیر سالن یا مالک هدایت می‌کند. ثبت‌نام عمومی این فرم مخصوص مشتریان است.</small>
+    </section>
+
+    <section id="dashboardPanel" class="customer-dashboard hidden">
+      <div class="customer-welcome glass-panel">
+        <div class="account-heading"><div><span class="step-kicker">خوش آمدی</span><h2 id="customerName">مشتری</h2><small id="customerContact"></small></div><div class="welcome-actions"><span class="gender-chip" id="customerGenderChip"></span><button id="logoutButton" class="secondary-button" type="button">خروج از حساب</button></div></div>
+        <a class="primary-button customer-book-link" href="/?startBooking=1">رزرو نوبت جدید <span>←</span></a>
+      </div>
+      <div class="customer-dashboard-layout">
+        <nav class="customer-menu glass-panel" aria-label="منوی داشبورد مشتری">
+          <button type="button" class="active" data-view="overview"><span>⌂</span> پیشخوان</button>
+          <button type="button" data-view="profile"><span>◉</span> پروفایل من</button>
+          <button type="button" data-view="upcoming"><span>▣</span> نوبت‌های آینده</button>
+          <button type="button" data-view="history"><span>↺</span> تاریخچه نوبت‌ها</button>
+          <button type="button" data-view="finance"><span>▤</span> فاکتورها و پرداخت‌ها</button>
+          <button type="button" data-view="notifications"><span>♧</span> اعلان‌ها <i id="unreadCount" class="menu-count hidden">۰</i></button>
+        </nav>
+        <section class="customer-view-wrap glass-panel">
+          <section class="customer-view" data-panel="overview">
+            <div class="view-heading"><div><span class="step-kicker">خلاصه حساب</span><h2>پیشخوان شما</h2></div><button class="secondary-button" id="refreshButton" type="button">به‌روزرسانی</button></div>
+            <div class="customer-stats">
+              <article><small>نوبت‌های آینده</small><strong id="upcomingCount">۰</strong></article>
+              <article><small>نوبت‌های انجام‌شده</small><strong id="completedCount">۰</strong></article>
+              <article><small>پرداخت موفق</small><strong id="paidTotal">۰ تومان</strong></article>
+            </div>
+            <div class="overview-subhead"><h3>نزدیک‌ترین نوبت‌ها</h3><button type="button" class="text-button" data-go-view="upcoming">مشاهده همه</button></div>
+            <div id="overviewAppointments" class="appointment-list"><div class="empty-state">در حال دریافت اطلاعات…</div></div>
+          </section>
+
+          <section class="customer-view hidden" data-panel="profile">
+            <div class="view-heading"><div><span class="step-kicker">اطلاعات حساب</span><h2>پروفایل من</h2></div></div>
+            <form id="profileForm" class="customer-form profile-form">
+              <label>نام و نام خانوادگی<input name="fullName" required minlength="2" maxlength="120"></label>
+              <label>شماره تماس<input name="phone" required inputmode="tel" maxlength="20"></label>
+              <label>ایمیل (اختیاری)<input name="email" type="email"></label>
+              <label>جنسیت<select name="gender" required><option value="">انتخاب کنید</option><option value="male">مرد</option><option value="female">زن</option></select></label>
+              <button type="submit" class="primary-button">ذخیره تغییرات پروفایل</button>
+            </form>
+            <p id="profileMessage" class="customer-message" aria-live="polite"></p>
+          </section>
+
+          <section class="customer-view hidden" data-panel="upcoming">
+            <div class="view-heading"><div><span class="step-kicker">برنامه شما</span><h2>نوبت‌های آینده</h2></div></div>
+            <div id="upcomingAppointments" class="appointment-list"></div>
+          </section>
+
+          <section class="customer-view hidden" data-panel="history">
+            <div class="view-heading"><div><span class="step-kicker">مراجعه‌های قبلی</span><h2>تاریخچه نوبت‌ها</h2></div></div>
+            <div id="historyAppointments" class="appointment-list"></div>
+          </section>
+
+          <section class="customer-view hidden" data-panel="finance">
+            <div class="view-heading"><div><span class="step-kicker">حساب مالی</span><h2>فاکتورها و پرداخت‌ها</h2></div></div>
+            <div id="customerInvoices" class="invoice-list"></div>
+            <h3 class="finance-subtitle">تراکنش‌های پرداخت</h3>
+            <div id="customerPayments" class="payment-list"></div>
+          </section>
+
+          <section class="customer-view hidden" data-panel="notifications">
+            <div class="view-heading"><div><span class="step-kicker">پیام‌های حساب</span><h2>اعلان‌ها</h2></div><button type="button" class="secondary-button" id="readAllNotifications">خواندن همه</button></div>
+            <div id="customerNotifications" class="notification-list"></div>
+          </section>
+        </section>
+      </div>
+    </section>
+  </main>
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <script src="/js/customer.js?v=2.34.0" defer></script>
+</body>
+</html>

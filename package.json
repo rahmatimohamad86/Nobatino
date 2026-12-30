@@ -1,0 +1,44 @@
+{
+  "name": "nobatino",
+  "version": "2.36.0",
+  "private": true,
+  "description": "Nobatino multi-tenant salon booking platform",
+  "main": "desktop/electron/main.js",
+  "scripts": {
+    "start": "node server/src/server.js",
+    "dev": "node --watch server/src/server.js",
+    "db:init": "node server/database/init.js",
+    "db:seed": "node server/database/seed.js",
+    "backup": "node scripts/backup.js",
+    "backup:restore": "node scripts/restore.js",
+    "check": "node --check server/src/server.js && node --check server/src/app.js && node --check server/src/preview-server.js && node --check server/src/routes/auth.js && node --check server/src/utils/identity.js && node --check test/identity.test.js && node --check server/src/routes/public.js && node --check server/src/routes/appointments.js && node --check server/src/routes/barber.js && node --check server/src/routes/salon-management.js && node --check server/src/utils/employee-registration.js && node --check test/employee-registration.test.js && node --check server/src/routes/finance.js && node --check server/src/routes/subscriptions.js && node --check server/src/routes/access-control.js && node --check server/src/services/availability.js && node --check server/src/services/service-summary.js && node --check test/availability-summary.test.js && node --check server/src/services/subscriptionPricing.js && node --check server/database/init.js && node --check server/database/seed.js && node --check client/js/jalali-calendar.js && node --check client/js/app.js && node --check client/js/manager.js && node --check client/js/customer.js && node --check client/js/barber.js && node --check client/js/owner-subscriptions.js && node --check desktop/electron/main.js && node --check server/src/routes/appointments.js && node --check client/js/customer.js && node --check server/src/routes/notifications.js && node --check server/src/services/notifications.js && node --check server/src/routes/backups.js && node --check server/src/services/backups.js && node --check scripts/backup.js && node --check scripts/restore.js && node --check test/backups.test.js && node --check server/src/services/notification-delivery.js && node --check scripts/notifications-worker.js && node --check scripts/upgrade-2.25.js && node --check server/src/services/sms-provider-config.js && node --check test/notification-delivery.test.js && node --check server/src/services/zarinpal.js && node --check server/src/services/salon-billing-access.js && node --check server/src/services/appointment-payment-summary.js && node --check test/appointment-payment-summary.test.js && node --check test/zarinpal.test.js && node --check test/salon-billing-access.test.js",
+    "test": "node --test",
+    "desktop": "electron .",
+    "preview": "node server/src/preview-server.js",
+    "notifications:worker": "node scripts/notifications-worker.js",
+    "db:upgrade-2.25": "node scripts/upgrade-2.25.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-async-errors": "^3.1.1",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "luxon": "^3.5.0",
+    "pg": "^8.13.1",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "electron": "^33.2.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

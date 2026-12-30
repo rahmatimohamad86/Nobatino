@@ -1,0 +1,90 @@
+/* Nobatino 2.33 — brand system, booking estimate and printable customer invoice */
+.brand-mark{overflow:hidden;isolation:isolate;box-shadow:0 10px 24px rgba(0,20,38,.22),0 0 0 1px rgba(155,242,224,.22)}
+.brand-mark img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit;filter:drop-shadow(0 3px 8px rgba(0,0,0,.2))}
+.footer-brand img{border-radius:8px;filter:drop-shadow(0 3px 7px rgba(0,20,35,.18))}
+.intro-stage-core img{filter:drop-shadow(0 8px 18px rgba(0,0,0,.28))}
+
+/* The booking side panel is a live pro-forma, not a payment invoice. */
+.booking-invoice-topline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 12px;padding:12px 13px;border:1px solid rgba(135,236,219,.22);border-radius:18px;background:linear-gradient(112deg,rgba(8,76,105,.64),rgba(7,96,79,.46));box-shadow:0 12px 26px rgba(0,8,24,.18),inset 0 1px 0 rgba(255,255,255,.13)}
+.booking-invoice-brand{display:flex;align-items:center;gap:10px;min-width:0}
+.booking-invoice-brand img{width:44px;height:44px;flex:0 0 44px;border-radius:13px;box-shadow:0 7px 17px rgba(0,0,0,.22)}
+.booking-invoice-brand span{display:grid;gap:3px;min-width:0}
+.booking-invoice-brand strong{color:#f3fffd;font-size:15px;font-weight:1000;letter-spacing:-.3px}
+.booking-invoice-brand small{color:#a4d5d4;font-size:10px;font-weight:750}
+.booking-invoice-controls{display:flex;align-items:flex-end;flex-direction:column;gap:7px;flex:0 0 auto}
+.booking-invoice-stamp{padding:5px 9px;border:1px solid rgba(121,225,199,.25);border-radius:999px;color:#b8f5de;background:rgba(7,139,103,.17);font-size:9px;font-weight:900;white-space:nowrap}
+.summary-print-button{min-height:31px;padding:6px 10px;border:1px solid rgba(140,224,220,.25);border-radius:10px;color:#dcfffa;background:linear-gradient(130deg,rgba(28,114,155,.55),rgba(10,122,92,.52));font:inherit;font-size:10px;font-weight:900;cursor:pointer;transition:transform .18s ease,filter .18s ease,box-shadow .18s ease}
+.summary-print-button:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.13);box-shadow:0 8px 18px rgba(0,8,24,.2)}
+.summary-print-button:disabled{opacity:.42;cursor:not-allowed}
+.summary-adjustment{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px;padding:8px 11px;border:1px dashed rgba(131,220,198,.25);border-radius:12px;color:#afd8d3;background:rgba(1,29,44,.3);font-size:11px}
+.summary-adjustment strong{color:#f5d894;font-size:12px;font-weight:950;white-space:nowrap}
+.summary-price-note{max-width:60ch}
+
+/* Branded confirmation ticket after a reservation request. */
+.success-ticket{border:1px solid rgba(112,201,194,.28)!important;background:linear-gradient(145deg,rgba(6,42,61,.9),rgba(5,72,65,.77))!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.success-ticket-brand{display:flex;align-items:center;gap:11px;margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid rgba(133,222,210,.17);text-align:right}
+.success-ticket-brand img{width:46px;height:46px;flex:0 0 46px;border-radius:14px}
+.success-ticket-brand span{display:grid;gap:3px;flex:1}
+.success-ticket-brand span strong{color:#f2fffc;font-size:16px}
+.success-ticket-brand span small{color:#9bc9cb;font-size:10px}
+.success-ticket-brand>b{color:#79cdbf;font-size:9px;letter-spacing:1.2px}
+.success-ticket-lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 14px}
+.success-ticket-lines>div{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid rgba(133,222,210,.1);color:#a9d0d2;font-size:11px}
+.success-ticket-lines strong{color:#f0fffa;text-align:left;overflow-wrap:anywhere}
+.success-ticket-note{margin-top:11px;padding:9px 11px;border-radius:11px;color:#b9f1dc;background:rgba(9,136,100,.18);font-size:11px}
+.success-ticket-note.is-demo{color:#f5d5a5;background:rgba(151,102,37,.17)}
+
+/* Customer printable invoice brand block */
+.receipt-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:18px;padding:0 0 17px!important;border-bottom:1px solid rgba(122,215,207,.2)}
+.receipt-brand-lockup{display:flex;align-items:center;gap:11px;min-width:0}
+.receipt-brand-lockup img{width:58px;height:58px;flex:0 0 58px;border-radius:17px;box-shadow:0 9px 20px rgba(0,8,24,.25)}
+.receipt-brand-lockup span{display:grid;gap:4px}
+.receipt-brand-lockup strong{color:#f1fffc;font-size:18px;font-weight:1000;white-space:nowrap}
+.receipt-brand-lockup small{color:#8dbbc3;font-size:10px;white-space:nowrap}
+.receipt-document-title{min-width:0;text-align:center}
+.receipt-document-title h3{margin:2px 0 3px!important;font-size:22px!important;font-weight:1000;letter-spacing:-.4px}
+.receipt-document-title>small{display:block;color:#a3cbd0;font-size:10px}
+.receipt-document-title bdi{color:#c8fff0;font-weight:900;letter-spacing:.7px}
+.receipt-panel .receipt-actions{justify-content:flex-end}
+.receipt-panel #printReceipt{min-height:40px;padding:8px 13px;border:1px solid rgba(134,228,211,.26);border-radius:12px;color:#e5fff7;background:linear-gradient(120deg,rgba(32,117,158,.68),rgba(8,128,95,.65));font-weight:900}
+.receipt-panel .receipt-parties{margin-top:17px}
+.receipt-panel .receipt-footnote{display:flex;align-items:center;gap:9px}
+.receipt-panel .receipt-footnote::before{content:"";width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#48d2ad;box-shadow:0 0 0 5px rgba(72,210,173,.1)}
+
+@media(max-width:850px){
+ .receipt-head{grid-template-columns:minmax(0,1fr) auto;gap:11px}
+ .receipt-document-title{grid-column:1/-1;grid-row:2;text-align:right;padding-top:5px}
+ .receipt-brand-lockup img{width:48px;height:48px;flex-basis:48px}
+ .receipt-document-title h3{font-size:19px!important}
+}
+@media(max-width:560px){
+ .booking-invoice-topline{align-items:flex-start;flex-direction:column;gap:10px;padding:10px}
+ .booking-invoice-controls{align-items:center;flex-direction:row;justify-content:space-between;width:100%}
+ .booking-invoice-brand img{width:39px;height:39px;flex-basis:39px}
+ .success-ticket-lines{grid-template-columns:1fr}
+ .success-ticket-brand>b{display:none}
+ .receipt-head{grid-template-columns:minmax(0,1fr) auto}
+ .receipt-actions{gap:5px}
+ .receipt-panel #printReceipt{padding:7px 9px;font-size:10px}
+}
+@media print{
+ @page{size:A4 portrait;margin:14mm}
+ body.booking-home-page{background:#fff!important}
+ body.booking-home-page *{visibility:hidden!important}
+ body.booking-home-page #summaryCard,body.booking-home-page #summaryCard *{visibility:visible!important}
+ body.booking-home-page #summaryCard{position:absolute!important;inset:0!important;width:100%!important;max-width:none!important;margin:0!important;padding:18mm!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:#fff!important;color:#1b3444!important;break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body.booking-home-page #summaryCard .summary-heading,body.booking-home-page #summaryCard .summary-assurance,body.booking-home-page #summaryCard .summary-empty{display:none!important}
+ body.booking-home-page #summaryCard .booking-invoice-topline{border:1px solid #d5e5e4!important;background:#f1f8f6!important;box-shadow:none!important}
+ body.booking-home-page #summaryCard .booking-invoice-brand strong,body.booking-home-page #summaryCard .summary-context-cell strong,body.booking-home-page #summaryCard .summary-stat-cell strong,body.booking-home-page #summaryCard .summary-service-name{color:#17394a!important}
+ body.booking-home-page #summaryCard .booking-invoice-brand small,body.booking-home-page #summaryCard .summary-context-cell small,body.booking-home-page #summaryCard .summary-stat-cell small,body.booking-home-page #summaryCard .summary-price-note{color:#58717c!important}
+ body.booking-home-page #summaryCard .summary-context-cell,body.booking-home-page #summaryCard .summary-stat-cell{border:1px solid #dce8e7!important;background:#f6faf9!important;box-shadow:none!important}
+ body.booking-home-page #summaryCard .summary-services-head strong,body.booking-home-page #summaryCard .summary-services-head span,body.booking-home-page #summaryCard .summary-service,body.booking-home-page #summaryCard .summary-service strong{color:#294a58!important}
+ body.booking-home-page #summaryCard .summary-total{border:1px solid #b8ddd1!important;background:#e8f7f1!important;box-shadow:none!important}
+ body.booking-home-page #summaryCard .summary-total>span strong,body.booking-home-page #summaryCard .summary-total>#summaryTotal{color:#075b50!important}
+ body.booking-home-page #summaryCard #printBookingEstimate{display:none!important}
+ body.customer-page .receipt-brand-lockup strong{color:#17394a!important}
+ body.customer-page .receipt-brand-lockup small,body.customer-page .receipt-document-title>small{color:#526a79!important}
+ body.customer-page .receipt-document-title h3{color:#17394a!important}
+ body.customer-page .receipt-head{grid-template-columns:auto 1fr!important}
+ body.customer-page .receipt-document-title{grid-column:auto!important;grid-row:auto!important;text-align:right!important}
+}

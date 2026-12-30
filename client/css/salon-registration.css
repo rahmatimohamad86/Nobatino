@@ -1,0 +1,58 @@
+/* Salon registration: a clear three-step form with selectable salon types and tidy sections. */
+.salon-pro{padding:0;overflow:hidden}
+.sp-hero{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:28px 28px 22px;background:linear-gradient(135deg,rgba(42,143,176,.14),rgba(93,194,214,.08) 55%,rgba(255,255,255,0));border-bottom:1px solid rgba(137,166,190,.22)}
+.sp-hero h2{margin:6px 0 8px;color:#1f3347;font-size:1.5rem}
+.sp-hero p{margin:0;max-width:560px;line-height:1.9}
+.sp-steps{display:flex;gap:10px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.sp-steps li{display:flex;align-items:center;gap:8px;padding:8px 14px 8px 8px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid rgba(137,166,190,.25);color:#5c7184;font-size:.85rem;font-weight:700}
+.sp-steps li span{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#e4edf3;color:#5c7184;font-size:.8rem}
+.sp-steps li.is-current{background:#fff;border-color:#2a8fb0;color:#1f5f78;box-shadow:0 6px 16px rgba(42,143,176,.14)}
+.sp-steps li.is-current span{background:linear-gradient(135deg,#2a8fb0,#5dc2d6);color:#fff}
+.sp-form{display:grid;gap:18px;padding:24px 28px 28px}
+.sp-card{display:grid;gap:18px;padding:22px;border-radius:22px;background:linear-gradient(160deg,rgba(255,255,255,.94),rgba(240,246,250,.7));border:1px solid rgba(255,255,255,.95);box-shadow:0 12px 32px rgba(40,75,105,.07)}
+.sp-card-head{display:flex;gap:14px;align-items:flex-start}
+.sp-card-head h3{margin:0 0 4px;color:#1f3347;font-size:1.08rem}
+.sp-card-head p{margin:0;color:#718096;font-size:.9rem;line-height:1.8}
+.sp-num{flex:0 0 38px;height:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#2a8fb0,#5dc2d6);color:#fff;font-weight:800;box-shadow:0 8px 16px rgba(42,143,176,.25)}
+.sp-type{border:0;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sp-type legend{padding:0;margin-bottom:10px;color:#42596d;font-size:.88rem;font-weight:800}
+.sp-type legend b,.sp-field span b{color:#c0564a}
+.sp-type-card{position:relative;display:grid;gap:6px;padding:18px;border-radius:18px;border:1.5px solid #d7e2ea;background:#fff;cursor:pointer;transition:all .18s ease}
+.sp-type-card:hover{border-color:#8fc6d6;transform:translateY(-1px)}
+.sp-type-card input{position:absolute;opacity:0;pointer-events:none}
+.sp-type-card:has(input:checked){border-color:#2a8fb0;background:linear-gradient(160deg,#eaf7fb,#fff);box-shadow:0 0 0 4px rgba(42,143,176,.12)}
+.sp-type-card:has(input:focus-visible){outline:2px solid #2a8fb0;outline-offset:3px}
+.sp-type-icon{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:#e4f3f8;color:#2a8fb0;font-size:1.1rem}
+.sp-type-card:has(input:checked) .sp-type-icon{background:linear-gradient(135deg,#2a8fb0,#5dc2d6);color:#fff}
+.sp-type-card strong{color:#1f3347;font-size:1rem}
+.sp-type-card small{color:#718096;line-height:1.7}
+.sp-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sp-wide{grid-column:1/-1}
+.sp-field{display:grid;gap:7px;min-width:0}
+.sp-field>span{color:#42596d;font-size:.86rem;font-weight:800}
+.salon-pro input:not([type=radio]):not([type=checkbox]),.salon-pro select,.salon-pro textarea{width:100%;min-width:0;padding:12px 14px;border-radius:13px;border:1px solid #d5dee7;background:#fff;color:#1f3347;font:inherit;transition:border-color .15s,box-shadow .15s}
+.salon-pro textarea{resize:vertical;line-height:1.8}
+.salon-pro input:focus,.salon-pro select:focus,.salon-pro textarea:focus{outline:none;border-color:#2a8fb0;box-shadow:0 0 0 4px rgba(42,143,176,.14)}
+.salon-pro input:invalid:not(:placeholder-shown):not(:focus){border-color:#e3a39a}
+.sp-counter{justify-self:end;color:#8a9bab;font-size:.78rem}
+.sp-location{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sp-location .location-fields{display:contents}
+.sp-location .location-fields>label{display:grid;gap:7px;color:#42596d;font-size:.86rem;font-weight:800}
+.sp-location select,.sp-location input{width:100%;padding:12px 14px;border-radius:13px;border:1px solid #d5dee7;background:#fff;color:#1f3347;font:inherit}
+.sp-location .location-data-hint{grid-column:1/-1;margin:0;padding:10px 12px;border-radius:12px;background:#fff8e6;color:#8a6a1f;font-size:.85rem;line-height:1.7}
+.sp-publish{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:16px;border:1px dashed rgba(42,143,176,.4);background:rgba(42,143,176,.05);cursor:pointer}
+.sp-publish input{margin-top:4px;width:18px;height:18px;accent-color:#2a8fb0}
+.sp-publish strong{display:block;color:#1f3347;margin-bottom:4px}
+.sp-publish small{color:#718096;line-height:1.8}
+.sp-footer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:6px}
+.sp-next{margin:0;color:#718096;font-size:.9rem;line-height:1.8;max-width:520px}
+.sp-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.sp-submit{min-width:220px;padding:13px 22px;box-shadow:0 10px 22px rgba(42,143,176,.28)}
+.sp-submit:disabled{opacity:.6;cursor:not-allowed}
+@media(max-width:700px){
+  .sp-hero,.sp-form{padding-left:16px;padding-right:16px}
+  .sp-type,.sp-grid,.sp-location{grid-template-columns:1fr}
+  .sp-submit{width:100%;min-width:0}
+  .sp-actions{width:100%}
+  .sp-actions button{flex:1}
+}

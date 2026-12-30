@@ -1,0 +1,40 @@
+.customer-shell{width:min(900px,calc(100% - 36px));margin:0 auto 60px}.customer-intro{text-align:center;padding:42px 0 24px}.customer-intro h1{margin:8px 0;color:#293d52;font-size:clamp(25px,4vw,36px);font-weight:900}.customer-intro p{color:var(--muted);margin:0}.customer-panel{max-width:760px;margin:0 auto;padding:clamp(18px,4vw,30px);border-radius:24px}.auth-tabs{display:flex;gap:8px;padding:5px;border-radius:14px;background:rgba(95,119,145,.08);margin-bottom:20px}.auth-tabs button{flex:1;border:0;border-radius:10px;padding:10px;background:transparent;color:var(--muted);font-weight:800}.auth-tabs button.active{background:#fff;color:#278fa9;box-shadow:0 5px 16px #324b6412}.customer-form{display:grid;gap:14px}.customer-form label{display:grid;gap:6px;color:#526579;font-size:13px;font-weight:700}.customer-form input{width:100%;min-height:46px;padding:10px 13px;border:1px solid rgba(133,155,177,.28);border-radius:12px;background:rgba(255,255,255,.72);color:var(--ink)}.customer-form .primary-button{margin-top:5px}.customer-message{min-height:24px;margin:12px 0 0;color:#b04d55;font-size:13px}.customer-message.success{color:#168b76}.auth-note{display:block;color:var(--muted);font-size:11px;line-height:1.9}.account-heading,.appointments-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.account-heading h2,.appointments-heading h2{margin:4px 0;color:#2d4155;font-size:20px}.account-heading small{color:var(--muted)}.appointments-heading{border-top:1px solid #8799aa24;margin-top:22px;padding-top:18px}.appointment-list{display:grid;gap:12px;margin:16px 0}.appointment-card{padding:16px;border:1px solid rgba(255,255,255,.9);border-radius:16px;background:rgba(255,255,255,.48);box-shadow:var(--shadow-soft)}.appointment-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.appointment-card strong{color:#34495e}.appointment-status{padding:4px 10px;border-radius:99px;background:#e8eef5;color:#60758a;font-size:11px;font-weight:800}.appointment-status.confirmed{background:#e2f5ed;color:#168467}.appointment-status.pending{background:#fff3dc;color:#a87521}.appointment-status.cancelled,.appointment-status.rejected{background:#fbe9e9;color:#b44c55}.appointment-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 14px;margin-top:10px;color:#6b7d90;font-size:12px}.appointment-services{margin-top:9px;color:#53687d;font-size:12px}.appointment-actions{display:flex;justify-content:flex-end;margin-top:12px}.appointment-actions button{border:1px solid #d9aeb1;background:#fff7f7;color:#ad4f58;border-radius:10px;padding:7px 12px;font-size:12px;font-weight:800}.customer-book-link{display:flex;width:max-content;margin:18px auto 0;text-decoration:none;align-items:center;justify-content:center}.customer-home-link{text-decoration:none;padding:8px 13px;font-size:12px}.empty-state{text-align:center;padding:28px 12px;color:var(--muted)}@media(max-width:560px){.topbar{width:calc(100% - 28px)}.appointment-meta{grid-template-columns:1fr}.customer-intro{padding-top:28px}.account-heading{align-items:flex-start}}
+
+.customer-payment-actions{flex-wrap:wrap}.customer-payment-actions button{border:1px solid #c9d7e2;background:#f7fbff;color:#486176;border-radius:10px;padding:8px 12px;font-size:12px;font-weight:800}.customer-payment-actions .pay-button{background:linear-gradient(135deg,#237f9b,#39a8b5);border-color:transparent;color:#fff}.receipt-panel{margin-top:20px;padding:18px;border:1px solid #dce6ee;border-radius:18px;background:rgba(255,255,255,.82);box-shadow:var(--shadow-soft)}.receipt-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.receipt-head h3{margin:4px 0 14px;color:#30485e}.receipt-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px;background:#f3f7fa;border-radius:12px;font-size:13px}.receipt-grid span{color:#718397}.receipt-grid strong{color:#30485e}.receipt-panel h4{margin:18px 0 8px}.receipt-payments{display:grid;gap:8px}.receipt-payments>div{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:10px;border-bottom:1px solid #e6edf2;font-size:12px}.receipt-payments span,.receipt-payments small{color:#6e8092}.receipt-payments small{grid-column:1/-1}@media print{body *{visibility:hidden!important}.receipt-panel,.receipt-panel *{visibility:visible!important}.receipt-panel{position:absolute;inset:0;width:100%;border:0;box-shadow:none;background:#fff}.receipt-head button{display:none!important}}
+
+
+/* Stage 2.23 — customer account dashboard uses available desktop width; login stays intentionally compact. */
+.customer-page .topbar,.customer-page .customer-shell{width:min(2200px,calc(100% - 56px));max-width:none}
+.customer-page .topbar{margin-inline:auto}
+.customer-page .customer-intro h1{font-size:clamp(30px,3vw,44px)}
+.customer-page .customer-intro p{font-size:15px;line-height:2}
+.customer-page #appointmentsPanel.customer-panel{max-width:none;padding:clamp(22px,2vw,34px)}
+.customer-page #appointmentList{grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
+.customer-page .appointment-card{padding:20px;border-radius:18px}
+.customer-page .appointment-card strong{font-size:16px;line-height:1.8}
+.customer-page .appointment-status{font-size:13px;padding:6px 11px}
+.customer-page .appointment-meta{font-size:14px;line-height:1.9;gap:9px 16px}
+.customer-page .appointment-services{font-size:14px;line-height:1.9}
+.customer-page .appointment-actions button{padding:9px 14px;font-size:13px}
+.customer-page .account-heading h2,.customer-page .appointments-heading h2{font-size:23px}
+.customer-page .account-heading small{font-size:14px}
+@media(max-width:900px){
+ .customer-page .topbar,.customer-page .customer-shell{width:calc(100% - 32px)}
+ .customer-page #appointmentList{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+}
+@media(max-width:560px){
+ .customer-page .topbar,.customer-page .customer-shell{width:calc(100% - 24px)}
+ .customer-page #appointmentsPanel.customer-panel{padding:15px}
+ .customer-page #appointmentList{grid-template-columns:1fr}
+ .customer-page .appointment-meta{grid-template-columns:1fr;font-size:13px}
+ .customer-page .appointment-services{font-size:13px}
+}
+
+
+/* Stage 2.25 — appointment deep-link and account-load states. */
+.customer-page .appointment-card-highlight{border-color:rgba(34,150,180,.72);box-shadow:0 0 0 3px rgba(34,150,180,.13),0 18px 42px rgba(35,95,125,.14);transform:translateY(-2px)}
+.customer-page .account-inline-note,.customer-page .account-load-error{padding:16px 18px;border:1px solid rgba(64,145,176,.2);border-radius:16px;background:rgba(229,247,252,.72);color:#365a70;font-size:14px;line-height:1.9}
+.customer-page .account-load-error button{display:inline-flex;margin-inline-start:12px;padding:8px 14px;border:0;border-radius:10px;background:linear-gradient(135deg,#237f9b,#3eabc0);color:#fff;font-weight:800;cursor:pointer}
+.customer-page .customer-form label input[name="username"]{direction:ltr;text-align:left}
+
+.customer-page .appointment-customer-note{margin-top:10px;padding:10px 12px;border-radius:12px;background:rgba(233,243,248,.72);color:#516c80;font-size:13px;line-height:1.9}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#eaf6fb"><title>حساب مشتری | نوبتینو</title>
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="/css/app.css"><link rel="stylesheet" href="/css/customer.css">
+<link rel="stylesheet" href="/css/dashboard-glass.css"><link rel="stylesheet" href="/css/dashboard-experience.css?v=2.27.0"><link rel="stylesheet" href="/css/dashboard-carbon-jade.css?v=2.27.0">  <link rel="stylesheet" href="/css/nobatino-2.28-polish.css?v=2.28.0"><link rel="stylesheet" href="/css/booking-showcase-2.29.css?v=2.29.0"><link rel="stylesheet" href="/css/customer-account-2.32.css?v=2.32.0">
+  <link rel="stylesheet" href="/css/brand-invoice-2.33.css?v=2.33.0">
+  <link rel="stylesheet" href="/css/luxe-experience-2.34.css?v=2.34.0">
+  <link rel="stylesheet" href="/css/ice-brown-glass-2.36.css?v=2.36.0">
+</head>
+<body class="customer-page">
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><div class="ambient ambient-three"></div>
+  <header class="topbar"><a class="brand" href="/"><span class="brand-mark"><img src="/assets/logo.svg" alt=""></span><span class="brand-copy"><strong>نوبتینو</strong><small>حساب کاربری مشتری</small></span></a><a class="primary-button customer-home-link" href="/">بازگشت به رزرو</a></header>
+  <main class="customer-shell">
+    <section class="customer-intro"><div class="customer-intro-orb" aria-hidden="true"><span>ن</span><i></i><b></b></div><div class="customer-intro-copy"><span class="step-kicker">NOBATINO · YOUR SPACE</span><h1>قرارهای خوب، از اینجا شروع می‌شوند</h1><p>نوبت‌هایت را ببین، وضعیت رزرو را دنبال کن و برای دیدار بعدی آماده شو.</p></div><div class="customer-intro-badge"><span>✦</span><strong>همیشه<br>همراهت</strong></div></section>
+    <section id="authPanel" class="customer-panel glass-panel">
+      <div class="auth-tabs"><button type="button" class="active" data-auth-tab="login">ورود</button><button type="button" data-auth-tab="register">ایجاد حساب</button></div>
+      <form id="loginForm" class="customer-form">
+        <label>نام کاربری، شماره تماس یا ایمیل<input name="identifier" required autocomplete="username" placeholder="نام کاربری یا شماره تماس یا ایمیل"></label>
+        <label>رمز عبور<input name="password" type="password" required autocomplete="current-password"></label>
+        <button class="primary-button" type="submit">ورود به حساب</button>
+      </form>
+      <form id="registerForm" class="customer-form hidden">
+        <label>نام و نام خانوادگی<input name="fullName" required minlength="2" maxlength="120" autocomplete="name"></label>
+        <label>نام کاربری<input name="username" required minlength="3" maxlength="32" autocomplete="username" placeholder="حداقل ۳ حرف یا عدد"></label>
+        <label>شماره تماس<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="09xxxxxxxxx"></label>
+        <label>ایمیل (اختیاری)<input name="email" type="email" autocomplete="email"></label>
+        <label>رمز عبور (حداقل ۱۰ نویسه)<input name="password" type="password" required minlength="10" autocomplete="new-password"></label>
+        <button class="primary-button" type="submit">ساخت حساب مشتری</button>
+      </form>
+      <p class="customer-message" id="authMessage" aria-live="polite"></p>
+      <small class="auth-note">برای نمایش نوبت‌ها در پروفایل، هنگام رزرو با حساب مشتری خود وارد باشید.</small>
+    </section>
+    <section id="appointmentsPanel" class="customer-panel glass-panel hidden customer-dashboard-panel">
+      <div class="account-heading customer-account-heading">
+        <div class="customer-profile-ident"><span class="customer-avatar" id="customerAvatar">ن</span><div><span class="step-kicker">NOBATINO · MY ACCOUNT</span><h2 id="customerName">مشتری</h2><small id="customerContact"></small></div></div>
+        <div class="customer-account-actions"><a class="primary-button customer-book-link" href="/">＋ رزرو نوبت جدید</a><button id="logoutButton" class="secondary-button" type="button">خروج از حساب</button></div>
+      </div>
+      <section class="customer-luxe-feature">
+        <div class="customer-luxe-feature-copy"><span class="customer-luxe-kicker">YOUR BEAUTY JOURNEY</span><h2>قرار بعدی‌ات، <em>یک تجربه تازه</em></h2><p>برنامه نوبت‌ها و وضعیت حساب را در یک نگاه دنبال کن؛ همه جزئیات اینجا کنار توست.</p><div class="customer-feature-badges"><span>✦ رزروهای منظم</span><span>◇ پرداخت شفاف</span><span>✓ فاکتور قابل چاپ</span></div></div>
+        <div class="customer-next-ticket" id="customerNextAppointment"><div class="customer-next-ticket-empty"><span>✧</span><b>در حال آماده‌سازی قرار بعدی شما</b><small>جزئیات نزدیک‌ترین نوبت اینجا نمایش داده می‌شود.</small></div></div>
+      </section>
+      <div class="customer-dashboard-intro"><div><span class="customer-section-kicker">نمای کلی حساب</span><h2>مدیریت نوبت‌ها و پرداخت‌ها</h2><p>وضعیت رزروها، پرداخت‌های موفق و مبالغ باقی‌مانده را یکجا ببینید.</p></div><div class="customer-live-pill"><i></i> اطلاعات حساب شما</div></div>
+      <div id="customerSummary" class="customer-summary-grid customer-finance-summary" aria-live="polite"></div>
+      <section class="customer-luxe-lower-grid">
+        <div class="customer-luxe-activity"><div class="customer-luxe-panel-head"><div><span class="customer-luxe-kicker">RECENT ACTIVITY</span><h3>آخرین رویدادهای حساب</h3></div><span class="customer-luxe-panel-icon">◷</span></div><div id="customerActivityFeed" class="customer-activity-feed"><div class="customer-activity-empty">در حال دریافت رویدادها…</div></div></div>
+        <div class="customer-luxe-shortcuts"><div class="customer-luxe-panel-head"><div><span class="customer-luxe-kicker">QUICK ACCESS</span><h3>دسترسی سریع</h3></div><span class="customer-luxe-panel-icon">✦</span></div><a href="/" class="customer-shortcut-card shortcut-book"><span>＋</span><div><b>رزرو نوبت جدید</b><small>سالن و خدمات دلخواهت را انتخاب کن</small></div><i>←</i></a><button type="button" class="customer-shortcut-card shortcut-invoices" data-customer-shortcut="all"><span>▤</span><div><b>فهرست صورتحساب‌ها</b><small>مشاهده و چاپ فاکتور نوبت‌ها</small></div><i>←</i></button><button type="button" class="customer-shortcut-card shortcut-payments" data-customer-shortcut="unpaid"><span>◇</span><div><b>پیگیری پرداخت‌ها</b><small>نوبت‌های دارای مانده را ببین</small></div><i>←</i></button></div>
+      </section>
+      <div class="appointments-heading customer-appointments-heading"><div><span class="customer-section-kicker">رزروهای شما</span><h2>تفکیک نوبت‌ها بر اساس وضعیت پرداخت</h2></div><button id="refreshButton" class="secondary-button" type="button">↻ به‌روزرسانی</button></div>
+      <div class="customer-list-tools"><label class="customer-appointment-search"><span aria-hidden="true">⌕</span><input id="appointmentSearch" type="search" placeholder="جست‌وجوی سالن، خدمت یا آرایشگر…" autocomplete="off"></label><div class="customer-filter-tabs" id="appointmentFilters" role="group" aria-label="فیلتر وضعیت پرداخت">
+        <button type="button" class="active" data-payment-filter="all">همه نوبت‌ها <b data-filter-count="all">۰</b></button>
+        <button type="button" data-payment-filter="paid">پرداخت‌شده <b data-filter-count="paid">۰</b></button>
+        <button type="button" data-payment-filter="unpaid">پرداخت‌نشده <b data-filter-count="unpaid">۰</b></button>
+        <button type="button" data-payment-filter="partial">پرداخت ناقص <b data-filter-count="partial">۰</b></button>
+        <button type="button" data-payment-filter="processing">در انتظار درگاه <b data-filter-count="processing">۰</b></button>
+      </div></div>
+      <div class="customer-list-caption"><span id="appointmentResultCount">همه نوبت‌ها</span><span>جزئیات مبلغ و وضعیت هر نوبت در کارت آن نمایش داده می‌شود.</span></div>
+      <div id="appointmentList" class="appointment-list customer-appointment-grid"><div class="empty-state">در حال دریافت نوبت‌ها…</div></div>
+      <section id="receiptPanel" class="receipt-panel hidden" aria-live="polite"></section>
+      <div class="customer-bottom-cta"><div><strong>برای تجربه بعدی آماده‌اید؟</strong><span>سالن و زمان مناسب خود را انتخاب کنید.</span></div><a class="primary-button customer-book-link" href="/">شروع رزرو جدید <span aria-hidden="true">←</span></a></div>
+    </section>
+  </main>
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <script src="/js/customer.js" defer></script>
+</body>
+</html>

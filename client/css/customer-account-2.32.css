@@ -1,0 +1,155 @@
+/* Nobatino 2.32 — customer account & payment ledger */
+.customer-page .customer-intro.hidden{display:none!important}
+.customer-page .customer-dashboard-panel{width:100%;max-width:none!important;padding:clamp(20px,2.4vw,38px)!important;border:1px solid rgba(112,222,221,.24)!important;background:linear-gradient(145deg,rgba(5,31,49,.92),rgba(7,47,59,.86) 55%,rgba(5,42,45,.88))!important;box-shadow:0 28px 80px rgba(0,7,18,.4),inset 0 1px 0 rgba(220,255,255,.13)!important}
+.customer-page .customer-account-heading{align-items:center;padding:2px 2px 22px;border-bottom:1px solid rgba(126,220,218,.17)}
+.customer-page .customer-profile-ident{display:flex;align-items:center;gap:14px;min-width:0}
+.customer-page .customer-avatar{width:58px;height:58px;flex:0 0 58px;border-radius:20px!important;font-size:25px!important}
+.customer-page .customer-profile-ident h2{margin:3px 0 2px!important;color:#f1ffff!important;font-size:clamp(21px,2vw,27px)!important;font-weight:950}
+.customer-page .customer-profile-ident small{color:#a7c7d2!important;font-size:12px!important;direction:auto;display:block;overflow-wrap:anywhere}
+.customer-page .customer-account-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.customer-page .customer-account-actions .customer-book-link{margin:0;padding:12px 19px!important;border-radius:14px!important;font-size:14px;font-weight:900}
+.customer-page .customer-account-actions .secondary-button{min-height:44px;padding:9px 16px}
+.customer-dashboard-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin:26px 0 16px}
+.customer-dashboard-intro h2{margin:5px 0 3px;color:#efffff;font-size:clamp(21px,2.1vw,29px);font-weight:950;letter-spacing:-.3px}
+.customer-dashboard-intro p{margin:0;color:#a8c8d2;font-size:13px;line-height:1.9}
+.customer-section-kicker{display:inline-block;color:#69e0c3;font-size:11px;font-weight:950;letter-spacing:.3px}
+.customer-live-pill{display:flex;align-items:center;gap:8px;flex:0 0 auto;padding:9px 13px;border:1px solid rgba(91,220,185,.24);border-radius:999px;color:#b8f5e1;background:rgba(7,130,100,.18);font-size:11px;font-weight:800}
+.customer-live-pill i{width:8px;height:8px;border-radius:50%;background:#32e0ac;box-shadow:0 0 0 5px rgba(50,224,172,.11),0 0 16px rgba(50,224,172,.75)}
+.customer-page .customer-finance-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 30px!important}
+.customer-page .customer-finance-summary .customer-summary-card{position:relative;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto 1fr;align-items:center;gap:4px 12px;min-width:0;min-height:132px;padding:17px 19px!important;overflow:hidden;border:1px solid rgba(156,235,230,.24)!important;border-radius:20px!important;box-shadow:0 17px 36px rgba(0,8,22,.24),inset 0 1px 0 rgba(255,255,255,.2)!important;transition:transform .2s ease,box-shadow .2s ease}
+.customer-page .customer-finance-summary .customer-summary-card::after{content:"";position:absolute;left:-32px;bottom:-48px;width:125px;height:125px;border-radius:50%;background:rgba(169,255,235,.10);filter:blur(1px)}
+.customer-page .customer-finance-summary .customer-summary-card>span{grid-column:2;grid-row:1/3;display:grid;place-items:center;width:48px;height:48px;border:1px solid rgba(219,255,248,.26);border-radius:16px;color:#e4fff9;background:rgba(3,29,48,.38);box-shadow:inset 0 1px 0 rgba(255,255,255,.22);font-size:23px}
+.customer-page .customer-finance-summary .customer-summary-card small{grid-column:1;grid-row:1;color:#c0e0e6!important;font-size:12px!important;font-weight:850}
+.customer-page .customer-finance-summary .customer-summary-card strong{grid-column:1/-1;grid-row:2;margin-top:8px;color:#fff!important;font-size:clamp(22px,2.1vw,30px)!important;font-weight:950;line-height:1.35;overflow-wrap:anywhere}
+.customer-page .customer-finance-summary .customer-summary-card em{grid-column:1/-1;grid-row:3;color:rgba(225,248,249,.7);font-size:10px;font-style:normal;line-height:1.7}
+.customer-page .customer-finance-summary .summary-total{background:linear-gradient(135deg,rgba(20,103,170,.95),rgba(7,53,92,.94))!important}
+.customer-page .customer-finance-summary .summary-upcoming{background:linear-gradient(135deg,rgba(8,133,115,.95),rgba(4,70,71,.94))!important}
+.customer-page .customer-finance-summary .summary-paid{background:linear-gradient(135deg,rgba(10,151,119,.96),rgba(4,76,69,.96))!important}
+.customer-page .customer-finance-summary .summary-due{background:linear-gradient(135deg,rgba(22,91,137,.96),rgba(6,54,76,.96))!important}
+.customer-page .customer-appointments-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0;padding:20px 0 15px;border-top:1px solid rgba(132,216,218,.17)}
+.customer-page .customer-appointments-heading h2{margin:5px 0 0;color:#f0ffff!important;font-size:clamp(19px,2vw,25px)!important;font-weight:950}
+.customer-page .customer-appointments-heading .secondary-button{white-space:nowrap}
+.customer-list-tools{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,2fr);align-items:center;gap:12px;margin:8px 0 12px;padding:12px;border:1px solid rgba(106,202,212,.19);border-radius:18px;background:linear-gradient(135deg,rgba(5,30,49,.74),rgba(7,61,65,.58));box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+.customer-appointment-search{display:flex;align-items:center;gap:9px;min-width:0;min-height:45px;padding:0 13px;border:1px solid rgba(110,204,217,.23);border-radius:13px;background:rgba(2,20,36,.48);color:#85e6d3}
+.customer-appointment-search>span{font-size:25px;line-height:1}
+.customer-appointment-search input{width:100%;min-width:0;border:0;outline:0;color:#efffff;background:transparent;font:inherit;font-size:12px}
+.customer-appointment-search input::placeholder{color:#83aebb}
+.customer-filter-tabs{display:flex;align-items:center;gap:7px;min-width:0;overflow-x:auto;padding:2px;scrollbar-width:thin;scrollbar-color:rgba(75,193,184,.35) transparent}
+.customer-filter-tabs button{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:0 0 auto;min-height:40px;padding:8px 12px;border:1px solid rgba(106,194,209,.17);border-radius:12px;color:#b9dbe1;background:rgba(10,47,65,.62);font:inherit;font-size:11px;font-weight:850;cursor:pointer;transition:.18s ease}
+.customer-filter-tabs button:hover{border-color:rgba(108,235,211,.45);color:#fff;background:rgba(16,93,100,.65)}
+.customer-filter-tabs button.active{border-color:rgba(114,241,207,.7);color:#042638;background:linear-gradient(115deg,#57c8f3,#39d5b3);box-shadow:0 8px 20px rgba(14,167,160,.2),inset 0 1px 0 rgba(255,255,255,.52)}
+.customer-filter-tabs button b{display:grid;place-items:center;min-width:21px;height:21px;padding:0 5px;border-radius:99px;color:#c4f8e9;background:rgba(0,16,30,.3);font-size:10px}
+.customer-filter-tabs button.active b{color:#eafffa;background:rgba(3,55,66,.5)}
+.customer-list-caption{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 3px 14px;color:#8eb3bf;font-size:11px}
+.customer-list-caption span:first-child{color:#d8f8f2;font-weight:900}
+.customer-page #appointmentList.customer-appointment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:start;gap:16px!important;margin:0!important}
+.customer-page .customer-booking-card{position:relative;display:grid;gap:13px;min-width:0;padding:19px!important;overflow:hidden;border:1px solid rgba(100,205,216,.25)!important;border-radius:21px!important;background:linear-gradient(145deg,rgba(9,43,68,.95),rgba(6,60,67,.90))!important;box-shadow:0 16px 38px rgba(0,8,22,.26),inset 0 1px 0 rgba(231,255,255,.12)!important;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.customer-page .customer-booking-card::before{position:absolute;inset:0;z-index:0;content:"";pointer-events:none;background:radial-gradient(circle at 5% 0%,rgba(42,151,235,.19),transparent 40%),linear-gradient(120deg,rgba(255,255,255,.035),transparent 52%)!important;opacity:1!important}
+.customer-page .customer-booking-card::after{position:absolute;top:-66px;left:-55px;z-index:0;width:180px;height:180px;border:1px solid rgba(150,243,226,.1);border-radius:50%;content:"";pointer-events:none;background:radial-gradient(circle,rgba(65,215,185,.08),transparent 68%)!important;opacity:1!important}
+.customer-page .customer-booking-card>*{position:relative;z-index:1}
+.customer-page .customer-booking-card:hover{transform:translateY(-3px);border-color:rgba(99,229,205,.43)!important;box-shadow:0 23px 48px rgba(0,8,22,.34),0 0 26px rgba(12,171,153,.08),inset 0 1px 0 rgba(231,255,255,.16)!important}
+.customer-page .customer-booking-card.payment-paid{border-color:rgba(66,217,164,.34)!important;background:linear-gradient(145deg,rgba(7,65,66,.96),rgba(5,74,63,.91))!important}
+.customer-page .customer-booking-card.payment-unpaid{border-color:rgba(70,167,231,.3)!important}
+.customer-page .customer-booking-card.payment-partial{border-color:rgba(231,181,85,.36)!important;background:linear-gradient(145deg,rgba(67,53,42,.94),rgba(9,61,65,.91))!important}
+.customer-page .customer-booking-card.payment-processing{border-color:rgba(124,170,244,.4)!important;background:linear-gradient(145deg,rgba(20,50,91,.95),rgba(7,61,70,.92))!important}
+.booking-card-topline{display:flex;align-items:center;gap:12px;min-width:0}
+.booking-salon-mark{display:grid;place-items:center;flex:0 0 49px;width:49px;height:49px;border:1px solid rgba(169,250,231,.3);border-radius:16px;color:#f2fffc;background:linear-gradient(145deg,#1979c8,#08a67e);box-shadow:0 9px 20px rgba(0,12,30,.25),inset 0 1px 0 rgba(255,255,255,.35);font-size:23px;font-weight:950}
+.booking-salon-title{flex:1;min-width:0}
+.booking-salon-title>span{color:#79d9cc;font-size:9px;font-weight:900;letter-spacing:.6px}
+.booking-salon-title h3{margin:3px 0!important;color:#f1ffff!important;font-size:17px!important;font-weight:950;overflow-wrap:anywhere}
+.booking-salon-title small{display:block;color:#a9cbd4;font-size:11px;line-height:1.7;overflow-wrap:anywhere}
+.booking-salon-title small i{padding:0 4px;color:#4fd7b4;font-style:normal}
+.booking-card-badges{display:grid;justify-items:end;gap:6px;flex:0 0 auto}
+.customer-page .booking-card-badges .appointment-status{max-width:180px;white-space:nowrap;font-size:10px;padding:5px 9px}
+.customer-payment-badge{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border:1px solid rgba(103,201,220,.2);border-radius:99px;color:#c2e9f2;background:rgba(10,65,92,.48);font-size:10px;font-weight:900;white-space:nowrap}
+.customer-payment-badge i{display:grid;place-items:center;width:17px;height:17px;border-radius:50%;color:#eafff8;background:rgba(255,255,255,.12);font-size:10px;font-style:normal}
+.customer-payment-badge.paid{border-color:rgba(78,225,171,.32);color:#baffdf;background:rgba(4,134,91,.25)}
+.customer-payment-badge.unpaid{border-color:rgba(87,180,236,.31);color:#c7e9ff;background:rgba(26,104,161,.24)}
+.customer-payment-badge.partial{border-color:rgba(237,193,107,.32);color:#ffe5af;background:rgba(151,103,30,.22)}
+.customer-payment-badge.processing{border-color:rgba(147,179,255,.34);color:#d7e2ff;background:rgba(64,92,169,.25)}
+.booking-date-ribbon{display:flex;align-items:center;gap:11px;padding:12px 13px;border:1px solid rgba(113,200,209,.17);border-radius:15px;background:linear-gradient(110deg,rgba(5,31,54,.67),rgba(7,78,79,.34))}
+.booking-date-icon{display:grid;place-items:center;flex:0 0 39px;width:39px;height:39px;border:1px solid rgba(128,229,211,.24);border-radius:12px;color:#a9ffdf;background:rgba(10,137,111,.22);font-size:19px}
+.booking-date-ribbon>div:nth-child(2){display:grid;gap:2px;min-width:0;flex:1}
+.booking-date-ribbon small{color:#82b5c2;font-size:10px;font-weight:800}
+.booking-date-ribbon strong{color:#f0ffff;font-size:13px;font-weight:950}
+.booking-date-ribbon>div:nth-child(2)>span{color:#9bc5ce;font-size:11px}
+.booking-date-ribbon>div:nth-child(2)>span i{padding:0 3px;color:#65dcbf;font-style:normal}
+.booking-code{display:grid;justify-items:end;gap:2px;padding-inline-start:10px;border-inline-start:1px solid rgba(114,204,205,.17)}
+.booking-code bdi{color:#d9fff1;font-size:12px;font-weight:950;letter-spacing:.7px}
+.booking-services-list{display:flex;flex-wrap:wrap;gap:7px}
+.booking-service-chip{display:inline-flex;align-items:center;gap:8px;max-width:100%;padding:7px 10px;border:1px solid rgba(93,220,187,.2);border-radius:11px;color:#d7f6ef;background:linear-gradient(110deg,rgba(10,104,96,.4),rgba(12,73,101,.43));font-size:11px}
+.booking-service-chip b{font-weight:850;overflow-wrap:anywhere}
+.booking-service-chip small{color:#8fe5cb;font-size:10px;white-space:nowrap}
+.customer-page .customer-booking-card .appointment-customer-note{margin:0;padding:9px 11px;border:1px solid rgba(100,205,202,.17);border-radius:11px;color:#c4e6e9!important;background:rgba(4,33,51,.42)!important;font-size:11px}
+.booking-financial-box{padding:13px 14px;border:1px solid rgba(100,200,211,.19);border-radius:15px;background:rgba(2,24,41,.43)}
+.booking-financial-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+.booking-financial-heading strong{color:#e9ffff;font-size:12px;font-weight:950}
+.booking-financial-heading>span{color:#83e4c9;font-size:10px;font-weight:900}
+.booking-payment-progress{height:8px;overflow:hidden;border:1px solid rgba(103,197,200,.14);border-radius:99px;background:rgba(0,12,27,.56)}
+.booking-payment-progress>span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#2c9fea,#37dbad);box-shadow:0 0 14px rgba(43,213,173,.38);transition:width .25s ease}
+.payment-paid .booking-payment-progress>span{background:linear-gradient(90deg,#15a77f,#53e2b2)}
+.payment-partial .booking-payment-progress>span{background:linear-gradient(90deg,#d49a42,#f0cf79)}
+.booking-financial-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:12px}
+.booking-financial-values>div{display:grid;gap:4px;min-width:0}
+.booking-financial-values small{color:#8fb4c0;font-size:10px}
+.booking-financial-values strong{color:#ecffff;font-size:12px;font-weight:950;overflow-wrap:anywhere}
+.booking-financial-values strong.is-paid{color:#8bf0c9}
+.booking-financial-values strong.is-due{color:#9edbff}
+.booking-pending-note{margin-top:9px;padding-top:8px;border-top:1px solid rgba(115,200,205,.14);color:#a9dce1;font-size:10px;line-height:1.8}
+.customer-page .customer-booking-card .appointment-actions{display:flex;align-items:center;justify-content:flex-start;gap:8px;flex-wrap:wrap;margin:0;padding-top:2px}
+.customer-page .customer-booking-card .appointment-actions button{min-height:38px;padding:8px 12px;border-radius:11px;font-size:11px;font-weight:900}
+.customer-page .customer-booking-card .appointment-actions .invoice-button{border:1px solid rgba(114,194,210,.27);color:#c8edf1;background:rgba(9,56,77,.66)}
+.customer-page .customer-booking-card .appointment-actions .pay-button{border:1px solid rgba(105,239,202,.42);color:#032f3a;background:linear-gradient(115deg,#52c9f3,#40d9b1);box-shadow:0 8px 19px rgba(13,159,153,.2),inset 0 1px 0 rgba(255,255,255,.48)}
+.customer-page .customer-booking-card .appointment-actions .cancel-booking-button{border:1px solid rgba(240,139,157,.25);color:#ffc5d0;background:rgba(130,42,64,.28)}
+.customer-page .customer-booking-card .appointment-actions button:disabled{opacity:.55;cursor:wait}
+.customer-empty-state{grid-column:1/-1;display:grid;justify-items:center;gap:9px;min-height:245px;padding:32px 18px;border:1px dashed rgba(102,202,207,.3);border-radius:20px;text-align:center;background:linear-gradient(145deg,rgba(5,35,55,.63),rgba(5,61,62,.42))}
+.customer-empty-state>span{display:grid;place-items:center;width:55px;height:55px;border:1px solid rgba(116,234,209,.27);border-radius:18px;color:#c4ffea;background:linear-gradient(145deg,rgba(32,135,205,.3),rgba(8,159,119,.3));font-size:25px}
+.customer-empty-state strong{color:#f1ffff;font-size:16px}
+.customer-empty-state p{max-width:420px;margin:0;color:#9ebfc9;font-size:12px;line-height:1.9}
+.customer-empty-state .primary-button{margin-top:6px;padding:10px 17px;border-radius:12px;text-decoration:none}
+.customer-bottom-cta{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:26px;padding:19px 21px;border:1px solid rgba(104,224,203,.22);border-radius:18px;background:linear-gradient(110deg,rgba(15,76,111,.55),rgba(5,102,79,.43));box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
+.customer-bottom-cta>div{display:grid;gap:4px}.customer-bottom-cta strong{color:#e9fffb;font-size:14px}.customer-bottom-cta span{color:#a7cbd0;font-size:11px}
+.customer-bottom-cta .customer-book-link{display:inline-flex;margin:0;padding:11px 17px;border-radius:12px;text-decoration:none;font-size:12px;white-space:nowrap}
+.customer-page .customer-dashboard-panel .receipt-panel{border:1px solid rgba(103,208,210,.24);border-radius:20px;color:#dff9f4;background:linear-gradient(145deg,rgba(6,35,56,.97),rgba(5,69,67,.94));box-shadow:0 20px 48px rgba(0,7,20,.32)}
+.customer-page .customer-dashboard-panel .receipt-head h3{color:#f2ffff!important}.receipt-head small{color:#95c7ce}.receipt-actions{display:flex;align-items:center;gap:8px}.receipt-close{width:38px;height:38px;border:1px solid rgba(139,212,210,.24);border-radius:11px;color:#c7f7ef;background:rgba(7,52,68,.7);font-size:22px;cursor:pointer}
+.receipt-parties{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:14px 0;padding:12px;border:1px solid rgba(110,204,204,.16);border-radius:13px;background:rgba(1,20,36,.36)}
+.receipt-parties>div{display:grid;gap:4px;min-width:0}.receipt-parties small{color:#79b5c0;font-size:10px}.receipt-parties strong{color:#e9ffff;font-size:12px;overflow-wrap:anywhere}.receipt-parties span{color:#a7c7ce;font-size:10px;overflow-wrap:anywhere}
+.receipt-table-wrap{overflow-x:auto}.receipt-line-table{width:100%;border-collapse:collapse;font-size:12px}.receipt-line-table th,.receipt-line-table td{padding:10px 9px;border-bottom:1px solid rgba(122,196,199,.15);text-align:right}.receipt-line-table th{color:#8dcacb;font-size:10px}.receipt-line-table td{color:#e2faf5}.receipt-line-table td:last-child,.receipt-line-table th:last-child{text-align:left;white-space:nowrap}
+.receipt-totals{display:grid;gap:9px;max-width:470px;margin:14px 0 12px auto;padding:14px;border:1px solid rgba(108,203,202,.18);border-radius:13px;background:rgba(1,21,34,.38)}
+.receipt-totals>div{display:flex;justify-content:space-between;gap:14px;color:#9fc4cb;font-size:11px}.receipt-totals strong{color:#eefffc;font-size:12px}.receipt-totals strong.receipt-paid{color:#8ff0c6}.receipt-totals .receipt-total-due{padding-top:9px;border-top:1px solid rgba(127,210,202,.17);color:#d9fff0;font-weight:900}.receipt-totals .receipt-total-due strong{color:#8ff0c6;font-size:15px}
+.customer-page .customer-dashboard-panel .receipt-panel h4{color:#e8fffa!important}.customer-page .customer-dashboard-panel .receipt-payments>div{border-color:rgba(122,196,199,.14)}.customer-page .customer-dashboard-panel .receipt-payments span,.customer-page .customer-dashboard-panel .receipt-payments small{color:#a3c8d0}.customer-page .customer-dashboard-panel .receipt-payments strong{color:#e7fff8}.receipt-footnote{margin:17px 0 0;padding-top:10px;border-top:1px dashed rgba(121,205,202,.19);color:#7faeb7;font-size:10px;line-height:1.8}
+@media(max-width:1600px){.customer-page #appointmentList.customer-appointment-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:1100px){.customer-list-tools{grid-template-columns:1fr}.customer-filter-tabs{width:100%}.customer-page .customer-finance-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+ .customer-page .customer-dashboard-panel{padding:16px!important;border-radius:21px!important}
+ .customer-page .customer-account-heading{align-items:flex-start;flex-direction:column;gap:15px}
+ .customer-page .customer-profile-ident{align-items:center}.customer-page .customer-avatar{width:49px;height:49px;flex-basis:49px;border-radius:16px!important}
+ .customer-page .customer-account-actions{width:100%;display:grid;grid-template-columns:1fr auto}.customer-page .customer-account-actions .customer-book-link{justify-content:center;padding:10px 11px!important;font-size:12px}.customer-page .customer-account-actions .secondary-button{padding:8px 11px;font-size:11px}
+ .customer-dashboard-intro{align-items:flex-start;flex-direction:column;gap:10px;margin-top:20px}.customer-dashboard-intro p{font-size:11px}
+ .customer-page .customer-finance-summary{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-bottom:22px!important}
+ .customer-page .customer-finance-summary .customer-summary-card{min-height:111px;padding:12px!important;border-radius:16px!important}
+ .customer-page .customer-finance-summary .customer-summary-card>span{width:37px;height:37px;border-radius:12px;font-size:18px}
+ .customer-page .customer-finance-summary .customer-summary-card small{font-size:10px!important}.customer-page .customer-finance-summary .customer-summary-card strong{font-size:clamp(17px,4.7vw,23px)!important}.customer-page .customer-finance-summary .customer-summary-card em{font-size:9px}
+ .customer-page .customer-appointments-heading{align-items:flex-end}.customer-page .customer-appointments-heading h2{font-size:17px!important}.customer-page .customer-appointments-heading .secondary-button{min-height:38px;padding:7px 10px;font-size:10px}
+ .customer-list-tools{padding:9px;gap:9px}.customer-appointment-search{min-height:42px}.customer-filter-tabs button{min-height:37px;padding:7px 10px;font-size:10px}.customer-list-caption{align-items:flex-start;flex-direction:column;gap:3px;font-size:10px}
+ .customer-page #appointmentList.customer-appointment-grid{grid-template-columns:1fr!important;gap:11px!important}.customer-page .customer-booking-card{gap:11px;padding:14px!important;border-radius:17px!important}
+ .booking-card-topline{align-items:flex-start;gap:9px}.booking-salon-mark{width:39px;height:39px;flex-basis:39px;border-radius:13px;font-size:19px}.booking-salon-title h3{font-size:14px!important}.booking-salon-title>span{font-size:8px}.booking-salon-title small{font-size:9px}.booking-card-badges{gap:4px}.customer-page .booking-card-badges .appointment-status,.customer-payment-badge{padding:4px 7px;font-size:8px}
+ .booking-date-ribbon{gap:8px;padding:9px}.booking-date-icon{width:33px;height:33px;flex-basis:33px}.booking-date-ribbon strong{font-size:11px}.booking-date-ribbon>div:nth-child(2)>span{font-size:10px}.booking-date-ribbon small,.booking-code small{font-size:8px}.booking-code{padding-inline-start:7px}.booking-code bdi{font-size:9px}
+ .booking-service-chip{padding:6px 8px;font-size:10px}.booking-service-chip small{font-size:9px}.booking-financial-box{padding:10px}.booking-financial-heading strong{font-size:11px}.booking-financial-values{gap:5px}.booking-financial-values small{font-size:9px}.booking-financial-values strong{font-size:10px}
+ .customer-page .customer-booking-card .appointment-actions{display:grid;grid-template-columns:1fr 1fr}.customer-page .customer-booking-card .appointment-actions button{width:100%;min-height:37px;padding:7px 6px;font-size:9px}.customer-page .customer-booking-card .appointment-actions .invoice-button{grid-column:1/-1}
+ .customer-bottom-cta{align-items:stretch;flex-direction:column;padding:15px}.customer-bottom-cta .customer-book-link{justify-content:center}
+ .receipt-parties{grid-template-columns:1fr}.receipt-actions{gap:5px}.receipt-totals{max-width:none}
+}
+@media print{
+ @page{size:A4;margin:14mm}
+ body.customer-page{background:#fff!important;color:#1c2a35!important}
+ body.customer-page *{visibility:hidden!important}
+ body.customer-page .receipt-panel,body.customer-page .receipt-panel *{visibility:visible!important}
+ body.customer-page .receipt-panel{position:absolute!important;inset:0!important;width:100%!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;color:#182a36!important;background:#fff!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body.customer-page .receipt-panel .receipt-head button{display:none!important}
+ body.customer-page .receipt-panel h3,body.customer-page .receipt-panel strong,body.customer-page .receipt-panel td{color:#182a36!important}
+ body.customer-page .receipt-panel small,body.customer-page .receipt-panel span,body.customer-page .receipt-panel th{color:#526a79!important}
+ body.customer-page .receipt-parties,body.customer-page .receipt-totals{background:#f3f7f8!important;border:1px solid #d6e0e4!important}
+ body.customer-page .receipt-line-table th,body.customer-page .receipt-line-table td{border-bottom:1px solid #d6e0e4!important}
+ body.customer-page .receipt-payments>div{border-color:#d6e0e4!important}
+}

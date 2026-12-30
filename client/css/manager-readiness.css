@@ -1,0 +1,28 @@
+/* Guided salon launch checklist - Nobatino 2.34.0 */
+.salon-readiness-panel{margin:22px 0;padding:clamp(18px,3vw,30px);border:1px solid rgba(92,158,190,.22);background:linear-gradient(135deg,rgba(255,255,255,.84),rgba(231,243,249,.72) 48%,rgba(237,235,250,.68));box-shadow:0 22px 60px rgba(30,74,104,.11);border-radius:26px}
+.readiness-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.readiness-heading h3{margin:8px 0 4px;font-size:clamp(20px,2vw,27px);color:#16384c}
+.readiness-heading .muted{margin:0;max-width:720px;line-height:1.9}
+.readiness-status{display:inline-flex;align-items:center;justify-content:center;padding:10px 17px;border-radius:999px;font-weight:800;white-space:nowrap}
+.readiness-status.ready{color:#08795e;background:linear-gradient(135deg,#dcfff2,#b9efdf);border:1px solid #9bdcc7}
+.readiness-status.setup{color:#94600b;background:linear-gradient(135deg,#fff5d9,#ffe7ad);border:1px solid #ecd18a}
+.readiness-counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0}
+.readiness-counts>div{padding:17px 14px;border-radius:19px;background:rgba(255,255,255,.7);border:1px solid rgba(115,157,182,.2);box-shadow:0 10px 28px rgba(36,82,110,.07);display:flex;flex-direction:column;gap:5px}
+.readiness-counts strong{font-size:clamp(24px,3vw,34px);line-height:1.2;color:#146b85;font-weight:900;font-variant-numeric:tabular-nums}
+.readiness-counts small{color:#567181;font-weight:700}
+.readiness-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.readiness-check{display:flex;align-items:center;gap:10px;padding:13px 14px;border-radius:15px;border:1px solid rgba(110,150,174,.18);background:rgba(255,255,255,.65);min-width:0}
+.readiness-check>span:nth-child(2){flex:1;color:#294a5b;font-weight:700}
+.readiness-check strong{font-size:12px;white-space:nowrap}
+.readiness-check.done strong{color:#138365}.readiness-check.pending strong{color:#a56b11}
+.readiness-mark{width:27px;height:27px;display:grid;place-items:center;border-radius:50%;font-weight:900;flex:none}
+.readiness-check.done .readiness-mark{color:#08785b;background:#d7f7eb}.readiness-check.pending .readiness-mark{color:#98620c;background:#fff0cb}
+.onboarding-actions{margin:18px 0 6px;gap:10px}
+.onboarding-actions button{min-height:48px;border-radius:14px;font-weight:800}
+.salon-readiness-panel .publication-control{margin-top:16px;padding:17px 19px;border-radius:18px;background:rgba(255,255,255,.74);border:1px solid rgba(99,153,184,.2);display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.salon-readiness-panel .publication-control>div{display:flex;flex-direction:column;gap:6px;max-width:780px}
+.salon-readiness-panel .publication-control strong{color:#173f54;font-size:16px}
+.salon-readiness-panel .publication-control small{color:#587080;line-height:1.8}
+.salon-readiness-panel #toggleSalonPublication:disabled{opacity:.48;cursor:not-allowed;filter:grayscale(.25)}
+@media(max-width:760px){.readiness-counts{grid-template-columns:repeat(2,minmax(0,1fr))}.readiness-list{grid-template-columns:1fr}.readiness-check{align-items:flex-start}.readiness-check strong{font-size:11px}.salon-readiness-panel .publication-control{align-items:stretch}.salon-readiness-panel .publication-control button{width:100%}}
+@media(prefers-reduced-motion:no-preference){.readiness-counts>div{transition:transform .2s ease,box-shadow .2s ease}.readiness-counts>div:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(36,82,110,.13)}}

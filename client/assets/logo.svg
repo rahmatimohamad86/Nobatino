@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="12" y1="9" x2="116" y2="121" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A4268"/>
+      <stop offset=".52" stop-color="#082B49"/>
+      <stop offset="1" stop-color="#07594E"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="30" y1="33" x2="93" y2="103" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FFFF"/>
+      <stop offset=".48" stop-color="#D8F4F0"/>
+      <stop offset="1" stop-color="#A8E8D8"/>
+    </linearGradient>
+    <linearGradient id="jade" x1="39" y1="44" x2="94" y2="93" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32D6B0"/>
+      <stop offset="1" stop-color="#087C78"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="50" y1="72" x2="91" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1B6"/>
+      <stop offset=".48" stop-color="#F5C96B"/>
+      <stop offset="1" stop-color="#C58A31"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="26" y1="17" x2="101" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4"/>
+      <feOffset dy="5"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".32"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="34" fill="url(#bg)"/>
+  <rect x="4.8" y="4.8" width="118.4" height="118.4" rx="33.2" stroke="#A8F6E4" stroke-opacity=".28" stroke-width="1.6"/>
+  <circle cx="99" cy="26" r="24" fill="#25C7B0" fill-opacity=".16"/>
+  <circle cx="28" cy="102" r="26" fill="#268DDE" fill-opacity=".13"/>
+  <g filter="url(#shadow)">
+    <path d="M31 38.5C31 33.8 34.8 30 39.5 30h49C93.2 30 97 33.8 97 38.5v53c0 4.7-3.8 8.5-8.5 8.5h-49c-4.7 0-8.5-3.8-8.5-8.5v-53Z" fill="url(#glass)"/>
+    <path d="M31 43.5c0-7.5 5-13.5 11-13.5h44c6.1 0 11 6 11 13.5V49H31v-5.5Z" fill="url(#jade)"/>
+    <path d="M46 22v18M82 22v18" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M46 22v18M82 22v18" stroke="#FFF8DB" stroke-opacity=".65" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M43 60h12M43 72h12M43 84h12" stroke="#6CBDAF" stroke-opacity=".62" stroke-width="5" stroke-linecap="round"/>
+    <path d="M64 60h12M64 72h12" stroke="#6CBDAF" stroke-opacity=".42" stroke-width="5" stroke-linecap="round"/>
+    <path d="m61 86 9 9 18-21" stroke="url(#gold)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m61 85 9 9 18-21" stroke="#FFF9E8" stroke-opacity=".78" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M103 49.5 106 56l6.5 3-6.5 3-3 6.5-3-6.5-6.5-3 6.5-3 3-6.5Z" fill="url(#gold)"/>
+  <path d="M22 66.5 24 71l4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2 2-4.5Z" fill="#74E8D1" fill-opacity=".92"/>
+  <path d="M17 18c20-12 52-14 80-3" stroke="url(#shine)" stroke-width="7" stroke-linecap="round"/>
+</svg>

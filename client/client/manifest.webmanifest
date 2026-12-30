@@ -1,0 +1,14 @@
+{
+  "name": "نوبتینو | نوبت‌دهی هوشمند",
+  "short_name": "نوبتینو",
+  "description": "سامانه نوبت‌دهی آرایشگاه و سالن زیبایی",
+  "lang": "fa-IR",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef2f5",
+  "theme_color": "#eef2f5",
+  "icons": [
+    { "src": "/assets/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

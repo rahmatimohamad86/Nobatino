@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#eef2f5" />
+  <meta name="description" content="نوبتینو؛ نوبت‌دهی هوشمند آرایشگاه مردانه و سالن زیبایی زنانه" />
+  <title>نوبتینو | نوبت‌دهی هوشمند</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="stylesheet" href="/css/app.css?v=2.34.0" />
+  <link rel="stylesheet" href="/css/landing-luxe.css?v=2.32.0" />
+  <link rel="stylesheet" href="/css/booking-experience.css?v=2.34.0" />
+  <link rel="stylesheet" href="/css/dashboard-ultimate.css?v=2.32.0" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="صفحه اصلی نوبتینو">
+      <span class="brand-mark"><img src="/assets/logo.svg" alt="" /></span>
+      <span class="brand-copy"><strong>نوبتینو</strong><small>زیبایی، دقیق سرِ وقت</small></span>
+    </a>
+    <div class="topbar-actions">
+      <a class="customer-home-link" href="/customer.html" style="color:inherit;text-decoration:none;font-size:12px;font-weight:800">حساب من</a>
+      <div class="trust-chip"><span class="live-dot"></span><span>رزرو آنلاین و آسان</span></div>
+      <button class="icon-button" id="helpButton" type="button" aria-label="راهنما" title="راهنما">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M9.6 9a2.5 2.5 0 1 1 4.4 1.6c-1.1 1.1-2 1.4-2 3"></path><path d="M12 17.2h.01"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section class="intro" id="introSection">
+      <div class="eyebrow"><span class="eyebrow-line"></span> نسل تازه نوبت‌دهی سالن‌های زیبایی</div>
+      <h1>زیبایی، از یک <span class="gradient-text">انتخاب ساده</span> شروع می‌شود.</h1>
+      <p>سالن دلخواهت را پیدا کن، خدماتت را انتخاب کن و زمان مناسب خودت را رزرو کن؛ بدون تماس و معطلی.</p>
+    </section>
+
+    <section class="gender-section" id="genderSection" aria-labelledby="genderHeading">
+      <div class="section-heading">
+        <div>
+          <span class="step-kicker">قدم اول</span>
+          <h2 id="genderHeading">برای کدام خدمات نوبت می‌خواهی؟</h2>
+        </div>
+        <span class="section-note">انتخاب کن و ادامه بده</span>
+      </div>
+      <div class="gender-grid">
+        <button class="gender-card male-card" type="button" data-gender="male">
+          <span class="gender-art male-art" aria-hidden="true">
+            <img src="/assets/gender-male.webp" alt="" />
+          </span>
+          <span class="gender-content">
+            <span class="gender-tag">MEN'S GROOMING</span>
+            <strong>آرایشگاه مردانه</strong>
+            <small>اصلاح مو، ریش و خدمات مراقبتی</small>
+            <span class="gender-points"><i>انتخاب خدمات</i><i>مشاهده تعرفه</i><i>رزرو آنلاین</i></span>
+          </span>
+          <span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 5 7 12l7 7"></path></svg></span>
+        </button>
+        <button class="gender-card female-card" type="button" data-gender="female">
+          <span class="gender-art female-art" aria-hidden="true">
+            <img src="/assets/gender-female.webp" alt="" />
+          </span>
+          <span class="gender-content">
+            <span class="gender-tag">WOMEN'S BEAUTY</span>
+            <strong>سالن زیبایی زنانه</strong>
+            <small>مو، میکاپ، ناخن و مراقبت زیبایی</small>
+            <span class="gender-points"><i>انتخاب خدمات</i><i>مشاهده تعرفه</i><i>رزرو آنلاین</i></span>
+          </span>
+          <span class="card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 5 7 12l7 7"></path></svg></span>
+        </button>
+      </div>
+      <div class="home-footnote"><span class="shield-icon">✓</span> قیمت‌ها شفاف، انتخاب با شما، تأیید نهایی با سالن</div>
+      <div class="booking-benefits" aria-label="مزایای رزرو در نوبتینو">
+        <div class="booking-benefit"><span class="benefit-icon">01</span><span><strong>انتخاب آگاهانه</strong><small>مشاهده سالن و خدمات پیش از رزرو</small></span></div>
+        <div class="booking-benefit"><span class="benefit-icon">02</span><span><strong>قیمت‌گذاری شفاف</strong><small>تعرفه ثابت، تقریبی یا پس از مشاوره</small></span></div>
+        <div class="booking-benefit"><span class="benefit-icon">03</span><span><strong>زمان‌بندی دقیق</strong><small>انتخاب تاریخ و ساعت آزاد</small></span></div>
+      </div>
+    </section>
+
+    <section class="booking-section hidden" id="bookingSection" aria-live="polite">
+      <div class="booking-head">
+        <button class="back-link" id="backToGender" type="button"><svg viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"></path></svg> تغییر نوع سالن</button>
+        <div class="booking-title-wrap">
+          <span class="booking-kicker" id="bookingKicker">رزرو خدمات</span>
+          <h2 id="bookingTitle">انتخاب سالن</h2>
+        </div>
+      </div>
+
+      <nav class="stepper" aria-label="مراحل رزرو">
+        <div class="step-item active" data-step-indicator="1"><span>۱</span><small>سالن</small></div>
+        <i></i>
+        <div class="step-item" data-step-indicator="2"><span>۲</span><small>خدمات</small></div>
+        <i></i>
+        <div class="step-item" data-step-indicator="3"><span>۳</span><small>آرایشگر</small></div>
+        <i></i>
+        <div class="step-item" data-step-indicator="4"><span>۴</span><small>زمان</small></div>
+        <i></i>
+        <div class="step-item" data-step-indicator="5"><span>۵</span><small>تأیید</small></div>
+      </nav>
+
+      <div class="booking-layout">
+        <div class="booking-main glass-panel">
+          <div class="panel-topline"><span class="panel-dot"></span><span id="panelEyebrow">انتخاب سالن و شعبه</span></div>
+          <div id="stepContent" class="step-content"></div>
+          <div class="step-actions" id="stepActions">
+            <button class="secondary-button hidden" id="previousButton" type="button">مرحله قبل</button>
+            <button class="primary-button" id="continueButton" type="button" disabled>ادامه <span>←</span></button>
+            <span class="action-hint" id="actionHint">برای ادامه یک گزینه انتخاب کن.</span>
+          </div>
+        </div>
+
+        <aside class="summary-card glass-panel" id="summaryCard">
+          <div class="summary-heading"><span class="summary-icon"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"></path><path d="M8 8h8M8 12h8M8 16h5"></path></svg></span><div><strong>خلاصه انتخاب شما</strong><small>همه‌چیز شفاف و مشخص</small></div></div>
+          <div class="summary-empty" id="summaryEmpty"><span class="empty-orb">✦</span><p>هنوز انتخابی انجام نشده است.</p><small>با انتخاب خدمات، جزئیات اینجا نمایش داده می‌شود.</small></div>
+          <div class="summary-details hidden" id="summaryDetails">
+            <div class="summary-line"><span>سالن</span><strong id="summarySalon">—</strong></div>
+            <div class="summary-line"><span>آرایشگر</span><strong id="summaryEmployee">هنوز انتخاب نشده</strong></div>
+            <div class="summary-line"><span>تعداد خدمات</span><strong id="summaryCount">۰ خدمت</strong></div>
+            <div class="summary-services" id="summaryServices"></div>
+            <div class="summary-line"><span>مدت تقریبی</span><strong id="summaryDuration">—</strong></div>
+            <div class="summary-total"><span>مبلغ نهایی</span><strong id="summaryTotal">۰ <small>تومان</small></strong></div>
+            <div class="summary-time hidden" id="summaryTime"></div>
+          </div>
+          <div class="summary-assurance"><span>◇</span> ثبت درخواست رایگان است؛ نوبت پس از تأیید آرایشگر قطعی می‌شود.</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="success-screen hidden" id="successScreen" aria-live="polite">
+      <div class="success-orb"><svg viewBox="0 0 64 64"><path d="m17 33 10 10 21-23"></path></svg></div>
+      <span class="step-kicker">درخواست ثبت شد</span>
+      <h2>یک قدم به زیبایی نزدیک‌تری!</h2>
+      <p>درخواست نوبتت برای آرایشگر ارسال شد. بعد از بررسی و تأیید سالن، وضعیت نوبت به‌روزرسانی می‌شود.</p>
+      <div class="success-ticket" id="successTicket"></div>
+      <div class="success-actions"><button class="primary-button" id="newBookingButton" type="button">ثبت نوبت جدید <span>←</span></button><a class="secondary-button" href="/customer.html">مشاهده داشبورد مشتری</a></div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-brand"><img src="/assets/logo.svg" alt="" /><strong>نوبتینو</strong></div>
+      <span>تجربه‌ای ساده‌تر برای انتخاب و رزرو خدمات زیبایی</span>
+      <span class="footer-copy">© نوبتینو</span>
+    </footer>
+  </main>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <dialog class="help-dialog glass-panel" id="helpDialog">
+    <button class="dialog-close" id="closeHelp" type="button" aria-label="بستن">×</button>
+    <span class="step-kicker">راهنمای نوبتینو</span>
+    <h3>رزرو نوبت چطور انجام می‌شود؟</h3>
+    <ol><li>نوع سالن و شعبه را انتخاب کن.</li><li>خدمات موردنظرت را با هم انتخاب کن.</li><li>آرایشگر و زمان آزاد را مشخص کن.</li><li>با حساب مشتری وارد شو و درخواست را ثبت کن.</li></ol>
+    <p>برای رزرو باید حساب مشتری داشته باشید. دسته سالن بر اساس جنسیت ثبت‌شده در پروفایل نمایش داده می‌شود؛ قیمت‌ها را آرایشگر تعیین می‌کند و مشتری فقط امکان مشاهده دارد.</p>
+  </dialog>
+
+  <script src="/js/jalali-calendar.js" defer></script>
+  <script src="/js/app.js?v=2.34.0" defer></script>
+</body>
+</html>
