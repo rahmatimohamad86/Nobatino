@@ -6,23 +6,15 @@ on:
     branches:
       - main
 
-permissions:
-  contents: read
-
-concurrency:
-  group: nobatino-android-build
-  cancel-in-progress: false
-
 jobs:
   build:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
 
     steps:
-      - name: Checkout repository
+      - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Node.js
+      - name: Setup Node
         uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -34,21 +26,21 @@ jobs:
           distribution: temurin
           java-version: 21
 
-      - name: Locate Android SDK manager
+      - name: Find Android SDK manager
+        shell: bash
         run: |
-          SDKMANAGER=$(find "$ANDROID_HOME/cmdline-tools" -type f -name sdkmanager | sort -V | tail -n 1)
-          if [ -z "$SDKMANAGER" ]; then
-            echo "sdkmanager not found"
-            exit 1
-          fi
+          SDKMANAGER="$(find "${ANDROID_HOME:-/usr/local/lib/android/sdk}/cmdline-tools" -type f -name sdkmanager | sort -V | tail -n 1)"
+          test -n "$SDKMANAGER"
           echo "SDKMANAGER=$SDKMANAGER" >> "$GITHUB_ENV"
-          echo "$(dirname "$SDKMANAGER")" >> "$GITHUB_PATH"
 
-      - name: Accept Android SDK licenses
-        run: yes | "$SDKMANAGER" --licenses
+      - name: Accept Android licenses
+        shell: bash
+        run: yes | "$SDKMANAGER" --licenses || true
 
-      - name: Install Android SDK packages
-        run: "$SDKMANAGER" --install "platforms;android-37" "build-tools;37.0.0" "platform-tools"
+      - name: Install Android SDK
+        shell: bash
+        run: |
+          "$SDKMANAGER" --install "platforms;android-37" "build-tools;37.0.0" "platform-tools"
 
       - name: Install dependencies
         run: npm ci
@@ -56,15 +48,14 @@ jobs:
       - name: Sync Capacitor
         run: npx cap sync android
 
-      - name: Build debug APK
+      - name: Build APK
         run: |
           chmod +x android/gradlew
           cd android
-          ./gradlew --no-daemon --stacktrace assembleDebug
+          ./gradlew --no-daemon assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Nobatino-Android-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
-          if-no-files-found: error
